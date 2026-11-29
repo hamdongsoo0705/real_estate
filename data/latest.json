@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-27T20:02:56.817Z",
+  "generatedAt": "2026-11-29T12:17:45.146Z",
   "rows": [
     {
       "complexName": "마곡엠밸리1단지",
       "complexNumber": 107482,
       "supplySpace": 118,
       "supplySpaceName": "118G㎡",
-      "articleNumber": "2664441015",
+      "articleNumber": "2664642032",
       "dealPrice": 165000,
       "dongName": "104동",
       "floorInfo": "10/13층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 7
@@ -41,7 +41,7 @@
       "articleConfirmDate": "2026.11.23",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 7
+      "realtorCount": 6
     },
     {
       "complexName": "마곡엠밸리1단지",
@@ -135,7 +135,7 @@
       "articleNumber": "2660204550",
       "dealPrice": 190000,
       "dongName": "406동",
-      "floorInfo": "저/15층",
+      "floorInfo": "5/15층",
       "articleConfirmDate": "2026.11.06",
       "exposureStartDate": "",
       "articleFeatureDescription": "바람이 불어 오는 집. 엠밸리 숲에서 나는 자연인이다.",
@@ -150,7 +150,7 @@
       "dealPrice": 185000,
       "dongName": "403동",
       "floorInfo": "5/15층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 15
@@ -192,21 +192,21 @@
       "dealPrice": 180000,
       "dongName": "506동",
       "floorInfo": "8/10층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 47
+      "realtorCount": 46
     },
     {
       "complexName": "마곡엠밸리6단지",
       "complexNumber": 107506,
       "supplySpace": 112,
       "supplySpaceName": "112E㎡",
-      "articleNumber": "2663596946",
-      "dealPrice": 195000,
+      "articleNumber": "2664707065",
+      "dealPrice": 189000,
       "dongName": "616동",
       "floorInfo": "9/13층",
-      "articleConfirmDate": "2026.11.23",
+      "articleConfirmDate": "2026.11.29",
       "exposureStartDate": "",
       "articleFeatureDescription": "리모델링,확장형,양창,로얄동,로얄층,공원전망,원그로브제일가까운동,공항초",
       "realtorCount": 1
@@ -244,11 +244,11 @@
       "complexNumber": 107506,
       "supplySpace": 113,
       "supplySpaceName": "113D2㎡",
-      "articleNumber": "2664442177",
+      "articleNumber": "2664582904",
       "dealPrice": 200000,
       "dongName": "614동",
       "floorInfo": "6/15층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 3
@@ -265,7 +265,7 @@
       "articleConfirmDate": "2026.11.27",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 16
+      "realtorCount": 15
     },
     {
       "complexName": "마곡엠밸리7단지",
@@ -280,20 +280,6 @@
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 8
-    },
-    {
-      "complexName": "마곡엠밸리8단지",
-      "complexNumber": 112211,
-      "supplySpace": 117,
-      "supplySpaceName": "117D2㎡",
-      "articleNumber": "2658399715",
-      "dealPrice": 169500,
-      "dongName": "804동",
-      "floorInfo": "1/15층",
-      "articleConfirmDate": "2026.10.29",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "깨끗하고 관리잘된 매물 매도합니다.",
-      "realtorCount": 1
     },
     {
       "complexName": "마곡엠밸리8단지",
@@ -322,6 +308,20 @@
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 9
+    },
+    {
+      "complexName": "마곡엠밸리8단지",
+      "complexNumber": 112211,
+      "supplySpace": 117,
+      "supplySpaceName": "117D㎡",
+      "articleNumber": "",
+      "dealPrice": 175000,
+      "dongName": "805동",
+      "floorInfo": "저/15층",
+      "articleConfirmDate": "2026.11.24",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "",
+      "realtorCount": 2
     },
     {
       "complexName": "마곡엠밸리9단지",
@@ -377,7 +377,7 @@
       "articleConfirmDate": "2026.11.24",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 7
+      "realtorCount": 6
     },
     {
       "complexName": "마곡엠밸리9단지",
@@ -402,7 +402,7 @@
       "dealPrice": 163000,
       "dongName": "1017동",
       "floorInfo": "1/16층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 4
@@ -443,11 +443,11 @@
       "articleNumber": "",
       "dealPrice": 179000,
       "dongName": "1201동",
-      "floorInfo": "중/15층",
-      "articleConfirmDate": "2026.11.27",
+      "floorInfo": "8/15층",
+      "articleConfirmDate": "2026.11.29",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 9
+      "realtorCount": 12
     },
     {
       "complexName": "마곡13단지힐스테이트마스터",
@@ -461,7 +461,7 @@
       "articleConfirmDate": "2026.11.23",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 5
+      "realtorCount": 3
     },
     {
       "complexName": "마곡13단지힐스테이트마스터",
@@ -514,10 +514,10 @@
       "dealPrice": 176000,
       "dongName": "1315동",
       "floorInfo": "2/16층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 9
+      "realtorCount": 10
     },
     {
       "complexName": "마곡13단지힐스테이트마스터",
@@ -587,7 +587,7 @@
       "articleConfirmDate": "2026.11.27",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 11
+      "realtorCount": 10
     },
     {
       "complexName": "마곡엠밸리15단지",
@@ -598,7 +598,7 @@
       "dealPrice": 182000,
       "dongName": "1503동",
       "floorInfo": "중/16층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 4
@@ -668,10 +668,10 @@
       "dealPrice": 165000,
       "dongName": "107동",
       "floorInfo": "1/15층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 16
+      "realtorCount": 15
     },
     {
       "complexName": "마곡힐스테이트",
@@ -691,15 +691,15 @@
       "complexName": "마곡힐스테이트",
       "complexNumber": 108359,
       "supplySpace": 113,
-      "supplySpaceName": "113C㎡",
-      "articleNumber": "2664372652",
+      "supplySpaceName": "113B㎡",
+      "articleNumber": "",
       "dealPrice": 175000,
-      "dongName": "107동",
-      "floorInfo": "고/15층",
-      "articleConfirmDate": "2026.11.27",
+      "dongName": "102동",
+      "floorInfo": "저/15층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "입주가 남향 판상형 팬트리 수납공간 확트임 9호선신방화역3분거리",
-      "realtorCount": 1
+      "articleFeatureDescription": "",
+      "realtorCount": 6
     },
     {
       "complexName": "마곡힐스테이트",
@@ -783,7 +783,7 @@
       "articleConfirmDate": "2026.11.27",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 7
+      "realtorCount": 6
     },
     {
       "complexName": "목동신시가지1단지",
@@ -904,12 +904,12 @@
       "supplySpaceName": "120D㎡",
       "articleNumber": "",
       "dealPrice": 290000,
-      "dongName": "125동",
+      "dongName": "128동",
       "floorInfo": "4/5층",
-      "articleConfirmDate": "2026.11.26",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 12
+      "realtorCount": 5
     },
     {
       "complexName": "목동신시가지2단지",
@@ -923,7 +923,21 @@
       "articleConfirmDate": "2026.11.27",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 32
+      "realtorCount": 29
+    },
+    {
+      "complexName": "목동신시가지2단지",
+      "complexNumber": 653,
+      "supplySpace": 119,
+      "supplySpaceName": "119C㎡",
+      "articleNumber": "",
+      "dealPrice": 285000,
+      "dongName": "220동",
+      "floorInfo": "2/15층",
+      "articleConfirmDate": "2026.11.28",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "",
+      "realtorCount": 6
     },
     {
       "complexName": "목동신시가지2단지",
@@ -938,20 +952,6 @@
       "exposureStartDate": "",
       "articleFeatureDescription": "무주택자, 초저렴 투자매물, 세안고, 목동최고 로얄동,층, 환상뷰",
       "realtorCount": 1
-    },
-    {
-      "complexName": "목동신시가지2단지",
-      "complexNumber": 653,
-      "supplySpace": 119,
-      "supplySpaceName": "119C㎡",
-      "articleNumber": "",
-      "dealPrice": 285000,
-      "dongName": "220동",
-      "floorInfo": "2/15층",
-      "articleConfirmDate": "2026.11.23",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 5
     },
     {
       "complexName": "목동신시가지2단지",
@@ -1032,10 +1032,10 @@
       "dealPrice": 275000,
       "dongName": "318동",
       "floorInfo": "1/5층",
-      "articleConfirmDate": "2026.11.26",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 8
+      "realtorCount": 9
     },
     {
       "complexName": "목동신시가지3단지",
@@ -1077,7 +1077,7 @@
       "articleConfirmDate": "2026.11.25",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 24
+      "realtorCount": 20
     },
     {
       "complexName": "목동신시가지3단지",
@@ -1091,7 +1091,7 @@
       "articleConfirmDate": "2026.11.25",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 11
+      "realtorCount": 8
     },
     {
       "complexName": "목동신시가지3단지",
@@ -1099,13 +1099,13 @@
       "supplySpace": 126,
       "supplySpaceName": "126C㎡",
       "articleNumber": "",
-      "dealPrice": 283000,
+      "dealPrice": 278000,
       "dongName": "307동",
       "floorInfo": "1/12층",
       "articleConfirmDate": "2026.11.23",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 11
+      "realtorCount": 12
     },
     {
       "complexName": "목동신시가지3단지",
@@ -1133,7 +1133,7 @@
       "articleConfirmDate": "2026.11.21",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 6
+      "realtorCount": 5
     },
     {
       "complexName": "목동신시가지4단지",
@@ -1154,11 +1154,11 @@
       "complexNumber": 655,
       "supplySpace": 115,
       "supplySpaceName": "115E㎡",
-      "articleNumber": "2658262324",
+      "articleNumber": "2664642247",
       "dealPrice": 310000,
       "dongName": "407동",
       "floorInfo": "저/15층",
-      "articleConfirmDate": "2026.10.29",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "수리상태 깨끗합니다 입주됩니다",
       "realtorCount": 1
@@ -1172,10 +1172,10 @@
       "dealPrice": 315000,
       "dongName": "411동",
       "floorInfo": "6/12층",
-      "articleConfirmDate": "2026.11.25",
+      "articleConfirmDate": "2026.11.29",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 13
+      "realtorCount": 12
     },
     {
       "complexName": "목동신시가지5단지",
@@ -1189,7 +1189,7 @@
       "articleConfirmDate": "2026.11.25",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 7
+      "realtorCount": 8
     },
     {
       "complexName": "목동신시가지5단지",
@@ -1200,7 +1200,7 @@
       "dealPrice": 298000,
       "dongName": "502동",
       "floorInfo": "2/5층",
-      "articleConfirmDate": "2026.11.25",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 9
@@ -1217,7 +1217,7 @@
       "articleConfirmDate": "2026.11.26",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 10
+      "realtorCount": 9
     },
     {
       "complexName": "목동신시가지5단지",
@@ -1245,7 +1245,7 @@
       "articleConfirmDate": "2026.11.26",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 4
+      "realtorCount": 3
     },
     {
       "complexName": "목동신시가지5단지",
@@ -1312,10 +1312,10 @@
       "dealPrice": 310000,
       "dongName": "604동",
       "floorInfo": "7/12층",
-      "articleConfirmDate": "2026.11.24",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 7
+      "realtorCount": 8
     },
     {
       "complexName": "목동신시가지6단지",
@@ -1427,7 +1427,7 @@
       "articleConfirmDate": "2026.11.18",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 14
+      "realtorCount": 13
     },
     {
       "complexName": "목동신시가지8단지",
@@ -1553,7 +1553,7 @@
       "articleConfirmDate": "2026.11.17",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 10
+      "realtorCount": 8
     },
     {
       "complexName": "목동신시가지9단지",
@@ -1568,6 +1568,20 @@
       "exposureStartDate": "",
       "articleFeatureDescription": "38 올수리 조합승계가능 신서초 신서중",
       "realtorCount": 1
+    },
+    {
+      "complexName": "목동신시가지9단지",
+      "complexNumber": 959,
+      "supplySpace": 129,
+      "supplySpaceName": "129A㎡",
+      "articleNumber": "",
+      "dealPrice": 300000,
+      "dongName": "920동",
+      "floorInfo": "고/5층",
+      "articleConfirmDate": "",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "",
+      "realtorCount": 2
     },
     {
       "complexName": "목동신시가지10단지",
@@ -1595,7 +1609,7 @@
       "articleConfirmDate": "2026.11.13",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 4
+      "realtorCount": 3
     },
     {
       "complexName": "목동신시가지10단지",
@@ -1665,7 +1679,7 @@
       "articleConfirmDate": "2026.11.24",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 11
+      "realtorCount": 10
     },
     {
       "complexName": "목동신시가지13단지",
@@ -1707,7 +1721,7 @@
       "articleConfirmDate": "2026.11.17",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 10
+      "realtorCount": 9
     },
     {
       "complexName": "목동신시가지13단지",
@@ -1719,6 +1733,20 @@
       "dongName": "1306동",
       "floorInfo": "14/15층",
       "articleConfirmDate": "2026.11.27",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "",
+      "realtorCount": 8
+    },
+    {
+      "complexName": "목동신시가지14단지",
+      "complexNumber": 669,
+      "supplySpace": 101,
+      "supplySpaceName": "101E㎡",
+      "articleNumber": "",
+      "dealPrice": 235000,
+      "dongName": "1433동",
+      "floorInfo": "12/15층",
+      "articleConfirmDate": "2026.11.29",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 8
@@ -1744,26 +1772,12 @@
       "supplySpaceName": "101E㎡",
       "articleNumber": "",
       "dealPrice": 235000,
-      "dongName": "1433동",
-      "floorInfo": "12/15층",
-      "articleConfirmDate": "2026.11.27",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 8
-    },
-    {
-      "complexName": "목동신시가지14단지",
-      "complexNumber": 669,
-      "supplySpace": 101,
-      "supplySpaceName": "101E㎡",
-      "articleNumber": "",
-      "dealPrice": 235000,
       "dongName": "1417동",
       "floorInfo": "6/15층",
       "articleConfirmDate": "2026.11.25",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 7
+      "realtorCount": 6
     },
     {
       "complexName": "목동신시가지14단지",
@@ -1787,11 +1801,11 @@
       "articleNumber": "",
       "dealPrice": 250000,
       "dongName": "1422동",
-      "floorInfo": "16/20층",
-      "articleConfirmDate": "2026.11.26",
+      "floorInfo": "7/20층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 2
+      "realtorCount": 7
     },
     {
       "complexName": "목동신시가지14단지",
@@ -1801,11 +1815,11 @@
       "articleNumber": "",
       "dealPrice": 250000,
       "dongName": "1422동",
-      "floorInfo": "7/20층",
-      "articleConfirmDate": "2026.11.27",
+      "floorInfo": "16/20층",
+      "articleConfirmDate": "2026.11.26",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 7
+      "realtorCount": 2
     },
     {
       "complexName": "목동신시가지14단지",
@@ -1861,7 +1875,7 @@
       "articleConfirmDate": "2026.11.26",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 16
+      "realtorCount": 14
     },
     {
       "complexName": "목동신시가지14단지",
@@ -1896,13 +1910,13 @@
       "complexNumber": 236,
       "supplySpace": 101,
       "supplySpaceName": "101㎡",
-      "articleNumber": "2663804205",
+      "articleNumber": "2663921020",
       "dealPrice": 279500,
       "dongName": "8동",
       "floorInfo": "저/14층",
       "articleConfirmDate": "2026.11.24",
       "exposureStartDate": "",
-      "articleFeatureDescription": "급매물 조합승계 컨디션 깔끔",
+      "articleFeatureDescription": "전세안고매31억도있음,근저당가능한매매30,2억도있음",
       "realtorCount": 1
     },
     {
@@ -1924,13 +1938,13 @@
       "complexNumber": 236,
       "supplySpace": 101,
       "supplySpaceName": "101㎡",
-      "articleNumber": "2663921020",
-      "dealPrice": 280000,
-      "dongName": "8동",
+      "articleNumber": "2664209226",
+      "dealPrice": 285000,
+      "dongName": "3동",
       "floorInfo": "저/14층",
-      "articleConfirmDate": "2026.11.24",
+      "articleConfirmDate": "2026.11.26",
       "exposureStartDate": "",
-      "articleFeatureDescription": "전세안고매31억도있음,근저당가능한매매30,2억도있음",
+      "articleFeatureDescription": "관리처분 임박 빠른 사업진행 급매",
       "realtorCount": 1
     },
     {
@@ -2022,13 +2036,13 @@
       "complexNumber": 11698,
       "supplySpace": 110,
       "supplySpaceName": "110B㎡",
-      "articleNumber": "2659675018",
+      "articleNumber": "2664648110",
       "dealPrice": 380000,
       "dongName": "207동",
       "floorInfo": "고/23층",
-      "articleConfirmDate": "2026.11.04",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "33 주인직매물 확장 화이트수리 깔끔 입주협의",
+      "articleFeatureDescription": "",
       "realtorCount": 1
     },
     {
@@ -2071,7 +2085,7 @@
       "articleConfirmDate": "2026.11.11",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 4
+      "realtorCount": 3
     },
     {
       "complexName": "도곡렉슬",
@@ -2134,13 +2148,13 @@
       "complexNumber": 180280,
       "supplySpace": 112,
       "supplySpaceName": "112B㎡",
-      "articleNumber": "2664400034",
+      "articleNumber": "2664551779",
       "dealPrice": 380000,
       "dongName": "107동",
-      "floorInfo": "고/30층",
-      "articleConfirmDate": "2026.11.27",
+      "floorInfo": "중/30층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "34 SKY 엘베2 입주 급매물",
+      "articleFeatureDescription": "34 특뷰, 밝고 따뜻한 집, 학세권 중,석식, 거실확장, 풀옵션",
       "realtorCount": 1
     },
     {
@@ -2148,13 +2162,13 @@
       "complexNumber": 180280,
       "supplySpace": 112,
       "supplySpaceName": "112B㎡",
-      "articleNumber": "2664440863",
+      "articleNumber": "2664400034",
       "dealPrice": 380000,
       "dongName": "107동",
-      "floorInfo": "중/30층",
+      "floorInfo": "고/30층",
       "articleConfirmDate": "2026.11.27",
       "exposureStartDate": "",
-      "articleFeatureDescription": "34 급매 로얄동 로얄층 판상형 엘베2 입주 매물 계좌나와요",
+      "articleFeatureDescription": "34 SKY 엘베2 입주 급매물",
       "realtorCount": 1
     },
     {
@@ -2386,14 +2400,14 @@
       "complexNumber": 180280,
       "supplySpace": 125,
       "supplySpaceName": "125C1㎡",
-      "articleNumber": "2664341666",
+      "articleNumber": "",
       "dealPrice": 443000,
       "dongName": "112동",
       "floorInfo": "저/34층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 25
+      "realtorCount": 24
     },
     {
       "complexName": "래미안대치팰리스",
@@ -2404,10 +2418,10 @@
       "dealPrice": 450000,
       "dongName": "103동",
       "floorInfo": "저/22층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 4
+      "realtorCount": 5
     },
     {
       "complexName": "래미안대치팰리스",
@@ -2442,6 +2456,20 @@
       "complexNumber": 134062,
       "supplySpace": 110,
       "supplySpaceName": "110A㎡",
+      "articleNumber": "2664647442",
+      "dealPrice": 325000,
+      "dongName": "122동",
+      "floorInfo": "중/25층",
+      "articleConfirmDate": "2026.11.28",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "33 신축컨디션 채광좋고 전망좋은집",
+      "realtorCount": 1
+    },
+    {
+      "complexName": "디에이치퍼스티어아이파크",
+      "complexNumber": 134062,
+      "supplySpace": 110,
+      "supplySpaceName": "110A㎡",
       "articleNumber": "2662216593",
       "dealPrice": 325000,
       "dongName": "119동",
@@ -2468,29 +2496,15 @@
     {
       "complexName": "디에이치퍼스티어아이파크",
       "complexNumber": 134062,
-      "supplySpace": 110,
-      "supplySpaceName": "110A㎡",
-      "articleNumber": "2659468728",
-      "dealPrice": 327000,
-      "dongName": "124동",
-      "floorInfo": "저/24층",
-      "articleConfirmDate": "2026.11.03",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "34 전망좋음 급매 입주협의가능",
-      "realtorCount": 1
-    },
-    {
-      "complexName": "디에이치퍼스티어아이파크",
-      "complexNumber": 134062,
       "supplySpace": 111,
       "supplySpaceName": "111B㎡",
-      "articleNumber": "2663171995",
+      "articleNumber": "2662204152",
       "dealPrice": 328000,
       "dongName": "158동",
       "floorInfo": "고/29층",
-      "articleConfirmDate": "2026.11.20",
+      "articleConfirmDate": "2026.11.16",
       "exposureStartDate": "",
-      "articleFeatureDescription": "33 신축컨디션 채광좋고 전망좋은집",
+      "articleFeatureDescription": "33 대단지의프리미엄 탁트인전망",
       "realtorCount": 1
     },
     {
@@ -2596,6 +2610,20 @@
       "complexNumber": 128527,
       "supplySpace": 102,
       "supplySpaceName": "102A㎡",
+      "articleNumber": "2664652554",
+      "dealPrice": 334000,
+      "dongName": "407동",
+      "floorInfo": "중/18층",
+      "articleConfirmDate": "2026.11.28",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "31 판상형 개포초인접 최고급커뮤니티",
+      "realtorCount": 1
+    },
+    {
+      "complexName": "개포자이프레지던스",
+      "complexNumber": 128527,
+      "supplySpace": 102,
+      "supplySpaceName": "102A㎡",
       "articleNumber": "2664295267",
       "dealPrice": 334000,
       "dongName": "415동",
@@ -2617,20 +2645,6 @@
       "articleConfirmDate": "2026.11.26",
       "exposureStartDate": "",
       "articleFeatureDescription": "확실한 매물 입주 협의 가능",
-      "realtorCount": 1
-    },
-    {
-      "complexName": "개포자이프레지던스",
-      "complexNumber": 128527,
-      "supplySpace": 102,
-      "supplySpaceName": "102A㎡",
-      "articleNumber": "2663278678",
-      "dealPrice": 334000,
-      "dongName": "403동",
-      "floorInfo": "고/12층",
-      "articleConfirmDate": "2026.11.21",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "로얄동 신축급 내부 컨디션 최상 커뮤니티 최고급",
       "realtorCount": 1
     },
     {
@@ -2862,28 +2876,28 @@
       "complexNumber": 119219,
       "supplySpace": 115,
       "supplySpaceName": "115A㎡",
-      "articleNumber": "",
+      "articleNumber": "2664691449",
       "dealPrice": 305000,
       "dongName": "120동",
       "floorInfo": "고/20층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.29",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 21
+      "realtorCount": 24
     },
     {
       "complexName": "개포래미안포레스트",
       "complexNumber": 119219,
       "supplySpace": 115,
       "supplySpaceName": "115A㎡",
-      "articleNumber": "2664489639",
+      "articleNumber": "2664596212",
       "dealPrice": 305000,
-      "dongName": "130동",
-      "floorInfo": "중/19층",
-      "articleConfirmDate": "2026.11.27",
+      "dongName": "118동",
+      "floorInfo": "중/29층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 1
+      "realtorCount": 2
     },
     {
       "complexName": "개포래미안포레스트",
@@ -2904,11 +2918,11 @@
       "complexNumber": 119219,
       "supplySpace": 128,
       "supplySpaceName": "128A㎡",
-      "articleNumber": "",
+      "articleNumber": "2664691547",
       "dealPrice": 370000,
       "dongName": "115동",
       "floorInfo": "고/35층",
-      "articleConfirmDate": "2026.11.28",
+      "articleConfirmDate": "2026.11.29",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 3
@@ -2918,14 +2932,14 @@
       "complexNumber": 119219,
       "supplySpace": 128,
       "supplySpaceName": "128A㎡",
-      "articleNumber": "2663283634",
+      "articleNumber": "2664665888",
       "dealPrice": 370000,
-      "dongName": "115동",
-      "floorInfo": "중/35층",
-      "articleConfirmDate": "2026.11.21",
+      "dongName": "109동",
+      "floorInfo": "중/33층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 2
+      "articleFeatureDescription": "39. 입주가능,정남향, 최고의동,층. 시원한 산뷰, 구룡초,",
+      "realtorCount": 1
     },
     {
       "complexName": "개포래미안포레스트",
@@ -2966,8 +2980,8 @@
       "floorInfo": "저/34층",
       "articleConfirmDate": "2026.11.27",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 2
+      "articleFeatureDescription": "39, 달터공원뷰, 명품커뮤니티, 조중석식서비스",
+      "realtorCount": 1
     },
     {
       "complexName": "대치아이파크",
@@ -2981,7 +2995,7 @@
       "articleConfirmDate": "2026.11.25",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 14
+      "realtorCount": 15
     },
     {
       "complexName": "대치아이파크",
@@ -2996,20 +3010,6 @@
       "exposureStartDate": "",
       "articleFeatureDescription": "32 주인직매물 올확장 탁트인전망 입주협의",
       "realtorCount": 1
-    },
-    {
-      "complexName": "대치아이파크",
-      "complexNumber": 19418,
-      "supplySpace": 107,
-      "supplySpaceName": "107C㎡",
-      "articleNumber": "",
-      "dealPrice": 400000,
-      "dongName": "108동",
-      "floorInfo": "고/25층",
-      "articleConfirmDate": "2026.10.29",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 2
     },
     {
       "complexName": "대치아이파크",
@@ -3072,13 +3072,27 @@
       "complexNumber": 22853,
       "supplySpace": 116,
       "supplySpaceName": "116A㎡",
-      "articleNumber": "2664391076",
+      "articleNumber": "2664579894",
       "dealPrice": 408000,
-      "dongName": "124동",
-      "floorInfo": "고/29층",
-      "articleConfirmDate": "2026.11.27",
+      "dongName": "141동",
+      "floorInfo": "중/28층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "35 확출 초급매 집상태최상 풀옵션 입주협의",
+      "articleFeatureDescription": "35형 소유자직접 판상형 원촌초 원촌중",
+      "realtorCount": 1
+    },
+    {
+      "complexName": "반포자이",
+      "complexNumber": 22853,
+      "supplySpace": 116,
+      "supplySpaceName": "116D㎡",
+      "articleNumber": "2664556856",
+      "dealPrice": 408000,
+      "dongName": "140동",
+      "floorInfo": "고/28층",
+      "articleConfirmDate": "2026.11.28",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "",
       "realtorCount": 1
     },
     {
@@ -3094,20 +3108,6 @@
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 3
-    },
-    {
-      "complexName": "반포자이",
-      "complexNumber": 22853,
-      "supplySpace": 116,
-      "supplySpaceName": "116B㎡",
-      "articleNumber": "2664324168",
-      "dealPrice": 409000,
-      "dongName": "123동",
-      "floorInfo": "중/29층",
-      "articleConfirmDate": "2026.11.26",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "35. 급매. 입주가능. 조건조율가능. 꼭잡을기회",
-      "realtorCount": 1
     },
     {
       "complexName": "래미안원베일리",
@@ -3127,20 +3127,6 @@
       "complexName": "래미안원베일리",
       "complexNumber": 142155,
       "supplySpace": 100,
-      "supplySpaceName": "100A㎡",
-      "articleNumber": "2658454300",
-      "dealPrice": 500000,
-      "dongName": "117동",
-      "floorInfo": "중/33층",
-      "articleConfirmDate": "2026.10.29",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "30 세안고매수가능 관리잘된집 채광좋은집",
-      "realtorCount": 1
-    },
-    {
-      "complexName": "래미안원베일리",
-      "complexNumber": 142155,
-      "supplySpace": 100,
       "supplySpaceName": "100B㎡",
       "articleNumber": "2663012012",
       "dealPrice": 540000,
@@ -3154,15 +3140,15 @@
     {
       "complexName": "래미안원베일리",
       "complexNumber": 142155,
-      "supplySpace": 111,
-      "supplySpaceName": "111O㎡",
-      "articleNumber": "2664278344",
-      "dealPrice": 490000,
-      "dongName": "121동",
-      "floorInfo": "중/34층",
-      "articleConfirmDate": "2026.11.26",
+      "supplySpace": 100,
+      "supplySpaceName": "100A㎡",
+      "articleNumber": "2664593490",
+      "dealPrice": 580000,
+      "dongName": "116동",
+      "floorInfo": "저/33층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "34 최고의 커뮤니티, 한강뷰 , 한강도보이용, 관리상태굿",
+      "articleFeatureDescription": "이화30 주인직 실매물 트인뷰 구조가 남다른 세대",
       "realtorCount": 1
     },
     {
@@ -3191,6 +3177,20 @@
       "articleConfirmDate": "2026.11.07",
       "exposureStartDate": "",
       "articleFeatureDescription": "34 실매물 조건조율 최선을 다하겠습니다 청약대신 급매로 내집마련",
+      "realtorCount": 1
+    },
+    {
+      "complexName": "래미안원베일리",
+      "complexNumber": 142155,
+      "supplySpace": 111,
+      "supplySpaceName": "111D㎡",
+      "articleNumber": "2659448566",
+      "dealPrice": 495000,
+      "dongName": "103동",
+      "floorInfo": "중/29층",
+      "articleConfirmDate": "2026.11.03",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "다름 34 전망 좋은 집 내부 컨디션 A급 집 좋아요",
       "realtorCount": 1
     },
     {
@@ -3408,11 +3408,11 @@
       "complexNumber": 107613,
       "supplySpace": 114,
       "supplySpaceName": "114C㎡",
-      "articleNumber": "2664077346",
+      "articleNumber": "",
       "dealPrice": 470000,
       "dongName": "111동",
       "floorInfo": "저/22층",
-      "articleConfirmDate": "2026.11.25",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 2
@@ -3422,11 +3422,11 @@
       "complexNumber": 107613,
       "supplySpace": 114,
       "supplySpaceName": "114C㎡",
-      "articleNumber": "2663817025",
+      "articleNumber": "2664609305",
       "dealPrice": 470000,
       "dongName": "106동",
       "floorInfo": "저/33층",
-      "articleConfirmDate": "2026.11.24",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "34 단독관리 로얄동 거살양창 강력추천",
       "realtorCount": 1
@@ -3436,14 +3436,14 @@
       "complexNumber": 107613,
       "supplySpace": 114,
       "supplySpaceName": "114C㎡",
-      "articleNumber": "2664450513",
+      "articleNumber": "2664600577",
       "dealPrice": 480000,
       "dongName": "111동",
       "floorInfo": "저/22층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 2
+      "articleFeatureDescription": "34 급매 단독관리 예쁜정원뷰 강력추천",
+      "realtorCount": 1
     },
     {
       "complexName": "래미안퍼스티지",
@@ -3464,14 +3464,14 @@
       "complexNumber": 23759,
       "supplySpace": 113,
       "supplySpaceName": "113L1㎡",
-      "articleNumber": "2664491258",
+      "articleNumber": "",
       "dealPrice": 430000,
       "dongName": "128동",
       "floorInfo": "중/31층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 7
+      "realtorCount": 8
     },
     {
       "complexName": "래미안퍼스티지",
@@ -3520,11 +3520,11 @@
       "complexNumber": 23759,
       "supplySpace": 114,
       "supplySpaceName": "114L2㎡",
-      "articleNumber": "",
+      "articleNumber": "2664590457",
       "dealPrice": 440000,
       "dongName": "128동",
       "floorInfo": "18/31층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 39
@@ -3590,11 +3590,11 @@
       "complexNumber": 126726,
       "supplySpace": 113,
       "supplySpaceName": "113B㎡",
-      "articleNumber": "2664520064",
+      "articleNumber": "2664681014",
       "dealPrice": 430000,
       "dongName": "102동",
       "floorInfo": "중/35층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 11
@@ -3618,11 +3618,11 @@
       "complexNumber": 126726,
       "supplySpace": 115,
       "supplySpaceName": "115C㎡",
-      "articleNumber": "2663919170",
+      "articleNumber": "2664589419",
       "dealPrice": 400000,
       "dongName": "104동",
       "floorInfo": "중/35층",
-      "articleConfirmDate": "2026.11.24",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 8
@@ -3632,11 +3632,11 @@
       "complexNumber": 126726,
       "supplySpace": 115,
       "supplySpaceName": "115D㎡",
-      "articleNumber": "2664538401",
+      "articleNumber": "2664656546",
       "dealPrice": 420000,
       "dongName": "102동",
       "floorInfo": "고/35층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 14
@@ -3660,11 +3660,11 @@
       "complexNumber": 126726,
       "supplySpace": 123,
       "supplySpaceName": "123B㎡",
-      "articleNumber": "2664457287",
+      "articleNumber": "2664647157",
       "dealPrice": 450000,
       "dongName": "102동",
       "floorInfo": "고/35층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 11
@@ -3702,14 +3702,14 @@
       "complexNumber": 126726,
       "supplySpace": 127,
       "supplySpaceName": "127A㎡",
-      "articleNumber": "",
+      "articleNumber": "2664648456",
       "dealPrice": 420000,
       "dongName": "103동",
       "floorInfo": "저/35층",
-      "articleConfirmDate": "2026.11.26",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 2
+      "realtorCount": 3
     },
     {
       "complexName": "서초그랑자이",
@@ -3730,11 +3730,11 @@
       "complexNumber": 126726,
       "supplySpace": 128,
       "supplySpaceName": "128B㎡",
-      "articleNumber": "2664328230",
+      "articleNumber": "2664656797",
       "dealPrice": 450000,
       "dongName": "106동",
       "floorInfo": "고/34층",
-      "articleConfirmDate": "2026.11.26",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 3
@@ -3744,11 +3744,11 @@
       "complexNumber": 126726,
       "supplySpace": 128,
       "supplySpaceName": "128B㎡",
-      "articleNumber": "2664558552",
+      "articleNumber": "2664662287",
       "dealPrice": 460000,
       "dongName": "106동",
       "floorInfo": "32/34층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 26
@@ -3786,13 +3786,13 @@
       "complexNumber": 111515,
       "supplySpace": 107,
       "supplySpaceName": "107A㎡",
-      "articleNumber": "2662569757",
-      "dealPrice": 259000,
-      "dongName": "417동",
-      "floorInfo": "저/24층",
-      "articleConfirmDate": "2026.11.18",
+      "articleNumber": "2660542786",
+      "dealPrice": 255000,
+      "dongName": "418동",
+      "floorInfo": "저/27층",
+      "articleConfirmDate": "2026.11.09",
       "exposureStartDate": "",
-      "articleFeatureDescription": "33.남향 입주가능 초역세권 중심상가인접 에어콘풀",
+      "articleFeatureDescription": "33 풀에어컨 융무 컨디션 최상",
       "realtorCount": 1
     },
     {
@@ -3800,13 +3800,13 @@
       "complexNumber": 111515,
       "supplySpace": 107,
       "supplySpaceName": "107A㎡",
-      "articleNumber": "2660542786",
+      "articleNumber": "2662569757",
       "dealPrice": 259000,
-      "dongName": "418동",
-      "floorInfo": "저/27층",
-      "articleConfirmDate": "2026.11.09",
+      "dongName": "417동",
+      "floorInfo": "저/24층",
+      "articleConfirmDate": "2026.11.18",
       "exposureStartDate": "",
-      "articleFeatureDescription": "33 풀에어컨 융무 컨디션 최상",
+      "articleFeatureDescription": "33.남향 입주가능 초역세권 중심상가인접 에어콘풀",
       "realtorCount": 1
     },
     {
@@ -3912,14 +3912,14 @@
       "complexNumber": 111515,
       "supplySpace": 110,
       "supplySpaceName": "110D㎡",
-      "articleNumber": "",
+      "articleNumber": "2664716092",
       "dealPrice": 257000,
       "dongName": "403동",
       "floorInfo": "1/29층",
-      "articleConfirmDate": "2026.11.28",
+      "articleConfirmDate": "2026.11.29",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 68
+      "realtorCount": 69
     },
     {
       "complexName": "헬리오시티",
@@ -3930,10 +3930,24 @@
       "dealPrice": 257000,
       "dongName": "404동",
       "floorInfo": "저/29층",
-      "articleConfirmDate": "2026.11.27",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 2
+    },
+    {
+      "complexName": "헬리오시티",
+      "complexNumber": 111515,
+      "supplySpace": 126,
+      "supplySpaceName": "126A㎡",
+      "articleNumber": "",
+      "dealPrice": 275000,
+      "dongName": "410동",
+      "floorInfo": "중/29층",
+      "articleConfirmDate": "2026.11.28",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "",
+      "realtorCount": 8
     },
     {
       "complexName": "헬리오시티",
@@ -3962,20 +3976,6 @@
       "exposureStartDate": "",
       "articleFeatureDescription": "38 송파역2분내 남향 에어컨풀 고급인테리어 로얄층 채광좋음 로얄층",
       "realtorCount": 1
-    },
-    {
-      "complexName": "헬리오시티",
-      "complexNumber": 111515,
-      "supplySpace": 126,
-      "supplySpaceName": "126A㎡",
-      "articleNumber": "",
-      "dealPrice": 278000,
-      "dongName": "406동",
-      "floorInfo": "중/29층",
-      "articleConfirmDate": "2026.11.26",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 4
     },
     {
       "complexName": "파크리오",
@@ -4038,14 +4038,14 @@
       "complexNumber": 22675,
       "supplySpace": 109,
       "supplySpaceName": "109C㎡",
-      "articleNumber": "2664175637",
+      "articleNumber": "",
       "dealPrice": 267000,
       "dongName": "225동",
       "floorInfo": "저/33층",
-      "articleConfirmDate": "2026.11.26",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "32 추천매물 저층입주",
-      "realtorCount": 1
+      "articleFeatureDescription": "",
+      "realtorCount": 2
     },
     {
       "complexName": "파크리오",
@@ -4055,25 +4055,25 @@
       "articleNumber": "",
       "dealPrice": 268000,
       "dongName": "225동",
-      "floorInfo": "고/33층",
-      "articleConfirmDate": "2026.11.20",
+      "floorInfo": "저/33층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 2
+      "realtorCount": 10
     },
     {
       "complexName": "잠실엘스",
       "complexNumber": 22627,
       "supplySpace": 109,
       "supplySpaceName": "109A㎡",
-      "articleNumber": "",
+      "articleNumber": "2664635213",
       "dealPrice": 285000,
       "dongName": "162동",
       "floorInfo": "저/28층",
-      "articleConfirmDate": "2026.11.26",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 9
+      "articleFeatureDescription": "역세권 정원 뷰 학교인접",
+      "realtorCount": 1
     },
     {
       "complexName": "잠실엘스",
@@ -4108,28 +4108,28 @@
       "complexNumber": 22627,
       "supplySpace": 111,
       "supplySpaceName": "111C㎡",
-      "articleNumber": "",
+      "articleNumber": "2664560732",
       "dealPrice": 290000,
       "dongName": "151동",
-      "floorInfo": "저/18층",
-      "articleConfirmDate": "2026.11.27",
+      "floorInfo": "중/18층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 3
+      "articleFeatureDescription": "33급매,남향,올확장,채광굿,입주협의",
+      "realtorCount": 1
     },
     {
       "complexName": "잠실엘스",
       "complexNumber": 22627,
       "supplySpace": 111,
       "supplySpaceName": "111C㎡",
-      "articleNumber": "",
+      "articleNumber": "2664565445",
       "dealPrice": 290000,
       "dongName": "151동",
-      "floorInfo": "중/18층",
-      "articleConfirmDate": "2026.11.27",
+      "floorInfo": "저/18층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 2
+      "articleFeatureDescription": "33 올확장 입주급매 1순위 최대조정 남향좋은집 빠른진행 아늑함우선볼집",
+      "realtorCount": 1
     },
     {
       "complexName": "잠실엘스",
@@ -4177,15 +4177,15 @@
       "complexName": "리센츠",
       "complexNumber": 22746,
       "supplySpace": 109,
-      "supplySpaceName": "109C㎡",
-      "articleNumber": "",
+      "supplySpaceName": "109A㎡",
+      "articleNumber": "2664673061",
       "dealPrice": 315000,
-      "dongName": "240동",
-      "floorInfo": "중/29층",
-      "articleConfirmDate": "2026.11.27",
+      "dongName": "213동",
+      "floorInfo": "저/27층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 16
+      "articleFeatureDescription": "특급매 입주 로열동 중저층 최근특인테리어 개방감굿 조용한동 학교인근",
+      "realtorCount": 1
     },
     {
       "complexName": "리센츠",
@@ -4196,7 +4196,7 @@
       "dealPrice": 325000,
       "dongName": "204동",
       "floorInfo": "중/33층",
-      "articleConfirmDate": "2026.11.26",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
       "realtorCount": 5
@@ -4276,28 +4276,28 @@
       "complexNumber": 19127,
       "supplySpace": 110,
       "supplySpaceName": "110㎡",
-      "articleNumber": "2663893991",
+      "articleNumber": "2664333573",
       "dealPrice": 289000,
       "dongName": "312동",
       "floorInfo": "고/28층",
-      "articleConfirmDate": "2026.11.24",
+      "articleConfirmDate": "2026.11.26",
       "exposureStartDate": "",
-      "articleFeatureDescription": "내부 수리되어 컨디션 좋은 로얄동 확장형매물 세안고매매",
+      "articleFeatureDescription": "급매물.입주민 선호도1순위 로얄동. 동간거리 최장. 공원전망 최상.",
       "realtorCount": 1
     },
     {
       "complexName": "트리지움",
       "complexNumber": 19127,
       "supplySpace": 110,
-      "supplySpaceName": "110㎡",
+      "supplySpaceName": "110B㎡",
       "articleNumber": "",
       "dealPrice": 290000,
-      "dongName": "345동",
-      "floorInfo": "저/28층",
-      "articleConfirmDate": "2026.11.27",
+      "dongName": "321동",
+      "floorInfo": "5/31층",
+      "articleConfirmDate": "2026.11.17",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 9
+      "realtorCount": 8
     },
     {
       "complexName": "트리지움",
@@ -4307,11 +4307,11 @@
       "articleNumber": "",
       "dealPrice": 290000,
       "dongName": "312동",
-      "floorInfo": "중/28층",
-      "articleConfirmDate": "2026.11.27",
+      "floorInfo": "고/28층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 2
+      "realtorCount": 16
     },
     {
       "complexName": "올림픽선수기자촌",
@@ -4325,7 +4325,7 @@
       "articleConfirmDate": "",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
-      "realtorCount": 3
+      "realtorCount": 2
     },
     {
       "complexName": "올림픽선수기자촌",
@@ -4416,11 +4416,11 @@
       "complexNumber": 1303,
       "supplySpace": 107,
       "supplySpaceName": "107㎡",
-      "articleNumber": "2663317828",
+      "articleNumber": "2664621836",
       "dealPrice": 319000,
       "dongName": "608동",
       "floorInfo": "고/13층",
-      "articleConfirmDate": "2026.11.21",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
       "articleFeatureDescription": "빠른계약가능한 재건축단지",
       "realtorCount": 1
@@ -4430,13 +4430,13 @@
       "complexNumber": 1303,
       "supplySpace": 107,
       "supplySpaceName": "107㎡",
-      "articleNumber": "2664392837",
+      "articleNumber": "2664652713",
       "dealPrice": 320000,
-      "dongName": "608동",
-      "floorInfo": "10/13층",
-      "articleConfirmDate": "2026.11.27",
+      "dongName": "604동",
+      "floorInfo": "11/15층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "급매 34배정 조정가 이주비6억 관리처분인가 이주예정 현대건설 르베르",
+      "articleFeatureDescription": "34배정 이주비6억승계 현대르베르 관처완료 내년초이주 지분20.84",
       "realtorCount": 1
     },
     {
@@ -4444,14 +4444,28 @@
       "complexNumber": 1303,
       "supplySpace": 107,
       "supplySpaceName": "107㎡",
-      "articleNumber": "2664411349",
+      "articleNumber": "2664594275",
       "dealPrice": 320000,
-      "dongName": "602동",
-      "floorInfo": "12/15층",
-      "articleConfirmDate": "2026.11.27",
+      "dongName": "609동",
+      "floorInfo": "10/13층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "34배정 급매 고층 내년2월이주예정",
+      "articleFeatureDescription": "급매 34배정 조정가 이주비6억 관리처분인가 이주예정 현대건설 르베르",
       "realtorCount": 1
+    },
+    {
+      "complexName": "개포주공7단지",
+      "complexNumber": 1307,
+      "supplySpace": 100,
+      "supplySpaceName": "100㎡",
+      "articleNumber": "",
+      "dealPrice": 320000,
+      "dongName": "703동",
+      "floorInfo": "9/15층",
+      "articleConfirmDate": "2026.11.28",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "",
+      "realtorCount": 2
     },
     {
       "complexName": "개포주공7단지",
@@ -4484,15 +4498,29 @@
     {
       "complexName": "개포주공7단지",
       "complexNumber": 1307,
-      "supplySpace": 100,
-      "supplySpaceName": "100㎡",
-      "articleNumber": "2661958652",
+      "supplySpace": 114,
+      "supplySpaceName": "114㎡",
+      "articleNumber": "2664652992",
       "dealPrice": 320000,
-      "dongName": "707동",
-      "floorInfo": "고/15층",
-      "articleConfirmDate": "2026.11.16",
+      "dongName": "705동",
+      "floorInfo": "11/15층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "34신청 관처임박 시공사선정완료 입지최고",
+      "articleFeatureDescription": "34배정 이주비6억승계 현대르베르 관처완료 내년초이주 지분20.84",
+      "realtorCount": 1
+    },
+    {
+      "complexName": "개포주공7단지",
+      "complexNumber": 1307,
+      "supplySpace": 114,
+      "supplySpaceName": "114㎡",
+      "articleNumber": "2664597897",
+      "dealPrice": 324500,
+      "dongName": "704동",
+      "floorInfo": "11/15층",
+      "articleConfirmDate": "2026.11.28",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "34배정 조정가 이주비6억 관리처분인가 이주예정 현대건설 르베르",
       "realtorCount": 1
     },
     {
@@ -4510,32 +4538,32 @@
       "realtorCount": 1
     },
     {
-      "complexName": "개포주공7단지",
-      "complexNumber": 1307,
-      "supplySpace": 114,
-      "supplySpaceName": "114㎡",
-      "articleNumber": "2664224271",
-      "dealPrice": 324500,
-      "dongName": "704동",
-      "floorInfo": "11/15층",
-      "articleConfirmDate": "2026.11.26",
+      "complexName": "대치미도아파트",
+      "complexNumber": 105,
+      "supplySpace": 113,
+      "supplySpaceName": "113㎡",
+      "articleNumber": "",
+      "dealPrice": 340000,
+      "dongName": "101동",
+      "floorInfo": "고/14층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "34배정 조정가 이주비6억 관리처분인가 이주예정 현대건설 르베르",
-      "realtorCount": 1
+      "articleFeatureDescription": "",
+      "realtorCount": 2
     },
     {
-      "complexName": "개포주공7단지",
-      "complexNumber": 1307,
-      "supplySpace": 114,
-      "supplySpaceName": "114㎡",
-      "articleNumber": "2663870303",
-      "dealPrice": 324500,
-      "dongName": "706동",
-      "floorInfo": "고/15층",
-      "articleConfirmDate": "2026.11.24",
+      "complexName": "대치미도아파트",
+      "complexNumber": 105,
+      "supplySpace": 113,
+      "supplySpaceName": "113㎡",
+      "articleNumber": "",
+      "dealPrice": 340000,
+      "dongName": "102동",
+      "floorInfo": "중/14층",
+      "articleConfirmDate": "2026.11.28",
       "exposureStartDate": "",
-      "articleFeatureDescription": "강남권 개발 호재로 인한 미래가치 확실",
-      "realtorCount": 1
+      "articleFeatureDescription": "",
+      "realtorCount": 2
     },
     {
       "complexName": "대치미도아파트",
@@ -4549,34 +4577,6 @@
       "articleConfirmDate": "2026.11.27",
       "exposureStartDate": "",
       "articleFeatureDescription": "내부 수리되어 컨디션 깔끔 채광 나이스",
-      "realtorCount": 1
-    },
-    {
-      "complexName": "대치미도아파트",
-      "complexNumber": 105,
-      "supplySpace": 113,
-      "supplySpaceName": "113㎡",
-      "articleNumber": "2663829783",
-      "dealPrice": 350000,
-      "dongName": "102동",
-      "floorInfo": "중/14층",
-      "articleConfirmDate": "2026.11.24",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 9
-    },
-    {
-      "complexName": "대치미도아파트",
-      "complexNumber": 105,
-      "supplySpace": 113,
-      "supplySpaceName": "113㎡",
-      "articleNumber": "2664377369",
-      "dealPrice": 350000,
-      "dongName": "102동",
-      "floorInfo": "고/14층",
-      "articleConfirmDate": "2026.11.27",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "1차34 특올수리 대청학군 조합설립추진중",
       "realtorCount": 1
     },
     {
