@@ -107,6 +107,20 @@ export function openStore(filename = ':memory:') {
       generated_at TEXT NOT NULL,
       PRIMARY KEY(report_date, complex_number, supply_space_name)
     );
+    CREATE TABLE IF NOT EXISTS kb_prices (
+      complex_number INTEGER NOT NULL,
+      supply_space_name TEXT NOT NULL,
+      exclusive_area REAL NOT NULL,
+      price_date TEXT NOT NULL,
+      general_price INTEGER NOT NULL,
+      lower_price INTEGER NOT NULL,
+      upper_price INTEGER,
+      source_url TEXT,
+      imported_at TEXT NOT NULL,
+      PRIMARY KEY(complex_number, supply_space_name, price_date)
+    );
+    CREATE INDEX IF NOT EXISTS ix_kb_prices_latest
+      ON kb_prices(complex_number, supply_space_name, price_date DESC);
     CREATE TABLE IF NOT EXISTS data_quality_logs (
       id INTEGER PRIMARY KEY,
       created_at TEXT NOT NULL,

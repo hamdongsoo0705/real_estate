@@ -57,6 +57,38 @@ if ($collectExitCode -ne 0) {
 }
 
 Write-DailyLog 'Daily collection completed successfully.'
+Write-DailyLog 'Updating official apartment trades and KB price status.'
+$previousErrorActionPreference = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
+try {
+  & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'run-molit.ps1') -Action sync -Mode auto 2>&1 |
+    ForEach-Object { Write-DailyLog ([string]$_) }
+  $molitExitCode = $LASTEXITCODE
+} finally {
+  $ErrorActionPreference = $previousErrorActionPreference
+}
+if ($molitExitCode -ne 0) {
+  Write-DailyLog "WARNING: Official trade update failed with code $molitExitCode; previous data is preserved."
+}
+$previousErrorActionPreference = $ErrorActionPreference
+$ErrorActionPreference = 'Continue'
+try {
+  & npm.cmd run molit:merge 2>&1 | ForEach-Object { Write-DailyLog ([string]$_) }
+  $mappingReviewExitCode = $LASTEXITCODE
+  if ($mappingReviewExitCode -eq 0) {
+    & npm.cmd run molit:import 2>&1 | ForEach-Object { Write-DailyLog ([string]$_) }
+    $mappingImportExitCode = $LASTEXITCODE
+  } else { $mappingImportExitCode = $mappingReviewExitCode }
+  & npm.cmd run molit:stats 2>&1 | ForEach-Object { Write-DailyLog ([string]$_) }
+  $molitStatsExitCode = $LASTEXITCODE
+  & npm.cmd run kb:report 2>&1 | ForEach-Object { Write-DailyLog ([string]$_) }
+  $kbReportExitCode = $LASTEXITCODE
+} finally {
+  $ErrorActionPreference = $previousErrorActionPreference
+}
+if ($mappingImportExitCode -ne 0) { Write-DailyLog "WARNING: Area mapping review/import failed with code $mappingImportExitCode." }
+if ($molitStatsExitCode -ne 0) { Write-DailyLog "WARNING: Trade analysis failed with code $molitStatsExitCode." }
+if ($kbReportExitCode -ne 0) { Write-DailyLog "WARNING: KB price status failed with code $kbReportExitCode." }
 Write-DailyLog 'Analyzing listings and validating report files.'
 $previousErrorActionPreference = $ErrorActionPreference
 $ErrorActionPreference = 'Continue'
@@ -87,6 +119,13 @@ if ($publishExitCode -ne 0) {
 }
 
 Write-DailyLog 'GitHub publishing completed successfully.'
+try {
+  & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $PSScriptRoot 'backup-storage.ps1') 2>&1 |
+    ForEach-Object { Write-DailyLog ([string]$_) }
+  if ($LASTEXITCODE -ne 0) { Write-DailyLog "WARNING: Local database backup exited with code $LASTEXITCODE." }
+} catch {
+  Write-DailyLog "WARNING: Local database backup failed: $($_.Exception.Message)"
+}
 
 $scheduledWindow = ($runStartedAt.Hour -eq 4) -or
   ($runStartedAt.Hour -eq 5 -and $runStartedAt.Minute -le 30)

@@ -5,13 +5,9 @@ import { openStore } from './store.js';
 const root = path.resolve(import.meta.dirname, '../..');
 const config = JSON.parse(fs.readFileSync(path.join(root, 'molit-config.json'), 'utf8'));
 
-export function validateMapping(db, mapping, complexes, latestRows) {
+export function validateMapping(db, mapping, complexes) {
   const complex = complexes.find((item) => item.complexNumber === mapping.complexNumber);
   if (!complex) throw new Error(`Unknown Naver complex ${mapping.complexNumber}`);
-  if (!latestRows.some((row) => row.complexNumber === mapping.complexNumber
-    && row.supplySpaceName === mapping.supplySpaceName)) {
-    throw new Error(`Naver supply type not observed for ${mapping.complexNumber}/${mapping.supplySpaceName}`);
-  }
   if (mapping.status !== 'APPROVED' || !String(mapping.evidence ?? '').trim()) {
     throw new Error(`Missing manual approval and evidence for ${mapping.complexNumber}/${mapping.supplySpaceName}`);
   }
@@ -32,14 +28,13 @@ function main() {
   try {
     const source = JSON.parse(fs.readFileSync(path.join(root, 'molit-mappings.json'), 'utf8'));
     const complexes = JSON.parse(fs.readFileSync(path.join(root, 'complexes.json'), 'utf8'));
-    const latestRows = JSON.parse(fs.readFileSync(path.join(root, 'output', 'latest.json'), 'utf8')).rows;
     if (!Array.isArray(source.mappings)) throw new Error('molit-mappings.json mappings must be an array');
     const keys = new Set();
     for (const mapping of source.mappings) {
       const key = `${mapping.complexNumber}|${mapping.supplySpaceName}`;
       if (keys.has(key)) throw new Error(`Duplicate mapping ${key}`);
       keys.add(key);
-      validateMapping(db, mapping, complexes, latestRows);
+      validateMapping(db, mapping, complexes);
     }
     db.exec('BEGIN IMMEDIATE');
     try {

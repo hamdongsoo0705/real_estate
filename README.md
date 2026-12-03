@@ -4,15 +4,16 @@
 
 [현재 구조와 단계별 개발 계획](docs/PLATFORM_PLAN.md)을 먼저 참고하세요.
 
-[국토부 실거래 2단계 사용법](docs/molit-phase2.md)에는 공식 API 수집, 재실행, 단지·면적 매핑 검증과 현재 한계를 정리했습니다.
+[국토부 실거래 사용법](docs/molit-phase2.md)과 [통합 운영 안내](docs/OPERATIONS.md)를 참고하세요.
 
 ## 운영 순서
 
 1. `scripts/start-browser.ps1`이 수집용 Chrome을 준비합니다.
 2. `src/collect.js`가 `complexes.json`의 수집 준비 단지를 순회합니다. 화면에 나타난 후보군은 `output/candidates.json`, 기존 결과는 `output/latest.json`과 `output/latest.csv`에 저장합니다. 직전 정상 `latest.json`과 후보군은 `output/history/`에 보존합니다.
-3. `src/analyze.js`가 JSON/CSV 일치와 당일 수집 여부를 검사하고, 직전 정상 수집본과 비교합니다.
-4. `scripts/publish-github.ps1`이 파일 해시를 확인한 뒤 GitHub `data/`에 올립니다. `report_manifest.json`을 마지막에 올립니다.
-5. 기존 수집 성공 후 절전 확인 단계가 실행됩니다.
+3. 국토부 공식 API의 최근 계약월을 다시 조회하고, 주소·전용면적이 검증된 네이버 타입의 실거래 통계를 갱신합니다. KB 시세는 수동 입력본의 기준일을 점검합니다.
+4. `src/analyze.js`가 JSON/CSV 일치와 당일 수집 여부를 검사하고, 직전 정상 수집본·실거래·KB와 비교합니다.
+5. `scripts/publish-github.ps1`이 해시를 확인한 뒤 모든 분석 파일을 **하나의 GitHub 커밋**으로 올립니다. 이어 실거래 DB의 로컬 압축 백업을 만듭니다.
+6. 기존 수집 성공 후 절전 확인 단계가 실행됩니다.
 
 수집 실패 또는 분석 실패 시 새 결과는 업로드하지 않습니다. `output/logs/`와 `output/failures.json`을 확인하세요.
 
@@ -25,6 +26,11 @@ cd "C:\Users\hamdo\Documents\Codex\2026-08-17\referenced-chatgpt-conversation-th
 npm.cmd test
 npm.cmd run browser
 npm.cmd run collect
+npm.cmd run molit:sync -- -Mode auto
+npm.cmd run molit:merge
+npm.cmd run molit:import
+npm.cmd run molit:stats
+npm.cmd run kb:report
 npm.cmd run analyze
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/publish-github.ps1 -ValidateOnly
 npm.cmd run publish
@@ -39,24 +45,27 @@ npm.cmd run publish
 | `data/latest.json` | 기존 형식 `{generatedAt, rows, failures}`. `rows`는 공급타입별 최대 3건 |
 | `data/latest.csv` | 기존 12개 열. `latest.json.rows`와 정확히 일치하도록 검증 |
 | `data/candidates.json` | 화면에서 관측한 더 넓은 후보군과 단지별 관측 카드 수, 카드 수 제한 가능성 |
+| `data/complex_mapping.json` | 검증된 네이버 단지·공급타입과 국토부 단지·전용면적 매핑 |
+| `data/transaction_summary.json` | 2020년 이후 실거래 최저·최고·최근 값과 호가 비교. 미매핑은 제외 |
+| `data/kb_prices.json` | 수동 확인한 KB 시세와 기준일. 입력이 없으면 `MISSING_OR_STALE` |
 | `data/daily_analysis.json` | 요약, 공급타입별 관측 최저가, 변화, 세안고 후보, 잠정 급매, 품질 |
 | `data/daily_changes.json` | 직전 정상 수집본 대비 새로 관측·이번 수집에서 미관측·동일 매물 가격 변화 |
 | `data/tenant_candidates.json` | 세안고 관련 문구, 분류, 보증금·만기, 필요 자기자금 |
 | `data/bargain_candidates.json` | 일반·세안고 잠정 후보를 분리한 `generalRows`, `tenantRows`와 근거·주의사항 |
 | `data/data_quality.json` | 수집 범위와 누락·불확실성 표시 |
-| `data/daily_report.xlsx` | 요약, 공급타입 최저가, 가격 변화, 세안고, 일반·세안고 잠정 급매, 품질 시트 |
-| `data/report_manifest.json` | 수집시각, 파일별 SHA-256, 보고서 상태. 게시 완료 기준 |
+| `data/daily_report.xlsx` | 요약, 가격 변화, 급매·세안고, 5개 지역, 실거래, KB, 데이터 품질 등 14개 시트 |
+| `data/report_manifest.json` | 실행 ID, 수집시각, 파일별 SHA-256, 보고서 상태. 게시 완료 기준 |
 
 기존 행의 `dealPrice`는 만원, `supplySpace`는 공급면적 ㎡입니다. 후보군에만 `region`, `exclusiveArea`(전용면적 ㎡), `articleUrl`, `collectedAt`, `sourceText`가 추가됩니다. 확보하지 못한 값은 `null` 또는 빈 값입니다. 세안고 `deposit`과 `requiredCapital`도 만원이며, 부대비용을 포함하지 않습니다.
 
-`daily_analysis.json.areaMinimums`는 **관측된** 공급타입별 최저호가입니다. `changes.appeared`와 `changes.missing`은 새 등록과 실제 삭제를 확정하지 않습니다. 화면의 전체 매물 수와 수집 후보군이 일치한다고 검증되지 않았기 때문입니다. 매물번호가 없으면 단지·타입·동·층·가격을 보조키로 쓰므로 가격 변경이 새로 관측/미관측으로 분류될 수 있습니다. 세안고 분류는 광고 문구 기반이며 계약 상태 확정이 아닙니다. 실거래·KB 값은 1단계에서 `null`이고 잠정 급매를 확정 급매로 부르지 않습니다.
+`daily_analysis.json.areaMinimums`는 **관측된** 공급타입별 최저호가입니다. `changes.appeared`와 `changes.missing`은 새 등록과 실제 삭제를 확정하지 않습니다. 화면의 전체 매물 수와 수집 후보군이 일치한다고 검증되지 않았기 때문입니다. 매물번호가 없으면 단지·타입·동·층·가격을 보조키로 쓰므로 가격 변경이 새로 관측/미관측으로 분류될 수 있습니다. 세안고 분류는 광고 문구 기반이며 계약 상태 확정이 아닙니다. 미매핑 실거래와 미입력 KB 값은 `null`이며, 잠정 급매를 확정 급매로 부르지 않습니다.
 
 ## ChatGPT 일일 리포트 입력
 
-오전 6시 자동 리포트는 먼저 `data/report_manifest.json`을 읽고 `reportDateKst`가 오늘인지 확인합니다. 이어 `data/latest.json`과 `data/daily_analysis.json`의 `generatedAt`이 매니페스트와 같은지 확인합니다. 다르면 업로드가 미완료된 상태로 보고 최신 리포트 작성을 보류합니다. `data/data_quality.json`의 `issues`와 `fullInventoryVerified`를 읽고, `daily_analysis.json`의 이미 계산된 요약·면적별 최저가·가격 변화·후보 근거를 사용합니다. Excel은 내려받아 상세 검토할 때 사용합니다. 기존 `latest.json`/CSV를 직접 재계산하는 것은 예외 검증용으로만 사용합니다.
+오전 6시 자동 리포트는 먼저 `data/report_manifest.json`을 읽고 `reportDateKst`가 오늘인지 확인합니다. 이어 `data/latest.json`과 `data/daily_analysis.json`의 `generatedAt`이 매니페스트와 같은지, 실거래·KB 분석 파일이 같은 보고일인지 확인합니다. 다르면 업로드가 미완료된 상태로 보고 최신 리포트 작성을 보류합니다. `data/data_quality.json`의 `issues`와 `fullInventoryVerified`를 읽고, `daily_analysis.json`의 이미 계산된 요약·면적별 최저가·가격 변화·후보 근거를 사용합니다. Excel은 상세 검토용이며, 원본의 재계산은 예외 검증용입니다.
 
 ## 설정과 주의사항
 
-`complexes.json`의 53개 관심 단지는 임의로 변경하지 않습니다. `analysis-config.json`의 차순위 대비 할인율과 직전 최저가 하락률은 **잠정 후보 추출 기준**입니다. KB·실거래 할인율이 없는 상태에서 확정적인 투자 판단에 사용하지 마세요.
+`complexes.json`의 53개 관심 단지는 임의로 변경하지 않습니다. `analysis-config.json`의 할인율 임계값과 가중치는 **잠정 후보 추출 기준**입니다. KB 시세가 없거나 실거래 매핑이 없는 경우 해당 값은 점수에 넣지 않습니다. 현재 PC가 완전히 꺼져 있으면 예약 작업을 실행할 수 없습니다.
 
 현재 수집은 수집용 Chrome에 표시된 화면을 이용합니다. 네이버 화면 변경, 접근 제한, 카드 로딩 실패가 생기면 우회하지 않고 실패로 남깁니다. 신규 후보군도 실제 전체 매물의 전수 목록이라고 보증하지 않습니다.

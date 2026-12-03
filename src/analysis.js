@@ -87,6 +87,11 @@ export function analyze({ current, previous = null, candidates = null, previousC
   const previousRows = previous ? (previousMatches ? previousCandidates.rows : previous.rows) : [];
   const previousAt = previous?.generatedAt ?? null;
   const comparison = previous ? compareListings(currentRows, previousRows) : { appeared: [], missing: [], priceDown: [], priceUp: [] };
+  const comparisonScopeMatches = !previous || candidateMatches === previousMatches;
+  if (!comparisonScopeMatches) {
+    comparison.appeared = [];
+    comparison.missing = [];
+  }
   const areaGroups = areaMinimums(currentRows);
   const priorAreas = areaMinimums(previousRows);
   const areas = [...areaGroups].map(([key, group]) => {
@@ -170,6 +175,8 @@ export function analyze({ current, previous = null, candidates = null, previousC
   if (!candidateMatches) qualityIssues.push({ code: 'TOP3_ONLY', message: '후보군 파일이 없거나 수집 시각이 달라 상위 3개만 분석함' });
   if (!previous) qualityIssues.push({ code: 'NO_BASELINE', message: '비교할 직전 정상 수집본이 없음' });
   if (previous && !previousMatches) qualityIssues.push({ code: 'PREVIOUS_TOP3_ONLY', message: '직전 후보군이 없어 과거 비교 범위가 상위 3개임' });
+  if (!comparisonScopeMatches) qualityIssues.push({ code: 'INCOMPARABLE_LISTING_SCOPE',
+    message: '현재·직전 수집 범위가 달라 신규·미관측 매물 수를 계산하지 않음' });
   if (currentRows.some((row) => !String(row.articleNumber ?? '').trim())) qualityIssues.push({ code: 'MISSING_ARTICLE_NUMBER' });
   if (candidates?.scope === 'partial_merge') qualityIssues.push({ code: 'PARTIAL_MERGE' });
   const cappedComplexes = candidates?.coverage?.filter((item) => item.capped).map((item) => item.complexNumber) ?? [];
@@ -183,14 +190,16 @@ export function analyze({ current, previous = null, candidates = null, previousC
       configuredComplexCount: expected.size, currentTop3Count: current.rows.length,
       currentObservedCount: currentRows.length, previousObservedCount: previous ? previousRows.length : null,
       supplyTypeCount: areas.length, articleNumberRatePercent: safeRate(obtained, currentRows.length),
-      appearedCount: previous ? comparison.appeared.length : null, missingCount: previous ? comparison.missing.length : null,
+      appearedCount: previous && comparisonScopeMatches ? comparison.appeared.length : null,
+      missingCount: previous && comparisonScopeMatches ? comparison.missing.length : null,
       priceDownCount: previous ? comparison.priceDown.length : null, priceUpCount: previous ? comparison.priceUp.length : null,
       tenantCandidateCount: tenant.length, bargainCandidateCount: tentative.length,
       tenantBargainCandidateCount: tenantBargains.length,
     },
     disclaimer: '신규/미관측은 수집 화면에서의 변화이며 실제 등록/삭제 또는 거래 성사를 뜻하지 않음. 최저가도 수집 화면 내 관측 최저가임.',
     areaMinimums: areas,
-    changes: { ...comparison, appearedLabel: '새로 관측', missingLabel: '이번 수집에서 미관측', previousAt },
+    changes: { ...comparison, appearedLabel: '새로 관측', missingLabel: '이번 수집에서 미관측',
+      comparisonScopeMatches, previousAt },
     tenantCandidates: tenant,
     bargainCandidates: tentative,
     tenantBargainCandidates: tenantBargains,

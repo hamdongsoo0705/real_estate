@@ -37,19 +37,21 @@ function main() {
     });
     const sync = db.prepare(`SELECT COUNT(DISTINCT district_code || '-' || contract_month) AS partitionCount,
       MAX(attempted_at) AS lastSyncedAt FROM transaction_sync_history WHERE status='SUCCESS'`).get();
+    const mappedObservedCount = rows.filter((row) => row.currentAskMinimum).length;
     const result = { schemaVersion: 1, generatedAt: new Date().toISOString(),
       reportDate,
       timezone: 'Asia/Seoul', transactionPeriodStart: '2020-01-01', transactionPeriodEnd: cutoff,
       transactionLastSyncedAt: sync.lastSyncedAt, successfulPartitionCount: sync.partitionCount,
       listingCollectedAt: listings.generatedAt,
-      observedSupplyTypeCount: observedTypeCount, approvedSupplyTypeCount: rows.length,
+      observedSupplyTypeCount: observedTypeCount, approvedSupplyTypeCount: mappedObservedCount,
       analysisStatus: !listingFresh || !transactionFresh ? 'STALE_INPUT'
-        : rows.some((row) => row.transactions) ? 'PARTIAL_MAPPING' : 'MAPPING_REQUIRED',
+        : mappedObservedCount === observedTypeCount ? 'SUCCESS'
+          : mappedObservedCount ? 'PARTIAL_MAPPING' : 'MAPPING_REQUIRED',
       warnings: [
         ...(!listingFresh ? ['네이버 수집본이 KST 리포트 당일 생성되지 않아 현재 호가 비교를 중단했습니다.'] : []),
         ...(!transactionFresh ? ['국토부 증분 갱신이 KST 리포트 당일 완수되지 않아 현재 호가 비교를 중단했습니다.'] : []),
-        ...(rows.length < observedTypeCount ? [`관측된 ${observedTypeCount}개 공급타입 중 ${rows.length}개만 실거래 단지·면적 매핑이 검증됐습니다.`] : []),
-        ...(rows.length ? [] : ['승인된 단지·전용면적 매핑이 없어 가격 비교를 생성하지 않았습니다.']),
+        ...(mappedObservedCount < observedTypeCount ? [`관측된 ${observedTypeCount}개 공급타입 중 ${mappedObservedCount}개만 실거래 단지·면적 매핑이 검증됐습니다.`] : []),
+        ...(mappedObservedCount ? [] : ['승인된 단지·전용면적 매핑이 없어 가격 비교를 생성하지 않았습니다.']),
       ],
       rows };
     fs.mkdirSync(path.join(root, 'output'), { recursive: true });

@@ -15,8 +15,12 @@
     "molit:sync": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/run-molit.ps1 -Action sync",
     "molit:review": "node src/molit/review.js",
     "molit:verify": "node src/molit/verify-snapshots.js",
+    "molit:merge": "node src/molit/verify-snapshots.js --merge",
     "molit:import": "node src/molit/import-mappings.js",
     "molit:stats": "node src/molit/report.js",
+    "kb:template": "node src/kb.js template",
+    "kb:import": "node src/kb.js import",
+    "kb:report": "node src/kb-report.js",
     "test": "node --test"
   },
   "dependencies": {

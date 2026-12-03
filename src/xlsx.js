@@ -16,6 +16,10 @@ function sheetXml({ title, headers, rows }) {
   const renderRow = (values, index) => `<row r="${index}">${values.map((value, col) => {
     const ref = `${column(col)}${index}`;
     if (typeof value === 'number' && Number.isFinite(value)) return `<c r="${ref}" s="${index === 1 ? 1 : 2}"><v>${value}</v></c>`;
+    if (value && typeof value === 'object' && value.url) {
+      const url = String(value.url).replaceAll('"', '""');
+      return `<c r="${ref}"><f>HYPERLINK(&quot;${xml(url)}&quot;,&quot;열기&quot;)</f><v></v></c>`;
+    }
     return `<c r="${ref}" s="${index === 1 ? 1 : 0}" t="inlineStr"><is><t xml:space="preserve">${xml(value)}</t></is></c>`;
   }).join('')}</row>`;
   const allRows = [renderRow(headers, 1), ...rows.map((row, index) => renderRow(row, index + 2))].join('');
@@ -90,7 +94,7 @@ function asCell(value) {
 
 export function buildWorkbook(analysis) {
   const tabs = [
-    { title: '요약', headers: ['항목', '값'], rows: [
+    { title: 'Summary', headers: ['항목', '값'], rows: [
       ['수집일 (한국시간)', analysis.reportDateKst], ['수집시각 (UTC)', analysis.generatedAt],
       ['비교 수집시각 (UTC)', analysis.previousAt ?? '없음'], ['분석 범위', analysis.scope],
       ['기존 상세 매물 수', analysis.summary.currentTop3Count], ['관측 후보 수', analysis.summary.currentObservedCount],
@@ -99,32 +103,72 @@ export function buildWorkbook(analysis) {
       ['동일 매물 가격 인상', analysis.summary.priceUpCount], ['세안고 후보', analysis.summary.tenantCandidateCount],
       ['잠정 급매 후보', analysis.summary.bargainCandidateCount], ['범위 주의', analysis.disclaimer],
       ['잠정 세안고 급매 후보', analysis.summary.tenantBargainCandidateCount],
+      ['실거래 분석 상태', analysis.external?.transactions ?? 'UNAVAILABLE'],
+      ['실거래 최종 갱신', analysis.external?.transactionLastSyncedAt ?? '없음'],
+      ['KB 시세 상태', analysis.external?.kb ?? 'UNAVAILABLE'],
+      ['KB 시세 기준일', analysis.external?.kbPriceDate ?? '없음'],
     ] },
-    { title: '공급타입 최저가', headers: ['지역', '단지', '단지번호', '공급타입', '관측 매물 수', '최저호가 (만원)', '차순위 (만원)', '직전 최저가 (만원)', '최저가 변화 (만원)', '변화율 (%)'],
+    { title: 'Supply_Lows', headers: ['지역', '단지', '단지번호', '공급타입', '관측 매물 수', '최저호가 (만원)', '차순위 (만원)', '직전 최저가 (만원)', '최저가 변화 (만원)', '변화율 (%)'],
       rows: analysis.areaMinimums.map((row) => [row.region, row.complexName, row.complexNumber, row.supplySpaceName,
         row.observedListingCount, row.lowestDealPrice, row.secondLowestDealPrice, row.previousLowestDealPrice, row.lowestChange, row.lowestChangePercent].map(asCell)) },
-    { title: '가격 변화', headers: ['구분', '단지', '공급타입', '매물번호', '동', '층', '이전 가격 (만원)', '현재 가격 (만원)', '변화 (만원)'],
+    { title: 'Daily_Changes', headers: ['구분', '단지', '공급타입', '매물번호', '동', '층', '이전 가격 (만원)', '현재 가격 (만원)', '변화 (만원)'],
       rows: [
         ...analysis.changes.priceDown.map((row) => ['인하', row.complexName, row.supplySpaceName, row.articleNumber, row.dongName, row.floorInfo, row.previousDealPrice, row.dealPrice, row.change]),
         ...analysis.changes.priceUp.map((row) => ['인상', row.complexName, row.supplySpaceName, row.articleNumber, row.dongName, row.floorInfo, row.previousDealPrice, row.dealPrice, row.change]),
         ...analysis.changes.appeared.map((row) => ['새로 관측', row.complexName, row.supplySpaceName, row.articleNumber, row.dongName, row.floorInfo, '', row.dealPrice, '']),
         ...analysis.changes.missing.map((row) => ['이번 수집에서 미관측', row.complexName, row.supplySpaceName, row.articleNumber, row.dongName, row.floorInfo, row.dealPrice, '', '']),
       ].map((row) => row.map(asCell)) },
-    { title: '세안고 후보', headers: ['단지', '공급타입', '전용면적 (㎡)', '매물번호', '매매가 (만원)', '보증금 (만원)', '필요 자기자금 (만원)', '분류', '동', '층', '확인일', '중개사 수', '만기', '매물 링크', '원문'],
+    { title: 'Tenant_All', headers: ['단지', '공급타입', '전용면적 (㎡)', '매물번호', '매매가 (만원)', '보증금 (만원)', '필요 자기자금 (만원)', '분류', '동', '층', '확인일', '중개사 수', '만기', '매물 링크', '원문'],
       rows: analysis.tenantCandidates.map((row) => [row.complexName, row.supplySpaceName, row.exclusiveArea, row.articleNumber,
         row.dealPrice, row.deposit, row.requiredCapital, row.classification, row.dongName, row.floorInfo,
-        row.articleConfirmDate, row.realtorCount, row.leaseExpiry, row.articleUrl, row.originalDescription].map(asCell)) },
-    { title: '잠정 급매', headers: ['지역', '단지', '공급타입', '매물번호', '호가 (만원)', '차순위 대비 (%)', '직전 최저가 대비 하락 (%)', '동', '층', '근거', '주의사항'],
+        row.articleConfirmDate, row.realtorCount, row.leaseExpiry, row.articleUrl ? { url: row.articleUrl } : '', row.originalDescription].map(asCell)) },
+    { title: 'Bargain_TOP10', headers: ['지역', '단지', '공급타입', '매물번호', '호가 (만원)', 'KB 하위평균 대비 (%)', '최근 실거래 대비 (%)', '차순위 대비 (%)', '점수', '신뢰도 (%)', '동', '층', '근거', '주의사항', '링크'],
       rows: analysis.bargainCandidates.map((row) => [row.region, row.complexName, row.supplySpaceName, row.articleNumber,
-        row.dealPrice, row.secondPriceDiscountPercent, row.previousLowestDropPercent, row.dongName, row.floorInfo,
-        row.reasons, row.cautions].map(asCell)) },
-    { title: '세안고 급매', headers: ['단지', '공급타입', '매물번호', '호가 (만원)', '비교 호가 (만원)', '비교 호가 대비 (%)', '보증금 (만원)', '필요 자기자금 (만원)', '동', '층', '근거'],
+        row.dealPrice, row.kbLowerDiscountPercent, row.recentTransactionDiscountPercent,
+        row.secondPriceDiscountPercent, row.score, row.confidencePercent, row.dongName, row.floorInfo,
+        row.reasons, row.cautions, row.articleUrl ? { url: row.articleUrl } : ''].map(asCell)) },
+    { title: 'Tenant_TOP10', headers: ['단지', '공급타입', '매물번호', '호가 (만원)', '비교 호가 (만원)', '비교 호가 대비 (%)', '보증금 (만원)', '필요 자기자금 (만원)', '동', '층', '근거'],
       rows: analysis.tenantBargainCandidates.map((row) => [row.complexName, row.supplySpaceName, row.articleNumber,
         row.dealPrice, row.comparisonDealPrice, row.discountToComparisonPercent, row.deposit, row.requiredCapital,
         row.dongName, row.floorInfo, row.reasons].map(asCell)) },
-    { title: '데이터 품질', headers: ['코드', '내용'], rows: analysis.quality.issues.map((item) => [item.code,
+    { title: 'Data_Quality', headers: ['코드', '내용'], rows: analysis.quality.issues.map((item) => [item.code,
       item.message ?? JSON.stringify(item.complexes ?? item.count ?? '')]) },
   ];
+  const regionNames = [['마곡', 'Magok'], ['목동', 'Mokdong'], ['강남', 'Gangnam'],
+    ['서초', 'Seocho'], ['송파', 'Songpa']];
+  for (const [region, title] of regionNames) tabs.push({ title,
+    headers: ['단지', '단지번호', '공급타입', '전용면적 (㎡)', '호가 (만원)', '동', '층', '확인일',
+      '중개사 수', '과거 최저 실거래 (만원)', '과거 최고 실거래 (만원)', '최근 실거래 (만원)',
+      '최근 실거래 대비 할인 (%)', 'KB 일반가 (만원)', 'KB 하위평균가 (만원)', 'KB 기준일', '링크'],
+    rows: (analysis.regionRows ?? []).filter((row) => row.region === region).map((row) => [
+      row.complexName, row.complexNumber, row.supplySpaceName, row.exclusiveArea, row.dealPrice,
+      row.dongName, row.floorInfo, row.articleConfirmDate, row.realtorCount,
+      row.transaction?.lowest?.dealAmount, row.transaction?.highest?.dealAmount,
+      row.transaction?.latest?.dealAmount, row.recentTransactionDiscountPercent,
+      row.kbPrice?.generalPrice, row.kbPrice?.lowerPrice, row.kbPrice?.priceDate,
+      row.articleUrl ? { url: row.articleUrl } : '',
+    ].map(asCell)) });
+  tabs.push({ title: 'Transaction_Stats', headers: ['단지번호', '공급타입', '전용면적 (㎡)',
+    '거래수', '최저 (만원)', '최저 계약일', '최저 층', '최고 (만원)', '최고 계약일', '최고 층',
+    '최근 (만원)', '최근 계약일', '최근 층', '직거래 포함', '최근 30일', '최근 90일',
+    '90일 중앙값 (만원)', '실거래 갱신시각'],
+  rows: (analysis.areaMinimums ?? []).filter((row) => row.transaction).map((row) => [
+    row.complexNumber, row.supplySpaceName, row.exclusiveArea, row.transaction.validCount,
+    row.transaction.lowest?.dealAmount, row.transaction.lowest?.contractDate,
+    row.transaction.lowest?.floor, row.transaction.highest?.dealAmount,
+    row.transaction.highest?.contractDate, row.transaction.highest?.floor,
+    row.transaction.latest?.dealAmount, row.transaction.latest?.contractDate,
+    row.transaction.latest?.floor, row.transaction.latest?.directTrade ? '예' : '아니오',
+    row.transaction.recent30Count, row.transaction.recent90Count, row.transaction.recent90Median,
+    row.transaction.lastSyncedAt,
+  ].map(asCell)) });
+  tabs.push({ title: 'KB_Prices', headers: ['단지번호', '공급타입', '전용면적 (㎡)',
+    'KB 일반가 (만원)', 'KB 하위평균가 (만원)', 'KB 상위평균가 (만원)', '기준일', '호가 대비 일반가 할인 (%)', '호가 대비 하위평균 할인 (%)'],
+  rows: (analysis.areaMinimums ?? []).filter((row) => row.kbPrice).map((row) => [
+    row.complexNumber, row.supplySpaceName, row.exclusiveArea, row.kbPrice.generalPrice,
+    row.kbPrice.lowerPrice, row.kbPrice.upperPrice, row.kbPrice.priceDate,
+    row.kbGeneralDiscountPercent, row.kbLowerDiscountPercent,
+  ].map(asCell)) });
   const file = {
     '[Content_Types].xml': `<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${tabs.map((_, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`,
     '_rels/.rels': `<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`,

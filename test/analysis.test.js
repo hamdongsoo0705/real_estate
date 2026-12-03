@@ -56,3 +56,16 @@ test('observed type lows and tentative bargains preserve external missing values
   assert.equal(workbook.readUInt32LE(0), 0x04034b50);
   assert.ok(workbook.length > 2000);
 });
+
+test('a wider current candidate scope does not label prior top-three omissions as new listings', () => {
+  const current = { generatedAt: '2026-12-02T20:00:00Z', failures: [], rows: [row('10', 300000)] };
+  const previous = { generatedAt: '2026-12-01T20:00:00Z', failures: [], rows: [row('10', 310000)] };
+  const candidates = { generatedAt: current.generatedAt, scope: 'full_run', rows: [
+    row('10', 300000), row('20', 320000),
+  ] };
+  const result = analyze({ current, previous, candidates, complexes: [] });
+  assert.equal(result.summary.appearedCount, null);
+  assert.equal(result.changes.appeared.length, 0);
+  assert.equal(result.changes.comparisonScopeMatches, false);
+  assert.equal(result.changes.priceDown.length, 1);
+});

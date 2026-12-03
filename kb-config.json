@@ -1,0 +1,5 @@
+{
+  "maxAgeDays": 10,
+  "units": "만원",
+  "updateMethod": "manual_csv"
+}

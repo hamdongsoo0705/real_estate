@@ -4,6 +4,7 @@ import process from 'node:process';
 import { chromium } from 'playwright';
 import { parseRenderedCard, selectRenderedListings } from './dom-parser.js';
 import { toCsv } from './csv.js';
+import { parseSnapshot } from './molit/verify-snapshots.js';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const outDir = path.join(ROOT, 'output');
@@ -295,10 +296,13 @@ async function collectComplex(page, complex) {
     .first().waitFor({ state: 'visible', timeout: 30_000 });
   await page.waitForTimeout(1_000);
   await selectSaleOnly(page);
+  const snapshot = parseSnapshot(await page.content().catch(() => ''));
+  const naverAddress = snapshot ? { name: snapshot.name, legalDongCode: snapshot.legalDongCode,
+    jibun: snapshot.jibun } : null;
   const areaGroups = await targetAreaGroups(page);
   if (!areaGroups.length) {
     console.log(`[OK] ${complex.complexNumber}: no 30-39 pyeong supply area, selected 0 listings`);
-    return { rows: [], candidates: [], coverage: { complexNumber: Number(complex.complexNumber), observedCards: 0, capped: false } };
+    return { rows: [], candidates: [], coverage: { complexNumber: Number(complex.complexNumber), observedCards: 0, capped: false, naverAddress } };
   }
   const cardMap = new Map();
   let sortChanged = false;
@@ -318,7 +322,7 @@ async function collectComplex(page, complex) {
     .catch(() => false);
   if (!hasCombinedCards) {
     console.log(`[OK] ${complex.complexNumber}: target areas have no sale listings, selected 0 listings`);
-    return { rows: [], candidates: [], coverage: { complexNumber: Number(complex.complexNumber), observedCards: 0, capped: false } };
+    return { rows: [], candidates: [], coverage: { complexNumber: Number(complex.complexNumber), observedCards: 0, capped: false, naverAddress } };
   }
   const combinedSort = await selectLowestPriceSort(page);
   sortChanged ||= combinedSort.beforeFirst !== combinedSort.afterFirst;
@@ -385,7 +389,7 @@ async function collectComplex(page, complex) {
     };
   });
   console.log(`[OK] ${complex.complexNumber}: areas ${areaGroups.length}, accumulated ${cards.length}, price-sort ${sortChanged ? 'changed' : 'stable'}, selected ${rows.length} listings`);
-  return { rows, candidates, coverage: { complexNumber: Number(complex.complexNumber), observedCards: cards.length, candidateCount: candidates.length, capped: mayBeCapped } };
+  return { rows, candidates, coverage: { complexNumber: Number(complex.complexNumber), observedCards: cards.length, candidateCount: candidates.length, capped: mayBeCapped, naverAddress } };
 }
 
 async function main() {

@@ -70,13 +70,54 @@ function main() {
   const db = openStore(path.join(root, 'storage', 'molit.sqlite'));
   try {
     const complexes = JSON.parse(fs.readFileSync(path.join(root, 'complexes.json'), 'utf8'));
-    const latestRows = JSON.parse(fs.readFileSync(path.join(output, 'latest.json'), 'utf8')).rows;
+    const latest = JSON.parse(fs.readFileSync(path.join(output, 'latest.json'), 'utf8'));
+    const latestRows = latest.rows;
     const snapshots = new Map();
+    const candidateFile = path.join(output, 'candidates.json');
+    if (fs.existsSync(candidateFile)) {
+      const candidateData = JSON.parse(fs.readFileSync(candidateFile, 'utf8'));
+      if (candidateData.generatedAt === latest.generatedAt && candidateData.scope === 'full_run') {
+        for (const coverage of candidateData.coverage ?? []) {
+          if (!coverage.naverAddress) continue;
+          const areas = new Map();
+          for (const row of candidateData.rows.filter((item) => item.complexNumber === coverage.complexNumber)) {
+            if (!Number.isFinite(Number(row.exclusiveArea)) || Number(row.exclusiveArea) <= 0) continue;
+            if (!areas.has(row.supplySpaceName)) areas.set(row.supplySpaceName, new Set());
+            areas.get(row.supplySpaceName).add(Number(row.exclusiveArea));
+          }
+          snapshots.set(coverage.complexNumber, { ...coverage.naverAddress, areas });
+        }
+      }
+    }
     for (const complex of complexes) {
       const file = path.join(output, `failure-${complex.complexNumber}.html`);
-      if (fs.existsSync(file)) snapshots.set(complex.complexNumber, parseSnapshot(fs.readFileSync(file, 'utf8')));
+      if (!snapshots.has(complex.complexNumber) && fs.existsSync(file)) {
+        snapshots.set(complex.complexNumber, parseSnapshot(fs.readFileSync(file, 'utf8')));
+      }
     }
     const result = verifiedMappings(db, complexes, latestRows, snapshots, config.areaToleranceSqm);
+    if (process.argv.includes('--merge')) {
+      const filename = path.join(root, 'molit-mappings.json');
+      const existing = JSON.parse(fs.readFileSync(filename, 'utf8'));
+      const byType = new Map(existing.mappings.map((item) => [`${item.complexNumber}|${item.supplySpaceName}`, item]));
+      let added = 0;
+      const accepted = [];
+      for (const item of result.mappings) {
+        const id = `${item.complexNumber}|${item.supplySpaceName}`;
+        const previous = byType.get(id);
+        if (previous && (previous.aptSeq !== item.aptSeq || Math.abs(previous.exclusiveArea - item.exclusiveArea) > 0.005)) {
+          result.unresolved.push({ complexNumber: item.complexNumber, supplySpaceName: item.supplySpaceName,
+            reason: '기존 승인 매핑과 오늘 화면의 단지 ID 또는 전용면적이 다릅니다.' });
+          continue;
+        }
+        if (!previous) { byType.set(id, item); added += 1; }
+        accepted.push(item);
+      }
+      result.mappings = accepted;
+      if (added) fs.writeFileSync(filename, `${JSON.stringify({ schemaVersion: 1,
+        mappings: [...byType.values()] }, null, 2)}\n`);
+      console.log(`[OK] Added ${added} newly verified mappings; preserved ${existing.mappings.length} existing mappings`);
+    }
     fs.writeFileSync(path.join(output, 'molit-verified-snapshot-mappings.json'), `${JSON.stringify(result, null, 2)}\n`);
     console.log(`[OK] ${result.mappings.length} verified supply types; ${result.unresolved.length} unresolved checks`);
   } finally { db.close(); }

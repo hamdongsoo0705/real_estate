@@ -4,6 +4,7 @@ import crypto from 'node:crypto';
 import { analyze, kstDate } from './analysis.js';
 import { buildWorkbook } from './xlsx.js';
 import { toCsv } from './csv.js';
+import { enrichAnalysis } from './enrich.js';
 
 const root = path.resolve(import.meta.dirname, '..');
 const out = path.join(root, 'output');
@@ -45,8 +46,30 @@ async function main() {
   }
   const complexes = await readJson(path.join(root, 'complexes.json'));
   const settings = await readJson(path.join(root, 'analysis-config.json'));
-  const result = analyze({ current, previous, candidates, previousCandidates, complexes, settings });
+  const baseline = analyze({ current, previous, candidates, previousCandidates, complexes, settings });
+  const transactionInput = await optionalJson(path.join(out, 'transaction_summary.json'));
+  const kbInput = await optionalJson(path.join(out, 'kb_prices.json'));
+  const todayReport = (input) => {
+    try { return input?.reportDate === today && kstDate(input.generatedAt) === today; }
+    catch { return false; }
+  };
+  const transactionReport = todayReport(transactionInput) && transactionInput.listingCollectedAt === current.generatedAt
+    ? transactionInput : { schemaVersion: 1, generatedAt: new Date().toISOString(), reportDate: today,
+      analysisStatus: 'UNAVAILABLE', rows: [], warnings: ['당일 국토부 실거래 분석을 확인하지 못했습니다.'] };
+  const kbReport = todayReport(kbInput) ? kbInput
+    : { schemaVersion: 1, generatedAt: new Date().toISOString(), reportDate: today,
+      analysisStatus: 'UNAVAILABLE', rows: [], warnings: ['당일 KB 시세 분석을 확인하지 못했습니다.'] };
+  const result = enrichAnalysis(baseline, { current, candidates, transactions: transactionReport,
+    kb: kbReport, settings });
+  const externalPartial = !['SUCCESS', 'PARTIAL_MAPPING'].includes(result.external.transactions)
+    || result.external.kb !== 'SUCCESS';
+  result.analysisStatus = externalPartial ? 'EXTERNAL_DATA_PARTIAL' : 'SUCCESS_WITH_LIMITATIONS';
+  const mappings = await readJson(path.join(root, 'molit-mappings.json'));
   const data = {
+    'complex_mapping.json': { schemaVersion: 1, generatedAt: new Date().toISOString(),
+      reportDate: today, approvedCount: mappings.mappings.length, mappings: mappings.mappings },
+    'transaction_summary.json': transactionReport,
+    'kb_prices.json': kbReport,
     'daily_analysis.json': result,
     'daily_changes.json': { generatedAt: result.generatedAt, previousAt: result.previousAt, scope: result.scope, disclaimer: result.disclaimer, ...result.changes },
     'tenant_candidates.json': { generatedAt: result.generatedAt, scope: result.scope, rows: result.tenantCandidates },
@@ -54,9 +77,11 @@ async function main() {
       generalRows: result.bargainCandidates, tenantRows: result.tenantBargainCandidates },
     'data_quality.json': result.quality,
   };
-  const manifest = { generatedAt: result.generatedAt, reportDateKst: result.reportDateKst,
+  const manifest = { schemaVersion: 2, runId: crypto.randomUUID(), generatedAt: result.generatedAt, reportDateKst: result.reportDateKst,
     previousAt: result.previousAt, status: result.quality.status, files: {},
-    caveat: result.disclaimer };
+    analysisStatus: result.analysisStatus,
+    listingCount: current.rows.length, supplyTypeCount: result.summary.supplyTypeCount,
+    externalData: result.external, caveat: result.disclaimer };
   for (const [filename, value] of Object.entries(data)) {
     const bytes = Buffer.from(`${JSON.stringify(value, null, 2)}\n`);
     await fs.writeFile(path.join(out, filename), bytes);
