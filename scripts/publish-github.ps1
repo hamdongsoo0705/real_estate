@@ -64,6 +64,21 @@ function Publish-GitHubFile([string]$localPath, [string]$repositoryPath) {
     $sha = $existingSha.Trim()
   }
 
+  $gitHeader = [System.Text.Encoding]::UTF8.GetBytes("blob $($bytes.Length)`0")
+  $gitObject = New-Object byte[] ($gitHeader.Length + $bytes.Length)
+  [Array]::Copy($gitHeader, 0, $gitObject, 0, $gitHeader.Length)
+  [Array]::Copy($bytes, 0, $gitObject, $gitHeader.Length, $bytes.Length)
+  $sha1 = [System.Security.Cryptography.SHA1]::Create()
+  try {
+    $localGitSha = [BitConverter]::ToString($sha1.ComputeHash($gitObject)).Replace('-', '').ToLowerInvariant()
+  } finally {
+    $sha1.Dispose()
+  }
+  if ($sha -eq $localGitSha) {
+    Write-Host "Unchanged: $repositoryPath"
+    return
+  }
+
   $payload = @{
     message = "Update daily real-estate report $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss') KST"
     content = $content
