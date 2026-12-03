@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:03:07.931Z",
+  "generatedAt": "2026-12-03T03:15:56.405Z",
   "status": "LIMITED",
   "issues": [
     {
@@ -24,15 +24,43 @@
       ]
     },
     {
-      "code": "TOP3_ONLY",
-      "message": "후보군 파일이 없거나 수집 시각이 달라 상위 3개만 분석함"
+      "code": "PREVIOUS_TOP3_ONLY",
+      "message": "직전 후보군이 없어 과거 비교 범위가 상위 3개임"
     },
     {
-      "code": "NO_BASELINE",
-      "message": "비교할 직전 정상 수집본이 없음"
+      "code": "INCOMPARABLE_LISTING_SCOPE",
+      "message": "현재·직전 수집 범위가 달라 신규·미관측 매물 수를 계산하지 않음"
     },
     {
       "code": "MISSING_ARTICLE_NUMBER"
+    },
+    {
+      "code": "POSSIBLE_CARD_CAP",
+      "complexes": [
+        109799,
+        108359,
+        669,
+        236,
+        180280,
+        134062,
+        128527,
+        112228,
+        119219,
+        22853,
+        142155,
+        107613,
+        23759,
+        126726,
+        111515,
+        22675,
+        22627,
+        22746,
+        19127,
+        634,
+        1303,
+        1307,
+        105
+      ]
     },
     {
       "code": "FULL_INVENTORY_UNVERIFIED",
@@ -40,7 +68,7 @@
     },
     {
       "code": "MOLIT_PARTIAL_MAPPING",
-      "message": "160개 공급타입 중 106개 매핑 검증"
+      "message": "196개 공급타입 중 165개 매핑 검증"
     },
     {
       "code": "KB_PARTIAL",
@@ -65,12 +93,592 @@
       "complexName": "레이크팰리스"
     }
   ],
-  "candidateCoverage": [],
+  "candidateCoverage": [
+    {
+      "complexNumber": 107482,
+      "observedCards": 5,
+      "candidateCount": 5,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리1단지",
+        "legalDongCode": "1150010500",
+        "jibun": "734"
+      }
+    },
+    {
+      "complexNumber": 107960,
+      "observedCards": 3,
+      "candidateCount": 3,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리2단지",
+        "legalDongCode": "1150010500",
+        "jibun": "735"
+      }
+    },
+    {
+      "complexNumber": 107961,
+      "observedCards": 2,
+      "candidateCount": 2,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리3단지",
+        "legalDongCode": "1150010500",
+        "jibun": "736"
+      }
+    },
+    {
+      "complexNumber": 107483,
+      "observedCards": 4,
+      "candidateCount": 4,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리4단지",
+        "legalDongCode": "1150010500",
+        "jibun": "738"
+      }
+    },
+    {
+      "complexNumber": 107475,
+      "observedCards": 1,
+      "candidateCount": 1,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리5단지",
+        "legalDongCode": "1150010500",
+        "jibun": "740"
+      }
+    },
+    {
+      "complexNumber": 107506,
+      "observedCards": 5,
+      "candidateCount": 5,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리6단지",
+        "legalDongCode": "1150010500",
+        "jibun": "743"
+      }
+    },
+    {
+      "complexNumber": 107477,
+      "observedCards": 4,
+      "candidateCount": 3,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리7단지",
+        "legalDongCode": "1150010500",
+        "jibun": "743-4"
+      }
+    },
+    {
+      "complexNumber": 112211,
+      "observedCards": 11,
+      "candidateCount": 11,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리8단지",
+        "legalDongCode": "1150010500",
+        "jibun": "741"
+      }
+    },
+    {
+      "complexNumber": 131224,
+      "observedCards": 25,
+      "candidateCount": 24,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리9단지",
+        "legalDongCode": "1150010500",
+        "jibun": "744"
+      }
+    },
+    {
+      "complexNumber": 112279,
+      "observedCards": 2,
+      "candidateCount": 2,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리10단지",
+        "legalDongCode": "1150010500",
+        "jibun": "747"
+      }
+    },
+    {
+      "complexNumber": 112280,
+      "observedCards": 0,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리11단지",
+        "legalDongCode": "1150010500",
+        "jibun": "746"
+      }
+    },
+    {
+      "complexNumber": 112281,
+      "observedCards": 2,
+      "candidateCount": 2,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리12단지",
+        "legalDongCode": "1150010500",
+        "jibun": "746-1"
+      }
+    },
+    {
+      "complexNumber": 109799,
+      "observedCards": 30,
+      "candidateCount": 29,
+      "capped": true,
+      "naverAddress": {
+        "name": "마곡13단지힐스테이트마스터",
+        "legalDongCode": "1150010500",
+        "jibun": "748"
+      }
+    },
+    {
+      "complexNumber": 107504,
+      "observedCards": 10,
+      "candidateCount": 10,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리14단지",
+        "legalDongCode": "1150010500",
+        "jibun": "750"
+      }
+    },
+    {
+      "complexNumber": 107505,
+      "observedCards": 10,
+      "candidateCount": 10,
+      "capped": false,
+      "naverAddress": {
+        "name": "마곡엠밸리15단지",
+        "legalDongCode": "1150010500",
+        "jibun": "751"
+      }
+    },
+    {
+      "complexNumber": 108359,
+      "observedCards": 30,
+      "candidateCount": 29,
+      "capped": true,
+      "naverAddress": {
+        "name": "마곡힐스테이트",
+        "legalDongCode": "1150010500",
+        "jibun": "1589"
+      }
+    },
+    {
+      "complexNumber": 652,
+      "observedCards": 14,
+      "candidateCount": 14,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지1단지",
+        "legalDongCode": "1147010200",
+        "jibun": "901"
+      }
+    },
+    {
+      "complexNumber": 653,
+      "observedCards": 11,
+      "candidateCount": 11,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지2단지",
+        "legalDongCode": "1147010200",
+        "jibun": "902"
+      }
+    },
+    {
+      "complexNumber": 654,
+      "observedCards": 20,
+      "candidateCount": 17,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지3단지",
+        "legalDongCode": "1147010200",
+        "jibun": "903"
+      }
+    },
+    {
+      "complexNumber": 655,
+      "observedCards": 11,
+      "candidateCount": 7,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지4단지",
+        "legalDongCode": "1147010200",
+        "jibun": "904"
+      }
+    },
+    {
+      "complexNumber": 656,
+      "observedCards": 15,
+      "candidateCount": 15,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지5단지",
+        "legalDongCode": "1147010200",
+        "jibun": "912"
+      }
+    },
+    {
+      "complexNumber": 658,
+      "observedCards": 8,
+      "candidateCount": 7,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지6단지",
+        "legalDongCode": "1147010200",
+        "jibun": "911"
+      }
+    },
+    {
+      "complexNumber": 659,
+      "observedCards": 16,
+      "candidateCount": 16,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지7단지",
+        "legalDongCode": "1147010200",
+        "jibun": "925"
+      }
+    },
+    {
+      "complexNumber": 440,
+      "observedCards": 6,
+      "candidateCount": 5,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지8단지",
+        "legalDongCode": "1147010100",
+        "jibun": "314"
+      }
+    },
+    {
+      "complexNumber": 959,
+      "observedCards": 19,
+      "candidateCount": 17,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지9단지",
+        "legalDongCode": "1147010100",
+        "jibun": "312"
+      }
+    },
+    {
+      "complexNumber": 664,
+      "observedCards": 10,
+      "candidateCount": 10,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지10단지",
+        "legalDongCode": "1147010100",
+        "jibun": "311-1"
+      }
+    },
+    {
+      "complexNumber": 22959,
+      "observedCards": 0,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지11단지",
+        "legalDongCode": "1147010100",
+        "jibun": "325"
+      }
+    },
+    {
+      "complexNumber": 666,
+      "observedCards": 0,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지12단지",
+        "legalDongCode": "1147010100",
+        "jibun": "326"
+      }
+    },
+    {
+      "complexNumber": 438,
+      "observedCards": 11,
+      "candidateCount": 11,
+      "capped": false,
+      "naverAddress": {
+        "name": "목동신시가지13단지",
+        "legalDongCode": "1147010100",
+        "jibun": "327"
+      }
+    },
+    {
+      "complexNumber": 669,
+      "observedCards": 30,
+      "candidateCount": 29,
+      "capped": true,
+      "naverAddress": {
+        "name": "목동신시가지14단지",
+        "legalDongCode": "1147010100",
+        "jibun": "329"
+      }
+    },
+    {
+      "complexNumber": 236,
+      "observedCards": 60,
+      "candidateCount": 42,
+      "capped": true,
+      "naverAddress": {
+        "name": "은마",
+        "legalDongCode": "1168010600",
+        "jibun": "316"
+      }
+    },
+    {
+      "complexNumber": 11698,
+      "observedCards": 27,
+      "candidateCount": 21,
+      "capped": false,
+      "naverAddress": {
+        "name": "도곡렉슬",
+        "legalDongCode": "1168011800",
+        "jibun": "527"
+      }
+    },
+    {
+      "complexNumber": 180280,
+      "observedCards": 135,
+      "candidateCount": 97,
+      "capped": true,
+      "naverAddress": {
+        "name": "래미안대치팰리스",
+        "legalDongCode": "1168010600",
+        "jibun": "1027"
+      }
+    },
+    {
+      "complexNumber": 134062,
+      "observedCards": 85,
+      "candidateCount": 68,
+      "capped": true,
+      "naverAddress": {
+        "name": "디에이치퍼스티어아이파크",
+        "legalDongCode": "1168010300",
+        "jibun": "660-1"
+      }
+    },
+    {
+      "complexNumber": 128527,
+      "observedCards": 30,
+      "candidateCount": 26,
+      "capped": true,
+      "naverAddress": {
+        "name": "개포자이프레지던스",
+        "legalDongCode": "1168010300",
+        "jibun": "1284"
+      }
+    },
+    {
+      "complexNumber": 112228,
+      "observedCards": 42,
+      "candidateCount": 34,
+      "capped": true,
+      "naverAddress": {
+        "name": "래미안블레스티지",
+        "legalDongCode": "1168010300",
+        "jibun": "1280"
+      }
+    },
+    {
+      "complexNumber": 119219,
+      "observedCards": 60,
+      "candidateCount": 44,
+      "capped": true,
+      "naverAddress": {
+        "name": "개포래미안포레스트",
+        "legalDongCode": "1168010300",
+        "jibun": "1282"
+      }
+    },
+    {
+      "complexNumber": 19418,
+      "observedCards": 26,
+      "candidateCount": 17,
+      "capped": false,
+      "naverAddress": {
+        "name": "대치아이파크",
+        "legalDongCode": "1168010600",
+        "jibun": "888"
+      }
+    },
+    {
+      "complexNumber": 22853,
+      "observedCards": 30,
+      "candidateCount": 25,
+      "capped": true,
+      "naverAddress": {
+        "name": "반포자이",
+        "legalDongCode": "1165010700",
+        "jibun": "20-43"
+      }
+    },
+    {
+      "complexNumber": 142155,
+      "observedCards": 68,
+      "candidateCount": 57,
+      "capped": true,
+      "naverAddress": {
+        "name": "래미안원베일리",
+        "legalDongCode": "1165010700",
+        "jibun": "1"
+      }
+    },
+    {
+      "complexNumber": 107613,
+      "observedCards": 60,
+      "candidateCount": 52,
+      "capped": true,
+      "naverAddress": {
+        "name": "아크로리버파크",
+        "legalDongCode": "1165010700",
+        "jibun": "2-12"
+      }
+    },
+    {
+      "complexNumber": 23759,
+      "observedCards": 30,
+      "candidateCount": 25,
+      "capped": true,
+      "naverAddress": {
+        "name": "래미안퍼스티지",
+        "legalDongCode": "1165010700",
+        "jibun": "18-1"
+      }
+    },
+    {
+      "complexNumber": 126726,
+      "observedCards": 39,
+      "candidateCount": 32,
+      "capped": true,
+      "naverAddress": {
+        "name": "서초그랑자이",
+        "legalDongCode": "1165010800",
+        "jibun": "1757"
+      }
+    },
+    {
+      "complexNumber": 111515,
+      "observedCards": 89,
+      "candidateCount": 71,
+      "capped": true,
+      "naverAddress": {
+        "name": "헬리오시티",
+        "legalDongCode": "1171010700",
+        "jibun": "913"
+      }
+    },
+    {
+      "complexNumber": 22675,
+      "observedCards": 59,
+      "candidateCount": 32,
+      "capped": true,
+      "naverAddress": {
+        "name": "파크리오",
+        "legalDongCode": "1171010200",
+        "jibun": "17"
+      }
+    },
+    {
+      "complexNumber": 22627,
+      "observedCards": 29,
+      "candidateCount": 8,
+      "capped": true,
+      "naverAddress": {
+        "name": "잠실엘스",
+        "legalDongCode": "1171010100",
+        "jibun": "19"
+      }
+    },
+    {
+      "complexNumber": 22746,
+      "observedCards": 40,
+      "candidateCount": 27,
+      "capped": true,
+      "naverAddress": {
+        "name": "리센츠",
+        "legalDongCode": "1171010100",
+        "jibun": "22"
+      }
+    },
+    {
+      "complexNumber": 19127,
+      "observedCards": 30,
+      "candidateCount": 12,
+      "capped": true,
+      "naverAddress": {
+        "name": "트리지움",
+        "legalDongCode": "1171010100",
+        "jibun": "35"
+      }
+    },
+    {
+      "complexNumber": 104607,
+      "observedCards": 0,
+      "capped": false,
+      "naverAddress": {
+        "name": "레이크팰리스",
+        "legalDongCode": "4413136000",
+        "jibun": "탑원리 109-1"
+      }
+    },
+    {
+      "complexNumber": 634,
+      "observedCards": 30,
+      "candidateCount": 30,
+      "capped": true,
+      "naverAddress": {
+        "name": "올림픽선수기자촌",
+        "legalDongCode": "1171011100",
+        "jibun": "89"
+      }
+    },
+    {
+      "complexNumber": 1303,
+      "observedCards": 30,
+      "candidateCount": 29,
+      "capped": true,
+      "naverAddress": {
+        "name": "개포주공6단지",
+        "legalDongCode": "1168010300",
+        "jibun": "185"
+      }
+    },
+    {
+      "complexNumber": 1307,
+      "observedCards": 30,
+      "candidateCount": 28,
+      "capped": true,
+      "naverAddress": {
+        "name": "개포주공7단지",
+        "legalDongCode": "1168010300",
+        "jibun": "185"
+      }
+    },
+    {
+      "complexNumber": 105,
+      "observedCards": 31,
+      "candidateCount": 12,
+      "capped": true,
+      "naverAddress": {
+        "name": "한보미도맨션1,2차",
+        "legalDongCode": "1168010600",
+        "jibun": "511"
+      }
+    }
+  ],
   "fullInventoryVerified": false,
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
-    "transactionLastSyncedAt": "2026-12-03T02:00:55.475Z",
-    "approvedTransactionTypeCount": 106,
+    "transactionLastSyncedAt": "2026-12-03T03:16:02.303Z",
+    "approvedTransactionTypeCount": 165,
     "kb": "MISSING_OR_STALE",
     "kbPriceDate": null,
     "currentKbTypeCount": 0

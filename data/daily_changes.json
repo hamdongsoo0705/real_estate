@@ -1,12 +1,13 @@
 {
-  "generatedAt": "2026-12-02T20:03:07.931Z",
-  "previousAt": null,
-  "scope": "top3_only",
+  "generatedAt": "2026-12-03T03:15:56.405Z",
+  "previousAt": "2026-12-02T20:03:07.931Z",
+  "scope": "observed_candidates",
   "disclaimer": "신규/미관측은 수집 화면에서의 변화이며 실제 등록/삭제 또는 거래 성사를 뜻하지 않음. 최저가도 수집 화면 내 관측 최저가임.",
   "appeared": [],
   "missing": [],
   "priceDown": [],
   "priceUp": [],
   "appearedLabel": "새로 관측",
-  "missingLabel": "이번 수집에서 미관측"
+  "missingLabel": "이번 수집에서 미관측",
+  "comparisonScopeMatches": false
 }
