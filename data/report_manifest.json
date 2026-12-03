@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-02T20:03:07.931Z",
+  "reportDateKst": "2026-12-03",
+  "previousAt": null,
+  "status": "LIMITED",
+  "files": {
+    "daily_analysis.json": "bb7369f57e6f6f7069645039c9d02f657d25f8eaef10610ef0918aa996ed65a8",
+    "daily_changes.json": "5c0c5857801f34ec03dbe4cb1bbc5d8e74f435ff316b4e778af9fb49b861f917",
+    "tenant_candidates.json": "3c3356fb52b653c128c789db2f6d80d4215f7e2053af7701590eda2fc614b30b",
+    "bargain_candidates.json": "2fdb9200cd08d6788460ce3307912424bbfc2496c5675629b065c1100abdb1a6",
+    "data_quality.json": "8922d318599422104554dfad18296d7797b1a9f5c2d6952f8afee8816becbe0d",
+    "daily_report.xlsx": "cc54120c75458c61111be1529eb3566f452e31f3975b9ceff2b326ac0f1f3248",
+    "latest.json": "42293ef67ec2e62bb87a9c1a3f0c65effa8757a5ec0ac7869c64202d4c69ae88",
+    "latest.csv": "f8f0c743d893b97fd899a5c8184952fa41a8d378dbd044818e28b4d85315883f"
+  },
+  "caveat": "신규/미관측은 수집 화면에서의 변화이며 실제 등록/삭제 또는 거래 성사를 뜻하지 않음. 최저가도 수집 화면 내 관측 최저가임."
+}

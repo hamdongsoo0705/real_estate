@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-12-02T20:03:07.931Z",
+  "status": "LIMITED",
+  "issues": [
+    {
+      "code": "NO_LISTING_ROWS",
+      "complexes": [
+        {
+          "complexNumber": 112280,
+          "complexName": "마곡엠밸리11단지"
+        },
+        {
+          "complexNumber": 22959,
+          "complexName": "목동신시가지11단지"
+        },
+        {
+          "complexNumber": 666,
+          "complexName": "목동신시가지12단지"
+        },
+        {
+          "complexNumber": 104607,
+          "complexName": "레이크팰리스"
+        }
+      ]
+    },
+    {
+      "code": "TOP3_ONLY",
+      "message": "후보군 파일이 없거나 수집 시각이 달라 상위 3개만 분석함"
+    },
+    {
+      "code": "NO_BASELINE",
+      "message": "비교할 직전 정상 수집본이 없음"
+    },
+    {
+      "code": "MISSING_ARTICLE_NUMBER"
+    },
+    {
+      "code": "FULL_INVENTORY_UNVERIFIED",
+      "message": "화면 표시 카드와 실제 전체 매물의 일치 여부는 검증되지 않음"
+    }
+  ],
+  "missingComplexes": [
+    {
+      "complexNumber": 112280,
+      "complexName": "마곡엠밸리11단지"
+    },
+    {
+      "complexNumber": 22959,
+      "complexName": "목동신시가지11단지"
+    },
+    {
+      "complexNumber": 666,
+      "complexName": "목동신시가지12단지"
+    },
+    {
+      "complexNumber": 104607,
+      "complexName": "레이크팰리스"
+    }
+  ],
+  "candidateCoverage": [],
+  "fullInventoryVerified": false,
+  "externalData": {
+    "molit": "미연동",
+    "kb": "미연동"
+  }
+}

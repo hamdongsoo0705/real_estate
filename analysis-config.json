@@ -1,0 +1,5 @@
+{
+  "minSecondPriceDiscountPercent": 2,
+  "minDailyLowDropPercent": 1,
+  "comment": "Only observed listing prices are used in Phase 1. KB and transaction discounts remain null."
+}

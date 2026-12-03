@@ -5,7 +5,12 @@
   "type": "module",
   "description": "Playwright-based Naver Pay real-estate listing collector",
   "scripts": {
+    "browser": "powershell -ExecutionPolicy Bypass -File scripts/start-browser.ps1",
+    "register": "node src/register.js",
+    "schedule": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-scheduled-task.ps1",
+    "publish": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/publish-github.ps1",
     "collect": "node src/collect.js",
+    "analyze": "node src/analyze.js",
     "test": "node --test"
   },
   "dependencies": {
