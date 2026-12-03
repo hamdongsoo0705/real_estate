@@ -2,6 +2,6 @@
   "minSecondPriceDiscountPercent": 2,
   "minDailyLowDropPercent": 1,
   "bargainDiscountThresholdPercent": 2,
-  "bargainWeights": { "kbLower": 5, "recentTrade": 4, "recent90Median": 3, "secondPrice": 2, "previousLowDrop": 1 },
-  "comment": "Only verified, current external data contributes to tentative candidate scores."
+  "bargainWeights": { "recentTrade": 4, "recent90Median": 3, "secondPrice": 2, "previousLowDrop": 1 },
+  "comment": "Only verified official trades and observed listing prices contribute to tentative candidate scores."
 }

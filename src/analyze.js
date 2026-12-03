@@ -48,7 +48,6 @@ async function main() {
   const settings = await readJson(path.join(root, 'analysis-config.json'));
   const baseline = analyze({ current, previous, candidates, previousCandidates, complexes, settings });
   const transactionInput = await optionalJson(path.join(out, 'transaction_summary.json'));
-  const kbInput = await optionalJson(path.join(out, 'kb_prices.json'));
   const todayReport = (input) => {
     try { return input?.reportDate === today && kstDate(input.generatedAt) === today; }
     catch { return false; }
@@ -56,20 +55,17 @@ async function main() {
   const transactionReport = todayReport(transactionInput) && transactionInput.listingCollectedAt === current.generatedAt
     ? transactionInput : { schemaVersion: 1, generatedAt: new Date().toISOString(), reportDate: today,
       analysisStatus: 'UNAVAILABLE', rows: [], warnings: ['당일 국토부 실거래 분석을 확인하지 못했습니다.'] };
-  const kbReport = todayReport(kbInput) ? kbInput
-    : { schemaVersion: 1, generatedAt: new Date().toISOString(), reportDate: today,
-      analysisStatus: 'UNAVAILABLE', rows: [], warnings: ['당일 KB 시세 분석을 확인하지 못했습니다.'] };
-  const result = enrichAnalysis(baseline, { current, candidates, transactions: transactionReport,
-    kb: kbReport, settings });
-  const externalPartial = !['SUCCESS', 'PARTIAL_MAPPING'].includes(result.external.transactions)
-    || result.external.kb !== 'SUCCESS';
+  const result = enrichAnalysis(baseline, { current, candidates, transactions: transactionReport, settings });
+  const externalPartial = !['SUCCESS', 'PARTIAL_MAPPING'].includes(result.external.transactions);
   result.analysisStatus = externalPartial ? 'EXTERNAL_DATA_PARTIAL' : 'SUCCESS_WITH_LIMITATIONS';
   const mappings = await readJson(path.join(root, 'molit-mappings.json'));
   const data = {
     'complex_mapping.json': { schemaVersion: 1, generatedAt: new Date().toISOString(),
       reportDate: today, approvedCount: mappings.mappings.length, mappings: mappings.mappings },
     'transaction_summary.json': transactionReport,
-    'kb_prices.json': kbReport,
+    'kb_prices.json': { schemaVersion: 1, generatedAt: result.generatedAt, reportDate: today,
+      analysisStatus: 'NOT_USED', rows: [],
+      message: 'KB 시세 비교는 사용자의 요청에 따라 비활성화했습니다. 실거래가 비교를 사용합니다.' },
     'daily_analysis.json': result,
     'daily_changes.json': { generatedAt: result.generatedAt, previousAt: result.previousAt, scope: result.scope, disclaimer: result.disclaimer, ...result.changes },
     'tenant_candidates.json': { generatedAt: result.generatedAt, scope: result.scope, rows: result.tenantCandidates },

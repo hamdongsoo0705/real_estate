@@ -2,26 +2,13 @@
 
 ## 매일 아침
 
-Windows 작업 스케줄러의 `Naver Real Estate Daily Collection`이 한국시간 04:50에 `scripts/daily-collect.ps1`을 실행한다. Chrome 화면 수집 → 국토부 최근 계약월 재조회 → 단지·면적 검증 → KB 수동 입력본 확인 → 분석·Excel 생성 → GitHub 한 커밋 업로드 → 로컬 DB 압축 백업 순서다. PC가 완전히 꺼져 있으면 실행되지 않는다. 절전 상태에서는 예약 작업의 깨우기 설정이 필요하다.
+Windows 작업 스케줄러의 `Naver Real Estate Daily Collection`이 한국시간 04:50에 `scripts/daily-collect.ps1`을 실행한다. Chrome 화면 수집 → 국토부 최근 계약월 재조회 → 단지·면적 검증 → 분석·Excel 생성 → GitHub 한 커밋 업로드 → 로컬 DB 압축 백업 순서다. PC가 완전히 꺼져 있으면 실행되지 않는다. 절전 상태에서는 예약 작업의 깨우기 설정이 필요하다.
 
-국토부 갱신 실패는 기존 정상 월별 거래를 지우지 않는다. 분석에는 `STALE_INPUT`을 기록하고 해당 실거래 대비 호가 비교를 비운다. KB 입력이 없거나 오래됐으면 `MISSING_OR_STALE`로 표시하며 할인율을 만들지 않는다. 네이버 수집이나 필수 분석 검증 실패 시 GitHub 게시를 중단한다.
+국토부 갱신 실패는 기존 정상 월별 거래를 지우지 않는다. 분석에는 `STALE_INPUT`을 기록하고 해당 실거래 대비 호가 비교를 비운다. 네이버 수집이나 필수 분석 검증 실패 시 GitHub 게시를 중단한다.
 
-## 수동 KB 시세 입력
+## 시세 비교 기준
 
-[KB부동산의 해당 단지 시세 화면](https://kbland.kr/)에서 단지와 전용면적을 직접 확인한다. 공개적으로 확인 가능한 공식 단지별 시세 API 접근 권한이 확보되지 않았으므로 자동 수집하지 않는다. CSV 입력 기능을 사용한다.
-
-1. 프로젝트 폴더에서 `npm.cmd run kb:template`을 실행한다. `output/kb_prices_input.csv`를 만들거나 새로 검증된 공급타입만 추가한다. 기존 입력값은 유지하므로 매핑이 늘어난 뒤 다시 실행해도 된다.
-2. `complexNumber`, `supplySpaceName`, `exclusiveArea`가 채워진 행에서 KB 시세를 확인한 타입의 `priceDate`, `generalPrice`, `lowerPrice`, `upperPrice`, `sourceUrl`을 입력한다. 금액은 모두 **만원**, 날짜는 `YYYY-MM-DD`, 링크는 `https://` 형식이다. 아직 확인하지 않은 행은 가격을 비워 둔다.
-3. `npm.cmd run kb:import`로 DB에 반영한다. 단지·타입·전용면적, 가격 순서, 날짜를 검증한다. 오류가 있으면 전체 입력을 거부하며 기존 시세를 유지한다. 같은 날짜를 다시 입력하면 기존 행을 수정한다.
-4. `npm.cmd run kb:report`로 현재 적용 범위를 확인한다. 매주 갱신을 권장한다. `kb-config.json`의 `maxAgeDays`(현재 10일)를 넘은 값은 오래된 값으로 표시하고 급매 점수에 넣지 않는다.
-
-CSV 헤더:
-
-```csv
-complexNumber,supplySpaceName,exclusiveArea,priceDate,generalPrice,lowerPrice,upperPrice,sourceUrl
-```
-
-KB 데이터가 없으면 리포트의 KB 가격과 할인율은 공란이다. 국토부 실거래가나 네이버 호가를 KB 시세로 대체하지 않는다.
+사용자 요청에 따라 KB 시세 입력과 할인율 분석은 일일 작업에서 사용하지 않는다. 현재 호가는 주소·전용면적 매핑이 검증된 국토부 실거래가와 비교한다. 과거 실거래는 현재 적정가를 확정하는 값이 아니며, 매핑되지 않은 공급타입은 비교 불가로 표시한다. `data/kb_prices.json`은 기존 이용 시스템의 호환성을 위해 `NOT_USED` 상태로만 게시한다.
 
 ## 수동 재실행
 
@@ -40,7 +27,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/daily-collect.ps
 2. `data/latest.json` 및 `data/daily_analysis.json`의 `generatedAt`이 매니페스트와 같은지 확인한다.
 3. `data/data_quality.json`의 `issues`, `externalData`, `fullInventoryVerified`를 확인한다.
 4. `data/daily_analysis.json`의 이미 계산된 가격 변화·잠정 후보·근거를 읽는다.
-5. 필요할 때 `data/transaction_summary.json`과 `data/kb_prices.json`의 `reportDate`, `analysisStatus`, 가격 기준일을 확인한다. 개별 공급타입의 `null`은 확인 불가를 뜻하며 0원으로 해석하지 않는다.
+5. `data/transaction_summary.json`의 `reportDate`, `analysisStatus`, 실거래 최종 갱신일을 확인한다. 개별 공급타입의 `null`은 확인 불가를 뜻하며 0원으로 해석하지 않는다.
 
 파일들은 GitHub의 **하나의 커밋**으로 교체된다. 게시가 끝나기 전에는 이전 커밋이 보인다. 가격 단위는 만원, 공급면적과 전용면적은 각각 ㎡이다. 실거래 기간은 계약일 기준 2020-01-01부터 리포트 전날까지다. 계약해제 거래는 원본에 보존하되 통계에서는 제외한다.
 

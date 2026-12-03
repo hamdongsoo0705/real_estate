@@ -17,33 +17,24 @@ const transactions = { generatedAt: collectedAt, reportDate: '2026-12-03', listi
   analysisStatus: 'PARTIAL_MAPPING', rows: [{ complexNumber: 1, supplySpaceName: '115A㎡',
     exclusiveArea: 84.99, transactions: stats }], approvedSupplyTypeCount: 1,
   observedSupplyTypeCount: 1, transactionLastSyncedAt: collectedAt };
-const kb = { generatedAt: collectedAt, reportDate: '2026-12-03', analysisStatus: 'SUCCESS',
-  currentTypeCount: 1, approvedTypeCount: 1, kbPriceDate: '2026-12-01', rows: [
-    { complexNumber: 1, supplySpaceName: '115A㎡', status: 'CURRENT', generalPrice: 190000,
-      lowerPrice: 180000, priceDate: '2026-12-01' },
-  ] };
-
-test('enrichment combines verified prices and ranks a tentative candidate with confidence', () => {
+test('enrichment uses verified trades and ranks a tentative candidate without KB input', () => {
   const baseline = analyze({ current, complexes });
-  const enriched = enrichAnalysis(baseline, { current, transactions, kb,
+  const enriched = enrichAnalysis(baseline, { current, transactions,
     settings: { bargainDiscountThresholdPercent: 2 } });
-  assert.equal(enriched.areaMinimums[0].kbLowerDiscountPercent, -16.67);
   assert.equal(enriched.areaMinimums[0].recentTransactionDiscountPercent, -16.67);
   assert.equal(enriched.areaMinimums[0].historicalPricePositionPercent, 37.5);
   assert.equal(enriched.bargainCandidates.length, 1);
   assert.ok(enriched.bargainCandidates[0].score > 0);
   assert.ok(enriched.bargainCandidates[0].confidencePercent <= 100);
   assert.equal(enriched.regionRows.length, 2);
-  assert.equal(enriched.external.currentKbTypeCount, 1);
+  assert.ok(!enriched.quality.issues.some((issue) => issue.code === 'KB_PARTIAL'));
+  assert.ok(!('kb' in enriched.external));
 });
 
 test('stale external reports cannot produce a price comparison', () => {
   const baseline = analyze({ current, complexes });
   const stale = enrichAnalysis(baseline, { current, transactions: {
-    ...transactions, generatedAt: '2026-12-01T20:00:00Z' }, kb: {
-    ...kb, generatedAt: '2026-12-01T20:00:00Z' } });
+    ...transactions, generatedAt: '2026-12-01T20:00:00Z' } });
   assert.equal(stale.areaMinimums[0].transaction, null);
-  assert.equal(stale.areaMinimums[0].kbPrice, null);
   assert.equal(stale.external.transactions, 'UNAVAILABLE');
-  assert.equal(stale.external.kb, 'UNAVAILABLE');
 });

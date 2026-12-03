@@ -50,7 +50,7 @@ test('observed type lows and tentative bargains preserve external missing values
   assert.equal(result.tenantCandidates[0].requiredCapital, 200000);
   assert.equal(result.bargainCandidates.length, 0);
   assert.equal(result.tenantBargainCandidates.length, 1);
-  assert.equal(result.tenantBargainCandidates[0].kbLowerDiscountPercent, null);
+  assert.ok(!('kbLowerDiscountPercent' in result.tenantBargainCandidates[0]));
   assert.equal(result.quality.fullInventoryVerified, false);
   const workbook = buildWorkbook(result);
   assert.equal(workbook.readUInt32LE(0), 0x04034b50);

@@ -132,7 +132,7 @@ export function analyze({ current, previous = null, candidates = null, previousC
       discountToComparisonPercent: comparisonRow ? safeRate(row.dealPrice - comparisonRow.dealPrice, comparisonRow.dealPrice) : null,
       previousDealPrice: prior?.dealPrice ?? null,
       priceChange: prior ? row.dealPrice - prior.dealPrice : null,
-      kbGeneralDiscountPercent: null, kbLowerDiscountPercent: null, recentTransactionDiscountPercent: null,
+      recentTransactionDiscountPercent: null,
       landTransactionPermission: '별도 확인 필요', ownerOccupancyDeferral: '별도 확인 필요',
     });
   }
@@ -155,7 +155,7 @@ export function analyze({ current, previous = null, candidates = null, previousC
     if (classifyTenant(lead.articleFeatureDescription || lead.sourceText)) cautions.push('임차인 승계 조건 확인 필요');
     return [{ ...lead, region: area.region, secondLowestDealPrice: area.secondLowestDealPrice,
       secondPriceDiscountPercent: secondDiscount, previousLowestDealPrice: area.previousLowestDealPrice,
-      previousLowestDropPercent: dayDrop, kbLowerDiscountPercent: null,
+      previousLowestDropPercent: dayDrop,
       recentTransactionDiscountPercent: null, recent90DayMedianDiscountPercent: null,
       historicalPricePositionPercent: null, reasons, cautions, status: '잠정 후보' }];
   }).sort((a, b) => (b.secondPriceDiscountPercent ?? -Infinity) - (a.secondPriceDiscountPercent ?? -Infinity)).slice(0, 10);
