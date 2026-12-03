@@ -10,7 +10,7 @@ Windows 작업 스케줄러의 `Naver Real Estate Daily Collection`이 한국시
 
 [KB부동산의 해당 단지 시세 화면](https://kbland.kr/)에서 단지와 전용면적을 직접 확인한다. 공개적으로 확인 가능한 공식 단지별 시세 API 접근 권한이 확보되지 않았으므로 자동 수집하지 않는다. CSV 입력 기능을 사용한다.
 
-1. 프로젝트 폴더에서 `npm.cmd run kb:template`을 **한 번만** 실행한다. `output/kb_prices_input.csv`를 만든다. 기존 파일을 덮어쓰지 않는다.
+1. 프로젝트 폴더에서 `npm.cmd run kb:template`을 실행한다. `output/kb_prices_input.csv`를 만들거나 새로 검증된 공급타입만 추가한다. 기존 입력값은 유지하므로 매핑이 늘어난 뒤 다시 실행해도 된다.
 2. `complexNumber`, `supplySpaceName`, `exclusiveArea`가 채워진 행에서 KB 시세를 확인한 타입의 `priceDate`, `generalPrice`, `lowerPrice`, `upperPrice`, `sourceUrl`을 입력한다. 금액은 모두 **만원**, 날짜는 `YYYY-MM-DD`, 링크는 `https://` 형식이다. 아직 확인하지 않은 행은 가격을 비워 둔다.
 3. `npm.cmd run kb:import`로 DB에 반영한다. 단지·타입·전용면적, 가격 순서, 날짜를 검증한다. 오류가 있으면 전체 입력을 거부하며 기존 시세를 유지한다. 같은 날짜를 다시 입력하면 기존 행을 수정한다.
 4. `npm.cmd run kb:report`로 현재 적용 범위를 확인한다. 매주 갱신을 권장한다. `kb-config.json`의 `maxAgeDays`(현재 10일)를 넘은 값은 오래된 값으로 표시하고 급매 점수에 넣지 않는다.

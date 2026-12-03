@@ -29,6 +29,19 @@ export function parseCsv(source) {
   return result;
 }
 
+export function extendKbTemplate(source, mappings) {
+  const existing = source ? parseCsv(source) : [columns];
+  if (!existing[0] || existing[0].join(',') !== columns.join(',')) {
+    throw new Error(`KB CSV header must be: ${columns.join(',')}`);
+  }
+  const present = new Set(existing.slice(1).map((row) => `${row[0]}|${row[1]}`));
+  const added = mappings.filter((item) => !present.has(`${item.complexNumber}|${item.supplySpaceName}`));
+  const prefix = source ? source + (source.endsWith('\n') ? '' : '\n') : `${columns.join(',')}\n`;
+  const csv = prefix + added.map((item) => [item.complexNumber, item.supplySpaceName,
+    item.exclusiveArea, '', '', '', '', ''].join(',')).join('\n') + (added.length ? '\n' : '');
+  return { csv, added: added.length };
+}
+
 export function validateKbRow(row, mappings, today) {
   const id = Number(row.complexNumber);
   const mapping = mappings.find((item) => Number(item.complexNumber) === id
@@ -106,10 +119,10 @@ function main() {
     if (action === 'template') {
       const file = path.join(root, 'output', 'kb_prices_input.csv');
       fs.mkdirSync(path.dirname(file), { recursive: true });
-      const rows = mappings.map((item) => [item.complexNumber, item.supplySpaceName,
-        item.exclusiveArea, '', '', '', '', '']);
-      fs.writeFileSync(file, `${columns.join(',')}\n${rows.map((row) => row.join(',')).join('\n')}\n`, { flag: 'wx' });
-      console.log(`[OK] KB input template: ${file}; ${rows.length} verified types`);
+      const original = fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : '';
+      const { csv, added } = extendKbTemplate(original, mappings);
+      if (csv !== original) fs.writeFileSync(file, csv);
+      console.log(`[OK] KB input template: ${file}; ${added} new verified types, ${mappings.length} total`);
     } else if (action === 'import') {
       const file = process.argv[3] ?? path.join(root, 'output', 'kb_prices_input.csv');
       const count = importKbCsv(db, fs.readFileSync(file, 'utf8'), mappings, today);

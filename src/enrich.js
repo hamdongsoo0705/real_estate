@@ -17,7 +17,7 @@ export function enrichAnalysis(base, { current, candidates, transactions, kb, se
   const kbMap = new Map((kbUsable ? kb.rows : []).filter((row) => row.status === 'CURRENT')
     .map((row) => [key(row), row]));
   const candidateMatches = candidates?.generatedAt === current.generatedAt
-    && candidates.scope === 'full_run' && Array.isArray(candidates.rows);
+    && base.scope.startsWith('observed_candidates') && Array.isArray(candidates.rows);
   const observedRows = candidateMatches ? candidates.rows : current.rows;
 
   function enrich(row) {

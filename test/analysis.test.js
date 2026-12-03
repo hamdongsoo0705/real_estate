@@ -69,3 +69,16 @@ test('a wider current candidate scope does not label prior top-three omissions a
   assert.equal(result.changes.comparisonScopeMatches, false);
   assert.equal(result.changes.priceDown.length, 1);
 });
+
+test('complete partial merge retains wider candidates and labels its scope', () => {
+  const current = { generatedAt: '2026-12-03T03:00:00Z', failures: [], rows: [row('10', 300000)] };
+  const candidates = { generatedAt: current.generatedAt, scope: 'partial_merge',
+    coverage: [{ complexNumber: 1 }], rows: [row('10', 300000), row('20', 320000)] };
+  const complexes = [{ complexNumber: 1, complexName: '테스트아파트', region: '강남',
+    enabled: true, collectionReady: true }];
+  const result = analyze({ current, candidates, complexes });
+  assert.equal(result.scope, 'observed_candidates_partial_merge');
+  assert.equal(result.summary.currentObservedCount, 2);
+  assert.ok(result.quality.issues.some((issue) => issue.code === 'PARTIAL_MERGE'));
+  assert.equal(analyze({ current, candidates: { ...candidates, coverage: [] }, complexes }).scope, 'top3_only');
+});

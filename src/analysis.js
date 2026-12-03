@@ -79,11 +79,17 @@ export function analyze({ current, previous = null, candidates = null, previousC
   if (!current?.generatedAt || !Array.isArray(current.rows)) throw new Error('latest.json is missing generatedAt or rows');
   const expected = new Map(complexes.filter((item) => item.enabled !== false && item.collectionReady === true)
     .map((item) => [Number(item.complexNumber), item]));
-  const candidateMatches = candidates?.generatedAt === current.generatedAt
-    && candidates.scope === 'full_run' && Array.isArray(candidates.rows);
+  const completeCoverage = (candidateFile) => candidateFile?.scope === 'partial_merge'
+    && expected.size > 0 && expected.size === new Set((candidateFile.coverage ?? [])
+      .map((item) => Number(item.complexNumber))
+      .filter((id) => expected.has(id))).size;
+  const usableCandidates = (candidateFile, snapshot) => candidateFile && snapshot
+    && candidateFile.generatedAt === snapshot.generatedAt
+    && Array.isArray(candidateFile.rows)
+    && (candidateFile.scope === 'full_run' || completeCoverage(candidateFile));
+  const candidateMatches = usableCandidates(candidates, current);
   const currentRows = candidateMatches ? candidates.rows : current.rows;
-  const previousMatches = Boolean(previousCandidates && previousCandidates.scope === 'full_run' && previous
-    && previousCandidates.generatedAt === previous.generatedAt && Array.isArray(previousCandidates.rows));
+  const previousMatches = Boolean(usableCandidates(previousCandidates, previous));
   const previousRows = previous ? (previousMatches ? previousCandidates.rows : previous.rows) : [];
   const previousAt = previous?.generatedAt ?? null;
   const comparison = previous ? compareListings(currentRows, previousRows) : { appeared: [], missing: [], priceDown: [], priceUp: [] };
@@ -185,7 +191,8 @@ export function analyze({ current, previous = null, candidates = null, previousC
   const obtained = currentRows.filter((row) => String(row.articleNumber ?? '').trim()).length;
   return {
     generatedAt: current.generatedAt, reportDateKst: kstDate(current.generatedAt), previousAt,
-    scope: candidateMatches ? 'observed_candidates' : 'top3_only',
+    scope: candidateMatches ? (candidates.scope === 'partial_merge'
+      ? 'observed_candidates_partial_merge' : 'observed_candidates') : 'top3_only',
     summary: {
       configuredComplexCount: expected.size, currentTop3Count: current.rows.length,
       currentObservedCount: currentRows.length, previousObservedCount: previous ? previousRows.length : null,

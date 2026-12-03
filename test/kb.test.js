@@ -1,11 +1,22 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { importKbCsv, latestKbPrices, parseCsv } from '../src/kb.js';
+import { extendKbTemplate, importKbCsv, latestKbPrices, parseCsv } from '../src/kb.js';
 import { openStore } from '../src/molit/store.js';
 import { buildKbReport } from '../src/kb-report.js';
 
 const header = 'complexNumber,supplySpaceName,exclusiveArea,priceDate,generalPrice,lowerPrice,upperPrice,sourceUrl';
 const mappings = [{ complexNumber: 100, supplySpaceName: '119A㎡', exclusiveArea: 84.99, status: 'APPROVED' }];
+
+test('KB template adds verified types without replacing manually entered prices', () => {
+  const manual = `${header}\n100,119A㎡,84.99,2026-12-01,200000,180000,,https://kbland.kr/\n`;
+  const expanded = extendKbTemplate(manual, [...mappings,
+    { complexNumber: 101, supplySpaceName: '120㎡', exclusiveArea: 85.1, status: 'APPROVED' }]);
+  assert.equal(expanded.added, 1);
+  assert.ok(expanded.csv.startsWith(manual));
+  assert.match(expanded.csv, /101,120㎡,85\.1,,,,,\n/);
+  assert.equal(extendKbTemplate(expanded.csv, [...mappings,
+    { complexNumber: 101, supplySpaceName: '120㎡', exclusiveArea: 85.1 }]).added, 0);
+});
 
 test('KB CSV accepts quoted fields and imports validated prices idempotently', () => {
   assert.deepEqual(parseCsv('a,"b,c"\r\n1,2\r\n'), [['a', 'b,c'], ['1', '2']]);

@@ -467,7 +467,8 @@ async function main() {
       const targetNumbers = new Set(complexes.map((item) => Number(item.complexNumber)));
       const validNumbers = new Set(allConfigured.map((item) => Number(item.complexNumber)));
       outputRows = [
-        ...(previous.rows ?? []).filter((row) => !targetNumbers.has(Number(row.complexNumber))),
+        ...(previous.rows ?? []).filter((row) => validNumbers.has(Number(row.complexNumber))
+          && !targetNumbers.has(Number(row.complexNumber))),
         ...rows,
       ];
       outputFailures = [
@@ -477,11 +478,13 @@ async function main() {
       ];
       const oldCandidates = JSON.parse(await fs.readFile(path.join(outDir, 'candidates.json'), 'utf8'));
       outputCandidates = [
-        ...(oldCandidates.rows ?? []).filter((row) => !targetNumbers.has(Number(row.complexNumber))),
+        ...(oldCandidates.rows ?? []).filter((row) => validNumbers.has(Number(row.complexNumber))
+          && !targetNumbers.has(Number(row.complexNumber))),
         ...candidates,
       ];
       outputCoverage = [
-        ...(oldCandidates.coverage ?? []).filter((item) => !targetNumbers.has(Number(item.complexNumber))),
+        ...(oldCandidates.coverage ?? []).filter((item) => validNumbers.has(Number(item.complexNumber))
+          && !targetNumbers.has(Number(item.complexNumber))),
         ...coverage,
       ];
     } catch {

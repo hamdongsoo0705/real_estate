@@ -79,6 +79,10 @@ try {
     & npm.cmd run molit:import 2>&1 | ForEach-Object { Write-DailyLog ([string]$_) }
     $mappingImportExitCode = $LASTEXITCODE
   } else { $mappingImportExitCode = $mappingReviewExitCode }
+  if ($mappingImportExitCode -eq 0) {
+    & npm.cmd run kb:template 2>&1 | ForEach-Object { Write-DailyLog ([string]$_) }
+    $kbTemplateExitCode = $LASTEXITCODE
+  } else { $kbTemplateExitCode = $mappingImportExitCode }
   & npm.cmd run molit:stats 2>&1 | ForEach-Object { Write-DailyLog ([string]$_) }
   $molitStatsExitCode = $LASTEXITCODE
   & npm.cmd run kb:report 2>&1 | ForEach-Object { Write-DailyLog ([string]$_) }
@@ -87,6 +91,7 @@ try {
   $ErrorActionPreference = $previousErrorActionPreference
 }
 if ($mappingImportExitCode -ne 0) { Write-DailyLog "WARNING: Area mapping review/import failed with code $mappingImportExitCode." }
+if ($kbTemplateExitCode -ne 0) { Write-DailyLog "WARNING: KB input template update failed with code $kbTemplateExitCode." }
 if ($molitStatsExitCode -ne 0) { Write-DailyLog "WARNING: Trade analysis failed with code $molitStatsExitCode." }
 if ($kbReportExitCode -ne 0) { Write-DailyLog "WARNING: KB price status failed with code $kbReportExitCode." }
 Write-DailyLog 'Analyzing listings and validating report files.'

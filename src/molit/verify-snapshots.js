@@ -76,7 +76,8 @@ function main() {
     const candidateFile = path.join(output, 'candidates.json');
     if (fs.existsSync(candidateFile)) {
       const candidateData = JSON.parse(fs.readFileSync(candidateFile, 'utf8'));
-      if (candidateData.generatedAt === latest.generatedAt && candidateData.scope === 'full_run') {
+      if (candidateData.generatedAt === latest.generatedAt
+        && ['full_run', 'partial_merge'].includes(candidateData.scope)) {
         for (const coverage of candidateData.coverage ?? []) {
           if (!coverage.naverAddress) continue;
           const areas = new Map();
