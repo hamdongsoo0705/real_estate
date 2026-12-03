@@ -54,3 +54,5 @@ npm.cmd run molit:stats
 비교식은 `src/molit/stats.js`에 정의되어 있다. 과거 실거래의 현재 호가 대비 비율은 `(실거래가 - 호가) / 호가`이고, 현재 호가의 최근 실거래 대비 할인율은 `(호가 - 실거래가) / 실거래가`이다. 역사적 가격 위치는 `(호가 - 최저 실거래가) / (최고 실거래가 - 최저 실거래가)`이며 0~100%로 제한하지 않는다. 최저와 최고가 같거나 매핑이 미확인인 경우 `null`로 둔다. 최근 계약의 신고 지연으로 최근 거래 건수는 바뀔 수 있다.
 
 `analysisStatus: MAPPING_REQUIRED`는 실거래 원본 수집에 성공했더라도 개별 네이버 타입과 연결되지 않았다는 뜻이다. 이 상태에서는 최저·최고 실거래를 특정 네이버 공급타입의 가격으로 표시하지 않는다. 2단계의 자동 예약·호가 분석 결합과 GitHub 게시 통합은 후속 단계에서 검증 후 진행한다.
+
+`PARTIAL_MAPPING`은 확인된 타입에만 통계와 호가 비교가 있다는 뜻이다. `STALE_INPUT`은 당일 KST 네이버 수집 또는 국토부 증분 갱신이 확인되지 않아 호가 비교를 만들지 않았다는 뜻이다. `transaction_summary.json`의 `observedSupplyTypeCount`, `approvedSupplyTypeCount`, `warnings`를 함께 확인한다.
