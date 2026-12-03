@@ -33,8 +33,6 @@
       "discountToComparisonPercent": 11.73,
       "previousDealPrice": 200000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": 12.99,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -115,7 +113,6 @@
         "currentAskDiscountToRecent90MedianPercent": 12.99,
         "historicalPricePositionPercent": 134.33
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": 12.99,
       "historicalPricePositionPercent": 134.33
     },
@@ -150,8 +147,6 @@
       "discountToComparisonPercent": 8.57,
       "previousDealPrice": 190000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": 9.83,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -232,7 +227,6 @@
         "currentAskDiscountToRecent90MedianPercent": 8.63,
         "historicalPricePositionPercent": 100
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": 8.63,
       "historicalPricePositionPercent": 100
     },
@@ -267,8 +261,6 @@
       "discountToComparisonPercent": 9.71,
       "previousDealPrice": 192000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": 10.98,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -349,7 +341,6 @@
         "currentAskDiscountToRecent90MedianPercent": 9.78,
         "historicalPricePositionPercent": 102.18
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": 9.78,
       "historicalPricePositionPercent": 102.18
     },
@@ -384,8 +375,6 @@
       "discountToComparisonPercent": 2.86,
       "previousDealPrice": 180000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": 8.43,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -466,7 +455,6 @@
         "currentAskDiscountToRecent90MedianPercent": 5.88,
         "historicalPricePositionPercent": 101.52
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": 5.88,
       "historicalPricePositionPercent": 101.52
     },
@@ -501,8 +489,6 @@
       "discountToComparisonPercent": -5.65,
       "previousDealPrice": 167000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -4.02,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -583,7 +569,6 @@
         "currentAskDiscountToRecent90MedianPercent": -4.02,
         "historicalPricePositionPercent": 89.15
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -4.02,
       "historicalPricePositionPercent": 89.15
     },
@@ -618,8 +603,6 @@
       "discountToComparisonPercent": 0,
       "previousDealPrice": 285000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -0.87,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -700,7 +683,6 @@
         "currentAskDiscountToRecent90MedianPercent": -0.87,
         "historicalPricePositionPercent": 83.33
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -0.87,
       "historicalPricePositionPercent": 83.33
     },
@@ -735,8 +717,6 @@
       "discountToComparisonPercent": 5.45,
       "previousDealPrice": 290000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": 9.85,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -817,7 +797,6 @@
         "currentAskDiscountToRecent90MedianPercent": 9.85,
         "historicalPricePositionPercent": 104.38
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": 9.85,
       "historicalPricePositionPercent": 104.38
     },
@@ -852,8 +831,6 @@
       "discountToComparisonPercent": 2.5,
       "previousDealPrice": 410000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -6.82,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -934,7 +911,6 @@
         "currentAskDiscountToRecent90MedianPercent": null,
         "historicalPricePositionPercent": 71.11
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": 71.11
     },
@@ -969,14 +945,11 @@
       "discountToComparisonPercent": 3.66,
       "previousDealPrice": 340000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": null,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": null,
       "transactionComparison": null,
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": null
     },
@@ -1011,14 +984,11 @@
       "discountToComparisonPercent": 1.67,
       "previousDealPrice": 335000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": null,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": null,
       "transactionComparison": null,
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": null
     },
@@ -1053,8 +1023,6 @@
       "discountToComparisonPercent": 8.11,
       "previousDealPrice": 400000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": 11.11,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -1135,7 +1103,6 @@
         "currentAskDiscountToRecent90MedianPercent": null,
         "historicalPricePositionPercent": 97.51
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": 97.51
     },
@@ -1170,14 +1137,11 @@
       "discountToComparisonPercent": 2.04,
       "previousDealPrice": 500000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": null,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": null,
       "transactionComparison": null,
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": null
     },
@@ -1212,8 +1176,6 @@
       "discountToComparisonPercent": 0,
       "previousDealPrice": 490000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -8.41,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -1294,7 +1256,6 @@
         "currentAskDiscountToRecent90MedianPercent": -8.41,
         "historicalPricePositionPercent": 44.58
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -8.41,
       "historicalPricePositionPercent": 44.58
     },
@@ -1329,8 +1290,6 @@
       "discountToComparisonPercent": -0.26,
       "previousDealPrice": 389000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -2.75,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -1411,7 +1370,6 @@
         "currentAskDiscountToRecent90MedianPercent": null,
         "historicalPricePositionPercent": 77.86
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": 77.86
     },
@@ -1446,8 +1404,6 @@
       "discountToComparisonPercent": 0.26,
       "previousDealPrice": 390000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -2.5,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -1528,7 +1484,6 @@
         "currentAskDiscountToRecent90MedianPercent": null,
         "historicalPricePositionPercent": 78.57
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": 78.57
     },
@@ -1563,8 +1518,6 @@
       "discountToComparisonPercent": 0,
       "previousDealPrice": 263000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -12.33,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -1645,7 +1598,6 @@
         "currentAskDiscountToRecent90MedianPercent": -10.39,
         "historicalPricePositionPercent": 70.62
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -10.39,
       "historicalPricePositionPercent": 70.62
     },
@@ -1680,8 +1632,6 @@
       "discountToComparisonPercent": 0.18,
       "previousDealPrice": 275000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -16.16,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -1762,7 +1712,6 @@
         "currentAskDiscountToRecent90MedianPercent": -16.16,
         "historicalPricePositionPercent": 63.25
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -16.16,
       "historicalPricePositionPercent": 63.25
     },
@@ -1797,8 +1746,6 @@
       "discountToComparisonPercent": 2,
       "previousDealPrice": 280000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -14.63,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -1879,7 +1826,6 @@
         "currentAskDiscountToRecent90MedianPercent": -14.63,
         "historicalPricePositionPercent": 66.27
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -14.63,
       "historicalPricePositionPercent": 66.27
     },
@@ -1914,8 +1860,6 @@
       "discountToComparisonPercent": 2,
       "previousDealPrice": 280000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -14.63,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -1996,7 +1940,6 @@
         "currentAskDiscountToRecent90MedianPercent": -14.63,
         "historicalPricePositionPercent": 66.27
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -14.63,
       "historicalPricePositionPercent": 66.27
     },
@@ -2031,8 +1974,6 @@
       "discountToComparisonPercent": 5.77,
       "previousDealPrice": 275000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -9.24,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -2113,7 +2054,6 @@
         "currentAskDiscountToRecent90MedianPercent": -5.17,
         "historicalPricePositionPercent": 81.4
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -5.17,
       "historicalPricePositionPercent": 81.4
     },
@@ -2148,8 +2088,6 @@
       "discountToComparisonPercent": 0,
       "previousDealPrice": 320000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -5.6,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -2230,7 +2168,6 @@
         "currentAskDiscountToRecent90MedianPercent": -4.9,
         "historicalPricePositionPercent": 76.37
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -4.9,
       "historicalPricePositionPercent": 76.37
     },
@@ -2265,8 +2202,6 @@
       "discountToComparisonPercent": 0.69,
       "previousDealPrice": 290000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -4.29,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -2347,7 +2282,6 @@
         "currentAskDiscountToRecent90MedianPercent": -6.45,
         "historicalPricePositionPercent": 75.46
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -6.45,
       "historicalPricePositionPercent": 75.46
     },
@@ -2382,8 +2316,6 @@
       "discountToComparisonPercent": -0.52,
       "previousDealPrice": 287500,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -5.74,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -2464,7 +2396,6 @@
         "currentAskDiscountToRecent90MedianPercent": -8.73,
         "historicalPricePositionPercent": 70.68
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -8.73,
       "historicalPricePositionPercent": 70.68
     },
@@ -2499,14 +2430,11 @@
       "discountToComparisonPercent": 8,
       "previousDealPrice": 270000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": null,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": null,
       "transactionComparison": null,
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": null
     },
@@ -2541,14 +2469,11 @@
       "discountToComparisonPercent": 16,
       "previousDealPrice": 290000,
       "priceChange": 0,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": null,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": null,
       "transactionComparison": null,
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": null
     },
@@ -2583,8 +2508,6 @@
       "discountToComparisonPercent": 4.09,
       "previousDealPrice": null,
       "priceChange": null,
-      "kbGeneralDiscountPercent": null,
-      "kbLowerDiscountPercent": null,
       "recentTransactionDiscountPercent": -5.41,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
@@ -2665,7 +2588,6 @@
         "currentAskDiscountToRecent90MedianPercent": -7.13,
         "historicalPricePositionPercent": 69.7
       },
-      "kbPrice": null,
       "recent90DayMedianDiscountPercent": -7.13,
       "historicalPricePositionPercent": 69.7
     }

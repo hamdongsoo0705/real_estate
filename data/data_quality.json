@@ -61,10 +61,6 @@
     {
       "code": "MOLIT_PARTIAL_MAPPING",
       "message": "197개 공급타입 중 166개 매핑 검증"
-    },
-    {
-      "code": "KB_PARTIAL",
-      "message": "확인된 최신 KB 시세가 일부 또는 전부 없습니다."
     }
   ],
   "missingComplexes": [
@@ -667,9 +663,6 @@
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
     "transactionLastSyncedAt": "2026-12-03T03:16:02.303Z",
-    "approvedTransactionTypeCount": 166,
-    "kb": "MISSING_OR_STALE",
-    "kbPriceDate": null,
-    "currentKbTypeCount": 0
+    "approvedTransactionTypeCount": 166
   }
 }
