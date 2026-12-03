@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T03:16:10.595Z",
+  "generatedAt": "2026-12-03T03:24:29.290Z",
   "reportDate": "2026-12-03",
   "timezone": "Asia/Seoul",
   "source": "KB부동산 수동 확인 CSV",
   "updateMethod": "manual_csv",
   "maxAgeDays": 10,
   "analysisStatus": "MISSING_OR_STALE",
-  "approvedTypeCount": 165,
+  "approvedTypeCount": 166,
   "currentTypeCount": 0,
   "kbPriceDate": null,
   "warnings": [
-    "165개 검증 타입 중 유효한 KB 시세는 0개입니다."
+    "166개 검증 타입 중 유효한 KB 시세는 0개입니다."
   ],
   "rows": [
     {
@@ -1986,6 +1986,18 @@
       "complexNumber": 22746,
       "supplySpaceName": "126㎡",
       "exclusiveArea": 98.55,
+      "priceDate": null,
+      "generalPrice": null,
+      "lowerPrice": null,
+      "upperPrice": null,
+      "sourceUrl": null,
+      "ageDays": null,
+      "status": "MISSING"
+    },
+    {
+      "complexNumber": 15011,
+      "supplySpaceName": "114㎡",
+      "exclusiveArea": 84.82,
       "priceDate": null,
       "generalPrice": null,
       "lowerPrice": null,

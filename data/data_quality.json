@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:15:56.405Z",
+  "generatedAt": "2026-12-03T03:23:56.089Z",
   "status": "LIMITED",
   "issues": [
     {
@@ -16,23 +16,14 @@
         {
           "complexNumber": 666,
           "complexName": "목동신시가지12단지"
-        },
-        {
-          "complexNumber": 104607,
-          "complexName": "레이크팰리스"
         }
       ]
     },
     {
-      "code": "PREVIOUS_TOP3_ONLY",
-      "message": "직전 후보군이 없어 과거 비교 범위가 상위 3개임"
-    },
-    {
-      "code": "INCOMPARABLE_LISTING_SCOPE",
-      "message": "현재·직전 수집 범위가 달라 신규·미관측 매물 수를 계산하지 않음"
-    },
-    {
       "code": "MISSING_ARTICLE_NUMBER"
+    },
+    {
+      "code": "PARTIAL_MERGE"
     },
     {
       "code": "POSSIBLE_CARD_CAP",
@@ -59,7 +50,8 @@
         634,
         1303,
         1307,
-        105
+        105,
+        15011
       ]
     },
     {
@@ -68,7 +60,7 @@
     },
     {
       "code": "MOLIT_PARTIAL_MAPPING",
-      "message": "196개 공급타입 중 165개 매핑 검증"
+      "message": "197개 공급타입 중 166개 매핑 검증"
     },
     {
       "code": "KB_PARTIAL",
@@ -87,10 +79,6 @@
     {
       "complexNumber": 666,
       "complexName": "목동신시가지12단지"
-    },
-    {
-      "complexNumber": 104607,
-      "complexName": "레이크팰리스"
     }
   ],
   "candidateCoverage": [
@@ -620,16 +608,6 @@
       }
     },
     {
-      "complexNumber": 104607,
-      "observedCards": 0,
-      "capped": false,
-      "naverAddress": {
-        "name": "레이크팰리스",
-        "legalDongCode": "4413136000",
-        "jibun": "탑원리 109-1"
-      }
-    },
-    {
       "complexNumber": 634,
       "observedCards": 30,
       "candidateCount": 30,
@@ -672,13 +650,24 @@
         "legalDongCode": "1168010600",
         "jibun": "511"
       }
+    },
+    {
+      "complexNumber": 15011,
+      "observedCards": 30,
+      "candidateCount": 16,
+      "capped": true,
+      "naverAddress": {
+        "name": "레이크팰리스",
+        "legalDongCode": "1171010100",
+        "jibun": "44"
+      }
     }
   ],
   "fullInventoryVerified": false,
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
     "transactionLastSyncedAt": "2026-12-03T03:16:02.303Z",
-    "approvedTransactionTypeCount": 165,
+    "approvedTransactionTypeCount": 166,
     "kb": "MISSING_OR_STALE",
     "kbPriceDate": null,
     "currentKbTypeCount": 0

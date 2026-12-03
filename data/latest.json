@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:15:56.405Z",
+  "generatedAt": "2026-12-03T03:23:56.089Z",
   "rows": [
     {
       "complexName": "마곡엠밸리1단지",
@@ -6341,6 +6341,48 @@
       "articleConfirmDate": "2026.11.11",
       "exposureStartDate": "",
       "articleFeatureDescription": "",
+      "realtorCount": 1
+    },
+    {
+      "complexName": "레이크팰리스",
+      "complexNumber": 15011,
+      "supplySpace": 114,
+      "supplySpaceName": "114㎡",
+      "articleNumber": "2665279909",
+      "dealPrice": 269000,
+      "dongName": "107동",
+      "floorInfo": "저/28층",
+      "articleConfirmDate": "2026.12.01",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "34 내부 부분수리 해잘드는 밝은집 생활편의시설다수",
+      "realtorCount": 1
+    },
+    {
+      "complexName": "레이크팰리스",
+      "complexNumber": 15011,
+      "supplySpace": 114,
+      "supplySpaceName": "114㎡",
+      "articleNumber": "2665630718",
+      "dealPrice": 270000,
+      "dongName": "123동",
+      "floorInfo": "저/26층",
+      "articleConfirmDate": "2026.12.03",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "34형 저층 올확장 특수리 주인거주 추천매물 역세권 단지최저가",
+      "realtorCount": 1
+    },
+    {
+      "complexName": "레이크팰리스",
+      "complexNumber": 15011,
+      "supplySpace": 114,
+      "supplySpaceName": "114㎡",
+      "articleNumber": "2665596101",
+      "dealPrice": 270000,
+      "dongName": "125동",
+      "floorInfo": "저/22층",
+      "articleConfirmDate": "2026.12.03",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "34형 남향 최신 올화이트 수리 잘된 좋은집 찾는분 입주협의",
       "realtorCount": 1
     }
   ],
