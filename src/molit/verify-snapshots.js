@@ -5,7 +5,8 @@ import { openStore } from './store.js';
 const root = path.resolve(import.meta.dirname, '../..');
 const output = path.join(root, 'output');
 const config = JSON.parse(fs.readFileSync(path.join(root, 'molit-config.json'), 'utf8'));
-const clean = (text) => String(text ?? '').normalize('NFKC').replace(/\s|아파트|[()·._-]/g, '');
+const clean = (text) => String(text ?? '').normalize('NFKC').replace(/\s|아파트|[()·._-]/g, '')
+  .replaceAll('엠벨리', '엠밸리').replace(/(\d+)단지$/, '$1');
 
 export function parseSnapshot(html) {
   const metadata = html.match(/\\"result\\":\{\\"name\\":\\"([^"\\]+)\\"[\s\S]*?\\"address\\":\{\\"legalDivisionNumber\\":\\"(\d+)\\"[\s\S]*?\\"jibun\\":\\"([^"\\]+)\\"/);
