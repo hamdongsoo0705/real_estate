@@ -17,6 +17,10 @@ async function main() {
   const current = await readJson(path.join(out, 'latest.json'));
   if (current.failures?.length) throw new Error(`Collection has ${current.failures.length} failure(s)`);
   if (!current.rows.length) throw new Error('Collection has no listing rows');
+  const invalid = current.rows.filter((row) => !Number.isFinite(Number(row.dealPrice))
+    || Number(row.dealPrice) <= 0 || !(Number(row.supplySpace) * 0.3025 >= 30
+    && Number(row.supplySpace) * 0.3025 < 40));
+  if (invalid.length) throw new Error(`Collection contains ${invalid.length} invalid price or supply-area rows`);
   const csv = await fs.readFile(path.join(out, 'latest.csv'), 'utf8');
   if (csv !== toCsv(current.rows)) throw new Error('latest.csv does not match latest.json rows');
   const today = kstDate(new Date().toISOString());
@@ -46,7 +50,8 @@ async function main() {
     'daily_analysis.json': result,
     'daily_changes.json': { generatedAt: result.generatedAt, previousAt: result.previousAt, scope: result.scope, disclaimer: result.disclaimer, ...result.changes },
     'tenant_candidates.json': { generatedAt: result.generatedAt, scope: result.scope, rows: result.tenantCandidates },
-    'bargain_candidates.json': { generatedAt: result.generatedAt, scope: result.scope, rows: result.bargainCandidates },
+    'bargain_candidates.json': { generatedAt: result.generatedAt, scope: result.scope,
+      generalRows: result.bargainCandidates, tenantRows: result.tenantBargainCandidates },
     'data_quality.json': result.quality,
   };
   const manifest = { generatedAt: result.generatedAt, reportDateKst: result.reportDateKst,

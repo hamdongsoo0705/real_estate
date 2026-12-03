@@ -40,9 +40,9 @@ npm.cmd run publish
 | `data/daily_analysis.json` | 요약, 공급타입별 관측 최저가, 변화, 세안고 후보, 잠정 급매, 품질 |
 | `data/daily_changes.json` | 직전 정상 수집본 대비 새로 관측·이번 수집에서 미관측·동일 매물 가격 변화 |
 | `data/tenant_candidates.json` | 세안고 관련 문구, 분류, 보증금·만기, 필요 자기자금 |
-| `data/bargain_candidates.json` | 현재 호가끼리 비교한 잠정 후보와 근거·주의사항 |
+| `data/bargain_candidates.json` | 일반·세안고 잠정 후보를 분리한 `generalRows`, `tenantRows`와 근거·주의사항 |
 | `data/data_quality.json` | 수집 범위와 누락·불확실성 표시 |
-| `data/daily_report.xlsx` | 요약, 공급타입 최저가, 가격 변화, 세안고, 잠정 급매, 품질 시트 |
+| `data/daily_report.xlsx` | 요약, 공급타입 최저가, 가격 변화, 세안고, 일반·세안고 잠정 급매, 품질 시트 |
 | `data/report_manifest.json` | 수집시각, 파일별 SHA-256, 보고서 상태. 게시 완료 기준 |
 
 기존 행의 `dealPrice`는 만원, `supplySpace`는 공급면적 ㎡입니다. 후보군에만 `region`, `exclusiveArea`(전용면적 ㎡), `articleUrl`, `collectedAt`, `sourceText`가 추가됩니다. 확보하지 못한 값은 `null` 또는 빈 값입니다. 세안고 `deposit`과 `requiredCapital`도 만원이며, 부대비용을 포함하지 않습니다.

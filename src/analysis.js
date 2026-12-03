@@ -130,7 +130,7 @@ export function analyze({ current, previous = null, candidates = null, previousC
   const tentative = areas.flatMap((area) => {
     const group = areaGroups.get(areaKey(area));
     const lead = group?.[0];
-    if (!lead) return [];
+    if (!lead || classifyTenant(lead.articleFeatureDescription || lead.sourceText)) return [];
     const secondDiscount = area.secondLowestDealPrice == null ? null
       : safeRate(area.secondLowestDealPrice - lead.dealPrice, area.secondLowestDealPrice);
     const dayDrop = area.lowestChangePercent == null ? null : -area.lowestChangePercent;
@@ -148,6 +148,20 @@ export function analyze({ current, previous = null, candidates = null, previousC
       recentTransactionDiscountPercent: null, recent90DayMedianDiscountPercent: null,
       historicalPricePositionPercent: null, reasons, cautions, status: '잠정 후보' }];
   }).sort((a, b) => (b.secondPriceDiscountPercent ?? -Infinity) - (a.secondPriceDiscountPercent ?? -Infinity)).slice(0, 10);
+  const tenantBargains = tenant.filter((row) => row.classification !== '부정 표현'
+    && row.classification !== '다른 매물 광고 가능성')
+    .map((row) => ({
+      ...row,
+      status: '잠정 세안고 후보',
+      reasons: [
+        ...(row.discountToComparisonPercent != null && row.discountToComparisonPercent <= -minSecondDiscount
+          ? [`관측된 동일 타입 비교 호가 대비 ${-row.discountToComparisonPercent}% 낮음`] : []),
+        ...(row.priceChange != null && safeRate(-row.priceChange, row.previousDealPrice) >= minDailyDrop
+          ? [`동일 매물 직전 가격 대비 ${safeRate(-row.priceChange, row.previousDealPrice)}% 하락`] : []),
+      ],
+    })).filter((row) => row.reasons.length)
+    .sort((a, b) => (a.discountToComparisonPercent ?? 0) - (b.discountToComparisonPercent ?? 0))
+    .slice(0, 10);
   const sourceComplexes = new Set(current.rows.map((row) => Number(row.complexNumber)));
   const missingComplexes = [...expected].filter(([id]) => !sourceComplexes.has(id)).map(([id, item]) => ({ complexNumber: id, complexName: item.complexName }));
   const qualityIssues = [];
@@ -172,12 +186,14 @@ export function analyze({ current, previous = null, candidates = null, previousC
       appearedCount: previous ? comparison.appeared.length : null, missingCount: previous ? comparison.missing.length : null,
       priceDownCount: previous ? comparison.priceDown.length : null, priceUpCount: previous ? comparison.priceUp.length : null,
       tenantCandidateCount: tenant.length, bargainCandidateCount: tentative.length,
+      tenantBargainCandidateCount: tenantBargains.length,
     },
     disclaimer: '신규/미관측은 수집 화면에서의 변화이며 실제 등록/삭제 또는 거래 성사를 뜻하지 않음. 최저가도 수집 화면 내 관측 최저가임.',
     areaMinimums: areas,
     changes: { ...comparison, appearedLabel: '새로 관측', missingLabel: '이번 수집에서 미관측', previousAt },
     tenantCandidates: tenant,
     bargainCandidates: tentative,
+    tenantBargainCandidates: tenantBargains,
     quality: { generatedAt: current.generatedAt, status: current.failures?.length ? 'FAILED' : 'LIMITED', issues: qualityIssues,
       missingComplexes, candidateCoverage: candidates?.coverage ?? [], fullInventoryVerified: false,
       externalData: { molit: '미연동', kb: '미연동' } },

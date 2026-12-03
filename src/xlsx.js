@@ -98,6 +98,7 @@ export function buildWorkbook(analysis) {
       ['이번 수집에서 미관측', analysis.summary.missingCount], ['동일 매물 가격 인하', analysis.summary.priceDownCount],
       ['동일 매물 가격 인상', analysis.summary.priceUpCount], ['세안고 후보', analysis.summary.tenantCandidateCount],
       ['잠정 급매 후보', analysis.summary.bargainCandidateCount], ['범위 주의', analysis.disclaimer],
+      ['잠정 세안고 급매 후보', analysis.summary.tenantBargainCandidateCount],
     ] },
     { title: '공급타입 최저가', headers: ['지역', '단지', '단지번호', '공급타입', '관측 매물 수', '최저호가 (만원)', '차순위 (만원)', '직전 최저가 (만원)', '최저가 변화 (만원)', '변화율 (%)'],
       rows: analysis.areaMinimums.map((row) => [row.region, row.complexName, row.complexNumber, row.supplySpaceName,
@@ -117,6 +118,10 @@ export function buildWorkbook(analysis) {
       rows: analysis.bargainCandidates.map((row) => [row.region, row.complexName, row.supplySpaceName, row.articleNumber,
         row.dealPrice, row.secondPriceDiscountPercent, row.previousLowestDropPercent, row.dongName, row.floorInfo,
         row.reasons, row.cautions].map(asCell)) },
+    { title: '세안고 급매', headers: ['단지', '공급타입', '매물번호', '호가 (만원)', '비교 호가 (만원)', '비교 호가 대비 (%)', '보증금 (만원)', '필요 자기자금 (만원)', '동', '층', '근거'],
+      rows: analysis.tenantBargainCandidates.map((row) => [row.complexName, row.supplySpaceName, row.articleNumber,
+        row.dealPrice, row.comparisonDealPrice, row.discountToComparisonPercent, row.deposit, row.requiredCapital,
+        row.dongName, row.floorInfo, row.reasons].map(asCell)) },
     { title: '데이터 품질', headers: ['코드', '내용'], rows: analysis.quality.issues.map((item) => [item.code,
       item.message ?? JSON.stringify(item.complexes ?? item.count ?? '')]) },
   ];

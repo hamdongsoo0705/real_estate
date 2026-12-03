@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-02T20:03:07.931Z",
   "scope": "top3_only",
-  "rows": [
+  "generalRows": [
     {
       "complexName": "마곡엠밸리3단지",
       "complexNumber": 107961,
@@ -84,36 +84,6 @@
         "관측된 차순위 호가 대비 6.59% 낮음"
       ],
       "cautions": [],
-      "status": "잠정 후보"
-    },
-    {
-      "complexName": "마곡힐스테이트",
-      "complexNumber": 108359,
-      "supplySpace": 114,
-      "supplySpaceName": "114A㎡",
-      "articleNumber": "2664372893",
-      "dealPrice": 167000,
-      "dongName": "102동",
-      "floorInfo": "중/15층",
-      "articleConfirmDate": "2026.11.27",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "세안고 투자 강추 9호선 신방화 초역세권 공항초 수납공간 충분",
-      "realtorCount": 1,
-      "region": "마곡",
-      "secondLowestDealPrice": 177000,
-      "secondPriceDiscountPercent": 5.65,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
-      "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
-      "reasons": [
-        "관측된 차순위 호가 대비 5.65% 낮음"
-      ],
-      "cautions": [
-        "임차인 승계 조건 확인 필요"
-      ],
       "status": "잠정 후보"
     },
     {
@@ -291,6 +261,74 @@
         "저층 또는 1층"
       ],
       "status": "잠정 후보"
+    },
+    {
+      "complexName": "헬리오시티",
+      "complexNumber": 111515,
+      "supplySpace": 108,
+      "supplySpaceName": "108K㎡",
+      "articleNumber": "",
+      "dealPrice": 257000,
+      "dongName": "410동",
+      "floorInfo": "저/29층",
+      "articleConfirmDate": "2026.11.18",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "",
+      "realtorCount": 2,
+      "region": "송파",
+      "secondLowestDealPrice": 268000,
+      "secondPriceDiscountPercent": 4.1,
+      "previousLowestDealPrice": null,
+      "previousLowestDropPercent": null,
+      "kbLowerDiscountPercent": null,
+      "recentTransactionDiscountPercent": null,
+      "recent90DayMedianDiscountPercent": null,
+      "historicalPricePositionPercent": null,
+      "reasons": [
+        "관측된 차순위 호가 대비 4.1% 낮음"
+      ],
+      "cautions": [
+        "저층 또는 1층"
+      ],
+      "status": "잠정 후보"
+    }
+  ],
+  "tenantRows": [
+    {
+      "complexName": "마곡힐스테이트",
+      "complexNumber": 108359,
+      "supplySpace": 114,
+      "supplySpaceName": "114A㎡",
+      "articleNumber": "2664372893",
+      "dealPrice": 167000,
+      "dongName": "102동",
+      "floorInfo": "중/15층",
+      "articleConfirmDate": "2026.11.27",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "세안고 투자 강추 9호선 신방화 초역세권 공항초 수납공간 충분",
+      "realtorCount": 1,
+      "classification": "확정 표현",
+      "matchedKeyword": "세안고",
+      "originalDescription": "세안고 투자 강추 9호선 신방화 초역세권 공항초 수납공간 충분",
+      "deposit": null,
+      "leaseExpiry": null,
+      "requiredCapital": null,
+      "comparisonDealPrice": 177000,
+      "comparisonDongName": "102동",
+      "comparisonFloorInfo": "4/15층",
+      "comparisonTenantStatus": "미확인",
+      "discountToComparisonPercent": -5.65,
+      "previousDealPrice": null,
+      "priceChange": null,
+      "kbGeneralDiscountPercent": null,
+      "kbLowerDiscountPercent": null,
+      "recentTransactionDiscountPercent": null,
+      "landTransactionPermission": "별도 확인 필요",
+      "ownerOccupancyDeferral": "별도 확인 필요",
+      "status": "잠정 세안고 후보",
+      "reasons": [
+        "관측된 동일 타입 비교 호가 대비 5.65% 낮음"
+      ]
     }
   ]
 }
