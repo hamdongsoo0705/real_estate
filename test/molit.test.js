@@ -6,6 +6,7 @@ import { hasSuccessfulPartition, openStore, replacePartition } from '../src/moli
 import { compareAskToTrades, mappedTradeStats, summarizeTrades } from '../src/molit/stats.js';
 import { validateMapping } from '../src/molit/import-mappings.js';
 import { suggestComplexes } from '../src/molit/review.js';
+import { parseSnapshot, verifiedMappings } from '../src/molit/verify-snapshots.js';
 
 const trade = (amount, extra = {}) => ({ aptNm: '테스트아파트', aptSeq: '11500-1',
   sggCd: '11500', umdCd: '10100', umdNm: '테스트동', jibun: '1',
@@ -113,5 +114,24 @@ test('name candidates stay unverified and approved area mappings require locatio
     assert.throws(() => validateMapping(db, { ...mapping, naverExclusiveArea: 119 }, complexes, latest), /areas differ/);
     assert.throws(() => validateMapping(db, { ...mapping, jibun: '2' }, complexes, latest), /not found/);
     assert.throws(() => validateMapping(db, { ...mapping, status: 'UNVERIFIED' }, complexes, latest), /approval/);
+  } finally { db.close(); }
+});
+
+test('snapshot verification requires apartment name, address, and one exact exclusive area', () => {
+  const html = '<script>\\"result\\":{\\"name\\":\\"테스트아파트\\",'
+    + '\\"address\\":{\\"legalDivisionNumber\\":\\"1150010100\\",\\"jibun\\":\\"1\\"}'
+    + '</script><li data-testid="article-card-summary">119A㎡ (전용84.99A)</li>';
+  const snapshot = parseSnapshot(html);
+  assert.equal(snapshot.legalDongCode, '1150010100');
+  assert.deepEqual([...snapshot.areas.get('119A㎡')], [84.99]);
+  const db = openStore();
+  try {
+    replacePartition(db, { districtCode: '11500', month: '202001', items: [trade(100000)], expected: 1, pages: 1 });
+    const complexes = [{ complexNumber: 100, complexName: '테스트아파트' }];
+    const latest = [{ complexNumber: 100, supplySpaceName: '119A㎡' }];
+    const matched = verifiedMappings(db, complexes, latest, new Map([[100, snapshot]]), 0.05);
+    assert.equal(matched.mappings.length, 1);
+    const wrongAddress = { ...snapshot, jibun: '2' };
+    assert.equal(verifiedMappings(db, complexes, latest, new Map([[100, wrongAddress]]), 0.05).mappings.length, 0);
   } finally { db.close(); }
 });

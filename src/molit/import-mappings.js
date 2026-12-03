@@ -52,7 +52,7 @@ function main() {
         mapping.districtCode, mapping.aptSeq, mapping.exclusiveArea, mapping.evidence, new Date().toISOString());
       db.exec('COMMIT');
     } catch (error) { db.exec('ROLLBACK'); throw error; }
-    console.log(`[OK] Imported ${source.mappings.length} manually verified area mappings`);
+    console.log(`[OK] Imported ${source.mappings.length} verified area mappings`);
   } finally { db.close(); }
 }
 

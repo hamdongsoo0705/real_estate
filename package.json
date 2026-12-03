@@ -14,6 +14,7 @@
     "molit:probe": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/run-molit.ps1 -Action probe",
     "molit:sync": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/run-molit.ps1 -Action sync",
     "molit:review": "node src/molit/review.js",
+    "molit:verify": "node src/molit/verify-snapshots.js",
     "molit:import": "node src/molit/import-mappings.js",
     "molit:stats": "node src/molit/report.js",
     "test": "node --test"

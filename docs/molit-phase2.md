@@ -21,6 +21,7 @@ npm.cmd run molit:sync -- -Mode initial
 npm.cmd run molit:sync -- -Mode daily
 npm.cmd run molit:sync -- -Mode auto
 npm.cmd run molit:review
+npm.cmd run molit:verify
 npm.cmd run molit:import
 npm.cmd run molit:stats
 ```
@@ -30,6 +31,8 @@ npm.cmd run molit:stats
 ## 단지·면적 매핑
 
 `npm.cmd run molit:review`가 `output/molit-mapping-review.json`을 만든다. 이름이 비슷한 후보와 국토부 `aptSeq`, 법정동, 지번, 거래 전용면적을 보여주지만 **모든 후보는 미확인**이다. 이 목록만으로 호가와 실거래를 결합하지 않는다. 네이버 공급면적(예: 119㎡)을 국토부 전용면적(예: 84.99㎡)으로 간주해서는 안 된다.
+
+`molit:verify`는 로컬에 남아 있는 네이버 화면 기록과 당일 `latest.json`을 사용한다. 화면 기록의 단지명·법정동 코드·지번과 공식 거래의 단지명·법정동 코드·지번이 유일하게 일치하고, 공급타입별 네이버 전용면적과 공식 전용면적이 소수 둘째 자리까지 사실상 동일한 경우에만 `output/molit-verified-snapshot-mappings.json`에 승인 후보를 만든다. 화면 기록이 없거나 면적이 여러 개와 일치하면 `unresolved`에 남긴다. 이 결과는 실행 당시 화면 기록의 정확성에 의존한다. `molit-mappings.json`에는 검증된 항목만 반영하며, 미해결 항목은 실거래 통계를 연결하지 않는다.
 
 승인된 대응 관계는 `molit-mappings.json`의 `mappings` 배열에 다음 필드를 넣는다.
 
