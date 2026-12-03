@@ -4,6 +4,8 @@
 
 [현재 구조와 단계별 개발 계획](docs/PLATFORM_PLAN.md)을 먼저 참고하세요.
 
+[국토부 실거래 2단계 사용법](docs/molit-phase2.md)에는 공식 API 수집, 재실행, 단지·면적 매핑 검증과 현재 한계를 정리했습니다.
+
 ## 운영 순서
 
 1. `scripts/start-browser.ps1`이 수집용 Chrome을 준비합니다.

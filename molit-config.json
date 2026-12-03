@@ -1,0 +1,19 @@
+{
+  "endpoint": "https://apis.data.go.kr/1613000/RTMSDataSvcAptTradeDev/getRTMSDataSvcAptTradeDev",
+  "startMonth": "202001",
+  "districts": [
+    { "name": "강서구", "code": "11500" },
+    { "name": "양천구", "code": "11470" },
+    { "name": "강남구", "code": "11680" },
+    { "name": "서초구", "code": "11650" },
+    { "name": "송파구", "code": "11710" }
+  ],
+  "pageSize": 1000,
+  "maxPagesPerPartition": 100,
+  "requestTimeoutMs": 30000,
+  "delayBetweenRequestsMs": 250,
+  "dailyMonths": 3,
+  "monthlyMonths": 12,
+  "fullSyncMonths": [1, 4, 7, 10],
+  "areaToleranceSqm": 0.05
+}
