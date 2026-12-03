@@ -37,6 +37,14 @@
     {
       "code": "FULL_INVENTORY_UNVERIFIED",
       "message": "화면 표시 카드와 실제 전체 매물의 일치 여부는 검증되지 않음"
+    },
+    {
+      "code": "MOLIT_PARTIAL_MAPPING",
+      "message": "160개 공급타입 중 106개 매핑 검증"
+    },
+    {
+      "code": "KB_PARTIAL",
+      "message": "확인된 최신 KB 시세가 일부 또는 전부 없습니다."
     }
   ],
   "missingComplexes": [
@@ -60,7 +68,11 @@
   "candidateCoverage": [],
   "fullInventoryVerified": false,
   "externalData": {
-    "molit": "미연동",
-    "kb": "미연동"
+    "transactions": "PARTIAL_MAPPING",
+    "transactionLastSyncedAt": "2026-12-03T02:00:55.475Z",
+    "approvedTransactionTypeCount": 106,
+    "kb": "MISSING_OR_STALE",
+    "kbPriceDate": null,
+    "currentKbTypeCount": 0
   }
 }

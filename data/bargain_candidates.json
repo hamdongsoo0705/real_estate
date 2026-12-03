@@ -3,294 +3,1119 @@
   "scope": "top3_only",
   "generalRows": [
     {
-      "complexName": "마곡엠밸리3단지",
-      "complexNumber": 107961,
-      "supplySpace": 115,
-      "supplySpaceName": "115B㎡",
-      "articleNumber": "2662568866",
-      "dealPrice": 176000,
-      "dongName": "302동",
-      "floorInfo": "중/15층",
-      "articleConfirmDate": "2026.11.18",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 1,
-      "region": "마곡",
-      "secondLowestDealPrice": 190000,
-      "secondPriceDiscountPercent": 7.37,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
-      "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
-      "reasons": [
-        "관측된 차순위 호가 대비 7.37% 낮음"
-      ],
-      "cautions": [],
-      "status": "잠정 후보"
-    },
-    {
-      "complexName": "디에이치퍼스티어아이파크",
-      "complexNumber": 134062,
-      "supplySpace": 123,
-      "supplySpaceName": "123C㎡",
-      "articleNumber": "2665038280",
-      "dealPrice": 400000,
-      "dongName": "101동",
-      "floorInfo": "중/35층",
-      "articleConfirmDate": "2026.12.01",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 2,
-      "region": "강남",
-      "secondLowestDealPrice": 430000,
-      "secondPriceDiscountPercent": 6.98,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
-      "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
-      "reasons": [
-        "관측된 차순위 호가 대비 6.98% 낮음"
-      ],
-      "cautions": [],
-      "status": "잠정 후보"
-    },
-    {
-      "complexName": "마곡엠밸리15단지",
-      "complexNumber": 107505,
-      "supplySpace": 115,
-      "supplySpaceName": "115E1㎡",
-      "articleNumber": "",
-      "dealPrice": 170000,
-      "dongName": "1512동",
-      "floorInfo": "중/15층",
+      "complexName": "아크로리버파크",
+      "complexNumber": 107613,
+      "supplySpace": 112,
+      "supplySpaceName": "112B㎡",
+      "articleNumber": "2665385815",
+      "dealPrice": 460000,
+      "dongName": "111동",
+      "floorInfo": "저/22층",
       "articleConfirmDate": "2026.12.02",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 12,
-      "region": "마곡",
-      "secondLowestDealPrice": 182000,
-      "secondPriceDiscountPercent": 6.59,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
-      "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
-      "reasons": [
-        "관측된 차순위 호가 대비 6.59% 낮음"
-      ],
-      "cautions": [],
-      "status": "잠정 후보"
-    },
-    {
-      "complexName": "마곡엠밸리1단지",
-      "complexNumber": 107482,
-      "supplySpace": 119,
-      "supplySpaceName": "119C㎡",
-      "articleNumber": "",
-      "dealPrice": 170000,
-      "dongName": "104동",
-      "floorInfo": "저/13층",
-      "articleConfirmDate": "2026.12.02",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 3,
-      "region": "마곡",
-      "secondLowestDealPrice": 180000,
-      "secondPriceDiscountPercent": 5.56,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
-      "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
-      "reasons": [
-        "관측된 차순위 호가 대비 5.56% 낮음"
-      ],
-      "cautions": [
-        "저층 또는 1층"
-      ],
-      "status": "잠정 후보"
-    },
-    {
-      "complexName": "대치아이파크",
-      "complexNumber": 19418,
-      "supplySpace": 107,
-      "supplySpaceName": "107C㎡",
-      "articleNumber": "",
-      "dealPrice": 370000,
-      "dongName": "108동",
-      "floorInfo": "저/25층",
-      "articleConfirmDate": "2026.11.25",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 15,
-      "region": "강남",
-      "secondLowestDealPrice": 390000,
-      "secondPriceDiscountPercent": 5.13,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
-      "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
-      "reasons": [
-        "관측된 차순위 호가 대비 5.13% 낮음"
-      ],
-      "cautions": [
-        "저층 또는 1층"
-      ],
-      "status": "잠정 후보"
-    },
-    {
-      "complexName": "래미안퍼스티지",
-      "complexNumber": 23759,
-      "supplySpace": 114,
-      "supplySpaceName": "114L2㎡",
-      "articleNumber": "2663589078",
-      "dealPrice": 420000,
-      "dongName": "128동",
-      "floorInfo": "중/31층",
-      "articleConfirmDate": "2026.11.23",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "34. 급매 확실진행 매수타이밍 관리최상",
+      "articleFeatureDescription": "34 급매 입주협의 가능 프리미엄 커뮤니티",
       "realtorCount": 1,
       "region": "서초",
-      "secondLowestDealPrice": 440000,
-      "secondPriceDiscountPercent": 4.55,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
+      "exclusiveArea": 84.95,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 158,
+        "lowest": {
+          "dealAmount": 268000,
+          "contractDate": "2020-04-08",
+          "floor": 4,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11650-4440"
+        },
+        "highest": {
+          "dealAmount": 630000,
+          "contractDate": "2026-05-19",
+          "floor": 15,
+          "directTrade": false,
+          "exclusiveArea": 84.95,
+          "aptSeq": "11650-4440"
+        },
+        "latest": {
+          "dealAmount": 542000,
+          "contractDate": "2026-11-05",
+          "floor": 8,
+          "directTrade": false,
+          "exclusiveArea": 84.97,
+          "aptSeq": "11650-4440"
+        },
+        "recent30Count": 1,
+        "recent90Count": 3,
+        "recent90Median": 542000,
+        "dataStartDate": "2020-02-29",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 158,
+          "lowest": {
+            "dealAmount": 268000,
+            "contractDate": "2020-04-08",
+            "floor": 4,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11650-4440"
+          },
+          "highest": {
+            "dealAmount": 630000,
+            "contractDate": "2026-05-19",
+            "floor": 15,
+            "directTrade": false,
+            "exclusiveArea": 84.95,
+            "aptSeq": "11650-4440"
+          },
+          "latest": {
+            "dealAmount": 542000,
+            "contractDate": "2026-11-05",
+            "floor": 8,
+            "directTrade": false,
+            "exclusiveArea": 84.97,
+            "aptSeq": "11650-4440"
+          },
+          "recent30Count": 1,
+          "recent90Count": 3,
+          "recent90Median": 542000,
+          "dataStartDate": "2020-02-29"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:54.405Z",
+        "matchedTradeCount": 168,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -41.74,
+        "actualHighVsAskPercent": 36.96,
+        "currentAskDiscountToRecentPercent": -15.13,
+        "currentAskDiscountToRecent90MedianPercent": -15.13,
+        "historicalPricePositionPercent": 53.04
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
       "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
+      "recentTransactionDiscountPercent": -15.13,
+      "recent90DayMedianDiscountPercent": -15.13,
+      "historicalPricePositionPercent": 53.04,
+      "secondPriceDiscountPercent": null,
+      "previousLowestDropPercent": null,
+      "score": 75.65,
+      "confidencePercent": 47,
+      "status": "잠정 후보",
       "reasons": [
-        "관측된 차순위 호가 대비 4.55% 낮음"
+        "최근 실거래 대비 15.13% 낮음",
+        "최근 90일 실거래 중앙값 대비 15.13% 낮음"
       ],
-      "cautions": [],
-      "status": "잠정 후보"
+      "cautions": [
+        "저층 또는 1층",
+        "상위 3개 매물 관측 범위"
+      ]
     },
     {
-      "complexName": "목동신시가지14단지",
-      "complexNumber": 669,
+      "complexName": "아크로리버파크",
+      "complexNumber": 107613,
       "supplySpace": 110,
-      "supplySpaceName": "110B㎡",
-      "articleNumber": "",
-      "dealPrice": 263000,
-      "dongName": "1409동",
-      "floorInfo": "1/15층",
-      "articleConfirmDate": "2026.12.02",
+      "supplySpaceName": "110G㎡",
+      "articleNumber": "2664718805",
+      "dealPrice": 465000,
+      "dongName": "101동",
+      "floorInfo": "중/26층",
+      "articleConfirmDate": "2026.11.30",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 8,
-      "region": "목동",
-      "secondLowestDealPrice": 275000,
-      "secondPriceDiscountPercent": 4.36,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
+      "articleFeatureDescription": "SWEET SERENDIPITY 온기가득 햇살 눈부신 하루를 보내세요",
+      "realtorCount": 1,
+      "region": "서초",
+      "exclusiveArea": 84.97,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 158,
+        "lowest": {
+          "dealAmount": 268000,
+          "contractDate": "2020-04-08",
+          "floor": 4,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11650-4440"
+        },
+        "highest": {
+          "dealAmount": 630000,
+          "contractDate": "2026-05-19",
+          "floor": 15,
+          "directTrade": false,
+          "exclusiveArea": 84.95,
+          "aptSeq": "11650-4440"
+        },
+        "latest": {
+          "dealAmount": 542000,
+          "contractDate": "2026-11-05",
+          "floor": 8,
+          "directTrade": false,
+          "exclusiveArea": 84.97,
+          "aptSeq": "11650-4440"
+        },
+        "recent30Count": 1,
+        "recent90Count": 3,
+        "recent90Median": 542000,
+        "dataStartDate": "2020-02-29",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 158,
+          "lowest": {
+            "dealAmount": 268000,
+            "contractDate": "2020-04-08",
+            "floor": 4,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11650-4440"
+          },
+          "highest": {
+            "dealAmount": 630000,
+            "contractDate": "2026-05-19",
+            "floor": 15,
+            "directTrade": false,
+            "exclusiveArea": 84.95,
+            "aptSeq": "11650-4440"
+          },
+          "latest": {
+            "dealAmount": 542000,
+            "contractDate": "2026-11-05",
+            "floor": 8,
+            "directTrade": false,
+            "exclusiveArea": 84.97,
+            "aptSeq": "11650-4440"
+          },
+          "recent30Count": 1,
+          "recent90Count": 3,
+          "recent90Median": 542000,
+          "dataStartDate": "2020-02-29"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:54.405Z",
+        "matchedTradeCount": 168,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -42.37,
+        "actualHighVsAskPercent": 35.48,
+        "currentAskDiscountToRecentPercent": -14.21,
+        "currentAskDiscountToRecent90MedianPercent": -14.21,
+        "historicalPricePositionPercent": 54.42
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
       "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
+      "recentTransactionDiscountPercent": -14.21,
+      "recent90DayMedianDiscountPercent": -14.21,
+      "historicalPricePositionPercent": 54.42,
+      "secondPriceDiscountPercent": null,
+      "previousLowestDropPercent": null,
+      "score": 71.05,
+      "confidencePercent": 47,
+      "status": "잠정 후보",
       "reasons": [
-        "관측된 차순위 호가 대비 4.36% 낮음"
+        "최근 실거래 대비 14.21% 낮음",
+        "최근 90일 실거래 중앙값 대비 14.21% 낮음"
       ],
       "cautions": [
-        "저층 또는 1층"
-      ],
-      "status": "잠정 후보"
+        "상위 3개 매물 관측 범위"
+      ]
     },
     {
-      "complexName": "마곡엠밸리7단지",
-      "complexNumber": 107477,
-      "supplySpace": 109,
-      "supplySpaceName": "109B㎡",
-      "articleNumber": "",
-      "dealPrice": 220000,
-      "dongName": "705동",
-      "floorInfo": "6/15층",
-      "articleConfirmDate": "2026.12.01",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 15,
-      "region": "마곡",
-      "secondLowestDealPrice": 230000,
-      "secondPriceDiscountPercent": 4.35,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
-      "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
-      "reasons": [
-        "관측된 차순위 호가 대비 4.35% 낮음"
-      ],
-      "cautions": [],
-      "status": "잠정 후보"
-    },
-    {
-      "complexName": "마곡엠밸리10단지",
-      "complexNumber": 112279,
-      "supplySpace": 116,
-      "supplySpaceName": "116㎡",
-      "articleNumber": "",
-      "dealPrice": 163000,
-      "dongName": "1017동",
-      "floorInfo": "1/16층",
+      "complexName": "아크로리버파크",
+      "complexNumber": 107613,
+      "supplySpace": 112,
+      "supplySpaceName": "112A㎡",
+      "articleNumber": "2665436331",
+      "dealPrice": 450000,
+      "dongName": "112동",
+      "floorInfo": "저/19층",
       "articleConfirmDate": "2026.12.02",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 4,
-      "region": "마곡",
-      "secondLowestDealPrice": 170000,
-      "secondPriceDiscountPercent": 4.12,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
+      "articleFeatureDescription": "34 급매 귀한매물 단지 정원뷰 입주협의",
+      "realtorCount": 1,
+      "region": "서초",
+      "exclusiveArea": 84.97,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 158,
+        "lowest": {
+          "dealAmount": 268000,
+          "contractDate": "2020-04-08",
+          "floor": 4,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11650-4440"
+        },
+        "highest": {
+          "dealAmount": 630000,
+          "contractDate": "2026-05-19",
+          "floor": 15,
+          "directTrade": false,
+          "exclusiveArea": 84.95,
+          "aptSeq": "11650-4440"
+        },
+        "latest": {
+          "dealAmount": 542000,
+          "contractDate": "2026-11-05",
+          "floor": 8,
+          "directTrade": false,
+          "exclusiveArea": 84.97,
+          "aptSeq": "11650-4440"
+        },
+        "recent30Count": 1,
+        "recent90Count": 3,
+        "recent90Median": 542000,
+        "dataStartDate": "2020-02-29",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 158,
+          "lowest": {
+            "dealAmount": 268000,
+            "contractDate": "2020-04-08",
+            "floor": 4,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11650-4440"
+          },
+          "highest": {
+            "dealAmount": 630000,
+            "contractDate": "2026-05-19",
+            "floor": 15,
+            "directTrade": false,
+            "exclusiveArea": 84.95,
+            "aptSeq": "11650-4440"
+          },
+          "latest": {
+            "dealAmount": 542000,
+            "contractDate": "2026-11-05",
+            "floor": 8,
+            "directTrade": false,
+            "exclusiveArea": 84.97,
+            "aptSeq": "11650-4440"
+          },
+          "recent30Count": 1,
+          "recent90Count": 3,
+          "recent90Median": 542000,
+          "dataStartDate": "2020-02-29"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:54.405Z",
+        "matchedTradeCount": 168,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -40.44,
+        "actualHighVsAskPercent": 40,
+        "currentAskDiscountToRecentPercent": -16.97,
+        "currentAskDiscountToRecent90MedianPercent": -16.97,
+        "historicalPricePositionPercent": 50.28
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
       "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
+      "recentTransactionDiscountPercent": -16.97,
+      "recent90DayMedianDiscountPercent": -16.97,
+      "historicalPricePositionPercent": 50.28,
+      "secondPriceDiscountPercent": 2.17,
+      "previousLowestDropPercent": null,
+      "score": 68.41,
+      "confidencePercent": 60,
+      "status": "잠정 후보",
       "reasons": [
-        "관측된 차순위 호가 대비 4.12% 낮음"
+        "최근 실거래 대비 16.97% 낮음",
+        "최근 90일 실거래 중앙값 대비 16.97% 낮음",
+        "차순위 호가 대비 2.17% 낮음"
       ],
       "cautions": [
-        "저층 또는 1층"
-      ],
-      "status": "잠정 후보"
+        "저층 또는 1층",
+        "상위 3개 매물 관측 범위"
+      ]
     },
     {
       "complexName": "헬리오시티",
       "complexNumber": 111515,
-      "supplySpace": 108,
-      "supplySpaceName": "108K㎡",
-      "articleNumber": "",
-      "dealPrice": 257000,
-      "dongName": "410동",
-      "floorInfo": "저/29층",
-      "articleConfirmDate": "2026.11.18",
+      "supplySpace": 126,
+      "supplySpaceName": "126A㎡",
+      "articleNumber": "2665430282",
+      "dealPrice": 274500,
+      "dongName": "405동",
+      "floorInfo": "중/29층",
+      "articleConfirmDate": "2026.12.02",
       "exposureStartDate": "",
-      "articleFeatureDescription": "",
-      "realtorCount": 2,
+      "articleFeatureDescription": "로얄타입 관리상태 매우양호 트인조망",
+      "realtorCount": 1,
       "region": "송파",
-      "secondLowestDealPrice": 268000,
-      "secondPriceDiscountPercent": 4.1,
-      "previousLowestDealPrice": null,
-      "previousLowestDropPercent": null,
+      "exclusiveArea": 99.6,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 80,
+        "lowest": {
+          "dealAmount": 170000,
+          "contractDate": "2024-03-16",
+          "floor": 7,
+          "directTrade": false,
+          "exclusiveArea": 99.6,
+          "aptSeq": "11710-8865"
+        },
+        "highest": {
+          "dealAmount": 336000,
+          "contractDate": "2026-07-23",
+          "floor": 7,
+          "directTrade": false,
+          "exclusiveArea": 99.6,
+          "aptSeq": "11710-8865"
+        },
+        "latest": {
+          "dealAmount": 328000,
+          "contractDate": "2026-09-18",
+          "floor": 14,
+          "directTrade": false,
+          "exclusiveArea": 99.6,
+          "aptSeq": "11710-8865"
+        },
+        "recent30Count": 0,
+        "recent90Count": 1,
+        "recent90Median": 328000,
+        "dataStartDate": "2021-02-03",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 78,
+          "lowest": {
+            "dealAmount": 170000,
+            "contractDate": "2024-03-16",
+            "floor": 7,
+            "directTrade": false,
+            "exclusiveArea": 99.6,
+            "aptSeq": "11710-8865"
+          },
+          "highest": {
+            "dealAmount": 336000,
+            "contractDate": "2026-07-23",
+            "floor": 7,
+            "directTrade": false,
+            "exclusiveArea": 99.6,
+            "aptSeq": "11710-8865"
+          },
+          "latest": {
+            "dealAmount": 328000,
+            "contractDate": "2026-09-18",
+            "floor": 14,
+            "directTrade": false,
+            "exclusiveArea": 99.6,
+            "aptSeq": "11710-8865"
+          },
+          "recent30Count": 0,
+          "recent90Count": 1,
+          "recent90Median": 328000,
+          "dataStartDate": "2021-02-03"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:55.475Z",
+        "matchedTradeCount": 81,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -38.07,
+        "actualHighVsAskPercent": 22.4,
+        "currentAskDiscountToRecentPercent": -16.31,
+        "currentAskDiscountToRecent90MedianPercent": -16.31,
+        "historicalPricePositionPercent": 62.95
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
       "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": null,
+      "recentTransactionDiscountPercent": -16.31,
+      "recent90DayMedianDiscountPercent": -16.31,
+      "historicalPricePositionPercent": 62.95,
+      "secondPriceDiscountPercent": 0.18,
+      "previousLowestDropPercent": null,
+      "score": 63.63,
+      "confidencePercent": 60,
+      "status": "잠정 후보",
       "reasons": [
-        "관측된 차순위 호가 대비 4.1% 낮음"
+        "최근 실거래 대비 16.31% 낮음",
+        "최근 90일 실거래 중앙값 대비 16.31% 낮음"
       ],
       "cautions": [
-        "저층 또는 1층"
+        "상위 3개 매물 관측 범위"
+      ]
+    },
+    {
+      "complexName": "헬리오시티",
+      "complexNumber": 111515,
+      "supplySpace": 110,
+      "supplySpaceName": "110D㎡",
+      "articleNumber": "2664219967",
+      "dealPrice": 254000,
+      "dongName": "109동",
+      "floorInfo": "저/35층",
+      "articleConfirmDate": "2026.11.26",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "33.정원뷰 풀에어컨 커뮤니티근접",
+      "realtorCount": 1,
+      "region": "송파",
+      "exclusiveArea": 84.99,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 762,
+        "lowest": {
+          "dealAmount": 138000,
+          "contractDate": "2022-09-26",
+          "floor": 20,
+          "directTrade": true,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11710-8865"
+        },
+        "highest": {
+          "dealAmount": 315000,
+          "contractDate": "2026-02-19",
+          "floor": 28,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11710-8865"
+        },
+        "latest": {
+          "dealAmount": 300000,
+          "contractDate": "2026-11-13",
+          "floor": 17,
+          "directTrade": false,
+          "exclusiveArea": 84.95,
+          "aptSeq": "11710-8865"
+        },
+        "recent30Count": 2,
+        "recent90Count": 8,
+        "recent90Median": 293500,
+        "dataStartDate": "2020-02-24",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 753,
+          "lowest": {
+            "dealAmount": 153000,
+            "contractDate": "2023-01-04",
+            "floor": 1,
+            "directTrade": false,
+            "exclusiveArea": 84.99,
+            "aptSeq": "11710-8865"
+          },
+          "highest": {
+            "dealAmount": 315000,
+            "contractDate": "2026-02-19",
+            "floor": 28,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11710-8865"
+          },
+          "latest": {
+            "dealAmount": 300000,
+            "contractDate": "2026-11-13",
+            "floor": 17,
+            "directTrade": false,
+            "exclusiveArea": 84.95,
+            "aptSeq": "11710-8865"
+          },
+          "recent30Count": 2,
+          "recent90Count": 8,
+          "recent90Median": 293500,
+          "dataStartDate": "2020-02-24"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:55.475Z",
+        "matchedTradeCount": 795,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -45.67,
+        "actualHighVsAskPercent": 24.02,
+        "currentAskDiscountToRecentPercent": -15.33,
+        "currentAskDiscountToRecent90MedianPercent": -13.46,
+        "historicalPricePositionPercent": 65.54
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
+      "kbLowerDiscountPercent": null,
+      "recentTransactionDiscountPercent": -15.33,
+      "recent90DayMedianDiscountPercent": -13.46,
+      "historicalPricePositionPercent": 65.54,
+      "secondPriceDiscountPercent": 0.39,
+      "previousLowestDropPercent": null,
+      "score": 56.93,
+      "confidencePercent": 60,
+      "status": "잠정 후보",
+      "reasons": [
+        "최근 실거래 대비 15.33% 낮음",
+        "최근 90일 실거래 중앙값 대비 13.46% 낮음"
       ],
-      "status": "잠정 후보"
+      "cautions": [
+        "저층 또는 1층",
+        "상위 3개 매물 관측 범위"
+      ]
+    },
+    {
+      "complexName": "헬리오시티",
+      "complexNumber": 111515,
+      "supplySpace": 107,
+      "supplySpaceName": "107A㎡",
+      "articleNumber": "2664218385",
+      "dealPrice": 255000,
+      "dongName": "413동",
+      "floorInfo": "저/28층",
+      "articleConfirmDate": "2026.11.26",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "33.역세권 상가근접 정원뷰 시스템에어컨",
+      "realtorCount": 1,
+      "region": "송파",
+      "exclusiveArea": 84.98,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 762,
+        "lowest": {
+          "dealAmount": 138000,
+          "contractDate": "2022-09-26",
+          "floor": 20,
+          "directTrade": true,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11710-8865"
+        },
+        "highest": {
+          "dealAmount": 315000,
+          "contractDate": "2026-02-19",
+          "floor": 28,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11710-8865"
+        },
+        "latest": {
+          "dealAmount": 300000,
+          "contractDate": "2026-11-13",
+          "floor": 17,
+          "directTrade": false,
+          "exclusiveArea": 84.95,
+          "aptSeq": "11710-8865"
+        },
+        "recent30Count": 2,
+        "recent90Count": 8,
+        "recent90Median": 293500,
+        "dataStartDate": "2020-02-24",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 753,
+          "lowest": {
+            "dealAmount": 153000,
+            "contractDate": "2023-01-04",
+            "floor": 1,
+            "directTrade": false,
+            "exclusiveArea": 84.99,
+            "aptSeq": "11710-8865"
+          },
+          "highest": {
+            "dealAmount": 315000,
+            "contractDate": "2026-02-19",
+            "floor": 28,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11710-8865"
+          },
+          "latest": {
+            "dealAmount": 300000,
+            "contractDate": "2026-11-13",
+            "floor": 17,
+            "directTrade": false,
+            "exclusiveArea": 84.95,
+            "aptSeq": "11710-8865"
+          },
+          "recent30Count": 2,
+          "recent90Count": 8,
+          "recent90Median": 293500,
+          "dataStartDate": "2020-02-24"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:55.475Z",
+        "matchedTradeCount": 795,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -45.88,
+        "actualHighVsAskPercent": 23.53,
+        "currentAskDiscountToRecentPercent": -15,
+        "currentAskDiscountToRecent90MedianPercent": -13.12,
+        "historicalPricePositionPercent": 66.1
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
+      "kbLowerDiscountPercent": null,
+      "recentTransactionDiscountPercent": -15,
+      "recent90DayMedianDiscountPercent": -13.12,
+      "historicalPricePositionPercent": 66.1,
+      "secondPriceDiscountPercent": 0,
+      "previousLowestDropPercent": null,
+      "score": 55.2,
+      "confidencePercent": 60,
+      "status": "잠정 후보",
+      "reasons": [
+        "최근 실거래 대비 15% 낮음",
+        "최근 90일 실거래 중앙값 대비 13.12% 낮음"
+      ],
+      "cautions": [
+        "저층 또는 1층",
+        "상위 3개 매물 관측 범위"
+      ]
+    },
+    {
+      "complexName": "반포자이",
+      "complexNumber": 22853,
+      "supplySpace": 116,
+      "supplySpaceName": "116A㎡",
+      "articleNumber": "2664579894",
+      "dealPrice": 408000,
+      "dongName": "141동",
+      "floorInfo": "중/28층",
+      "articleConfirmDate": "2026.11.28",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "35형 소유자직접 판상형 원촌초 원촌중",
+      "realtorCount": 1,
+      "region": "서초",
+      "exclusiveArea": 84.943,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 201,
+        "lowest": {
+          "dealAmount": 244000,
+          "contractDate": "2020-04-28",
+          "floor": 9,
+          "directTrade": false,
+          "exclusiveArea": 84.943,
+          "aptSeq": "11650-3500"
+        },
+        "highest": {
+          "dealAmount": 520000,
+          "contractDate": "2026-01-19",
+          "floor": 18,
+          "directTrade": false,
+          "exclusiveArea": 84.943,
+          "aptSeq": "11650-3500"
+        },
+        "latest": {
+          "dealAmount": 455000,
+          "contractDate": "2026-10-19",
+          "floor": 13,
+          "directTrade": false,
+          "exclusiveArea": 84.943,
+          "aptSeq": "11650-3500"
+        },
+        "recent30Count": 0,
+        "recent90Count": 3,
+        "recent90Median": 455000,
+        "dataStartDate": "2020-01-31",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 199,
+          "lowest": {
+            "dealAmount": 244000,
+            "contractDate": "2020-04-28",
+            "floor": 9,
+            "directTrade": false,
+            "exclusiveArea": 84.943,
+            "aptSeq": "11650-3500"
+          },
+          "highest": {
+            "dealAmount": 520000,
+            "contractDate": "2026-01-19",
+            "floor": 18,
+            "directTrade": false,
+            "exclusiveArea": 84.943,
+            "aptSeq": "11650-3500"
+          },
+          "latest": {
+            "dealAmount": 455000,
+            "contractDate": "2026-10-19",
+            "floor": 13,
+            "directTrade": false,
+            "exclusiveArea": 84.943,
+            "aptSeq": "11650-3500"
+          },
+          "recent30Count": 0,
+          "recent90Count": 2,
+          "recent90Median": 437500,
+          "dataStartDate": "2020-01-31"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:54.405Z",
+        "matchedTradeCount": 206,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -40.2,
+        "actualHighVsAskPercent": 27.45,
+        "currentAskDiscountToRecentPercent": -10.33,
+        "currentAskDiscountToRecent90MedianPercent": -10.33,
+        "historicalPricePositionPercent": 59.42
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
+      "kbLowerDiscountPercent": null,
+      "recentTransactionDiscountPercent": -10.33,
+      "recent90DayMedianDiscountPercent": -10.33,
+      "historicalPricePositionPercent": 59.42,
+      "secondPriceDiscountPercent": null,
+      "previousLowestDropPercent": null,
+      "score": 51.65,
+      "confidencePercent": 47,
+      "status": "잠정 후보",
+      "reasons": [
+        "최근 실거래 대비 10.33% 낮음",
+        "최근 90일 실거래 중앙값 대비 10.33% 낮음"
+      ],
+      "cautions": [
+        "상위 3개 매물 관측 범위"
+      ]
+    },
+    {
+      "complexName": "아크로리버파크",
+      "complexNumber": 107613,
+      "supplySpace": 114,
+      "supplySpaceName": "114C㎡",
+      "articleNumber": "2665442013",
+      "dealPrice": 470000,
+      "dongName": "106동",
+      "floorInfo": "저/33층",
+      "articleConfirmDate": "2026.12.02",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "34 단독관리 로얄동 거살양창 강력추천",
+      "realtorCount": 1,
+      "region": "서초",
+      "exclusiveArea": 84.99,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 158,
+        "lowest": {
+          "dealAmount": 268000,
+          "contractDate": "2020-04-08",
+          "floor": 4,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11650-4440"
+        },
+        "highest": {
+          "dealAmount": 630000,
+          "contractDate": "2026-05-19",
+          "floor": 15,
+          "directTrade": false,
+          "exclusiveArea": 84.95,
+          "aptSeq": "11650-4440"
+        },
+        "latest": {
+          "dealAmount": 542000,
+          "contractDate": "2026-11-05",
+          "floor": 8,
+          "directTrade": false,
+          "exclusiveArea": 84.97,
+          "aptSeq": "11650-4440"
+        },
+        "recent30Count": 1,
+        "recent90Count": 3,
+        "recent90Median": 542000,
+        "dataStartDate": "2020-02-29",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 158,
+          "lowest": {
+            "dealAmount": 268000,
+            "contractDate": "2020-04-08",
+            "floor": 4,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11650-4440"
+          },
+          "highest": {
+            "dealAmount": 630000,
+            "contractDate": "2026-05-19",
+            "floor": 15,
+            "directTrade": false,
+            "exclusiveArea": 84.95,
+            "aptSeq": "11650-4440"
+          },
+          "latest": {
+            "dealAmount": 542000,
+            "contractDate": "2026-11-05",
+            "floor": 8,
+            "directTrade": false,
+            "exclusiveArea": 84.97,
+            "aptSeq": "11650-4440"
+          },
+          "recent30Count": 1,
+          "recent90Count": 3,
+          "recent90Median": 542000,
+          "dataStartDate": "2020-02-29"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:54.405Z",
+        "matchedTradeCount": 168,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -42.98,
+        "actualHighVsAskPercent": 34.04,
+        "currentAskDiscountToRecentPercent": -13.28,
+        "currentAskDiscountToRecent90MedianPercent": -13.28,
+        "historicalPricePositionPercent": 55.8
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
+      "kbLowerDiscountPercent": null,
+      "recentTransactionDiscountPercent": -13.28,
+      "recent90DayMedianDiscountPercent": -13.28,
+      "historicalPricePositionPercent": 55.8,
+      "secondPriceDiscountPercent": 0,
+      "previousLowestDropPercent": null,
+      "score": 51.64,
+      "confidencePercent": 60,
+      "status": "잠정 후보",
+      "reasons": [
+        "최근 실거래 대비 13.28% 낮음",
+        "최근 90일 실거래 중앙값 대비 13.28% 낮음"
+      ],
+      "cautions": [
+        "저층 또는 1층",
+        "상위 3개 매물 관측 범위"
+      ]
+    },
+    {
+      "complexName": "파크리오",
+      "complexNumber": 22675,
+      "supplySpace": 108,
+      "supplySpaceName": "108B㎡",
+      "articleNumber": "2665394585",
+      "dealPrice": 260000,
+      "dongName": "229동",
+      "floorInfo": "중/36층",
+      "articleConfirmDate": "2026.12.02",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "강추 33C 특급매O 입주가능 중층 최저가O 성내천산책길O 잠현초O",
+      "realtorCount": 1,
+      "region": "송파",
+      "exclusiveArea": 84.79,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 375,
+        "lowest": {
+          "dealAmount": 100000,
+          "contractDate": "2020-12-12",
+          "floor": 8,
+          "directTrade": false,
+          "exclusiveArea": 84.79,
+          "aptSeq": "11710-6266"
+        },
+        "highest": {
+          "dealAmount": 315000,
+          "contractDate": "2025-11-17",
+          "floor": 16,
+          "directTrade": false,
+          "exclusiveArea": 84.79,
+          "aptSeq": "11710-6266"
+        },
+        "latest": {
+          "dealAmount": 303000,
+          "contractDate": "2026-10-30",
+          "floor": 24,
+          "directTrade": false,
+          "exclusiveArea": 84.79,
+          "aptSeq": "11710-6266"
+        },
+        "recent30Count": 0,
+        "recent90Count": 5,
+        "recent90Median": 290000,
+        "dataStartDate": "2020-01-15",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 372,
+          "lowest": {
+            "dealAmount": 100000,
+            "contractDate": "2020-12-12",
+            "floor": 8,
+            "directTrade": false,
+            "exclusiveArea": 84.79,
+            "aptSeq": "11710-6266"
+          },
+          "highest": {
+            "dealAmount": 315000,
+            "contractDate": "2025-11-17",
+            "floor": 16,
+            "directTrade": false,
+            "exclusiveArea": 84.79,
+            "aptSeq": "11710-6266"
+          },
+          "latest": {
+            "dealAmount": 303000,
+            "contractDate": "2026-10-30",
+            "floor": 24,
+            "directTrade": false,
+            "exclusiveArea": 84.79,
+            "aptSeq": "11710-6266"
+          },
+          "recent30Count": 0,
+          "recent90Count": 5,
+          "recent90Median": 290000,
+          "dataStartDate": "2020-01-15"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:55.475Z",
+        "matchedTradeCount": 387,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -61.54,
+        "actualHighVsAskPercent": 21.15,
+        "currentAskDiscountToRecentPercent": -14.19,
+        "currentAskDiscountToRecent90MedianPercent": -10.34,
+        "historicalPricePositionPercent": 74.42
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
+      "kbLowerDiscountPercent": null,
+      "recentTransactionDiscountPercent": -14.19,
+      "recent90DayMedianDiscountPercent": -10.34,
+      "historicalPricePositionPercent": 74.42,
+      "secondPriceDiscountPercent": 0,
+      "previousLowestDropPercent": null,
+      "score": 48.77,
+      "confidencePercent": 60,
+      "status": "잠정 후보",
+      "reasons": [
+        "최근 실거래 대비 14.19% 낮음",
+        "최근 90일 실거래 중앙값 대비 10.34% 낮음"
+      ],
+      "cautions": [
+        "상위 3개 매물 관측 범위"
+      ]
+    },
+    {
+      "complexName": "래미안대치팰리스",
+      "complexNumber": 180280,
+      "supplySpace": 112,
+      "supplySpaceName": "112B㎡",
+      "articleNumber": "2665396289",
+      "dealPrice": 379000,
+      "dongName": "107동",
+      "floorInfo": "중/30층",
+      "articleConfirmDate": "2026.12.02",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "잘 관리되어 내부 컨디션 깔끔 채광 밝은집",
+      "realtorCount": 1,
+      "region": "강남",
+      "exclusiveArea": 84.98,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 58,
+        "lowest": {
+          "dealAmount": 250000,
+          "contractDate": "2025-10-14",
+          "floor": 19,
+          "directTrade": true,
+          "exclusiveArea": 84.97,
+          "aptSeq": "11680-4394"
+        },
+        "highest": {
+          "dealAmount": 475000,
+          "contractDate": "2025-11-06",
+          "floor": 21,
+          "directTrade": false,
+          "exclusiveArea": 84.97,
+          "aptSeq": "11680-4394"
+        },
+        "latest": {
+          "dealAmount": 440000,
+          "contractDate": "2026-06-03",
+          "floor": 15,
+          "directTrade": false,
+          "exclusiveArea": 84.97,
+          "aptSeq": "11680-4394"
+        },
+        "recent30Count": 0,
+        "recent90Count": 0,
+        "recent90Median": null,
+        "dataStartDate": "2020-05-11",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 56,
+          "lowest": {
+            "dealAmount": 282000,
+            "contractDate": "2023-02-14",
+            "floor": 18,
+            "directTrade": false,
+            "exclusiveArea": 84.97,
+            "aptSeq": "11680-4394"
+          },
+          "highest": {
+            "dealAmount": 475000,
+            "contractDate": "2025-11-06",
+            "floor": 21,
+            "directTrade": false,
+            "exclusiveArea": 84.97,
+            "aptSeq": "11680-4394"
+          },
+          "latest": {
+            "dealAmount": 440000,
+            "contractDate": "2026-06-03",
+            "floor": 15,
+            "directTrade": false,
+            "exclusiveArea": 84.97,
+            "aptSeq": "11680-4394"
+          },
+          "recent30Count": 0,
+          "recent90Count": 0,
+          "recent90Median": null,
+          "dataStartDate": "2020-05-11"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:53.395Z",
+        "matchedTradeCount": 59,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -34.04,
+        "actualHighVsAskPercent": 25.33,
+        "currentAskDiscountToRecentPercent": -13.86,
+        "currentAskDiscountToRecent90MedianPercent": null,
+        "historicalPricePositionPercent": 57.33
+      },
+      "kbPrice": null,
+      "kbGeneralDiscountPercent": null,
+      "kbLowerDiscountPercent": null,
+      "recentTransactionDiscountPercent": -13.86,
+      "recent90DayMedianDiscountPercent": null,
+      "historicalPricePositionPercent": 57.33,
+      "secondPriceDiscountPercent": 0.26,
+      "previousLowestDropPercent": null,
+      "score": 46.63,
+      "confidencePercent": 40,
+      "status": "잠정 후보",
+      "reasons": [
+        "최근 실거래 대비 13.86% 낮음"
+      ],
+      "cautions": [
+        "상위 3개 매물 관측 범위"
+      ]
     }
   ],
   "tenantRows": [
@@ -322,13 +1147,90 @@
       "priceChange": null,
       "kbGeneralDiscountPercent": null,
       "kbLowerDiscountPercent": null,
-      "recentTransactionDiscountPercent": null,
+      "recentTransactionDiscountPercent": -4.02,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
-      "status": "잠정 세안고 후보",
-      "reasons": [
-        "관측된 동일 타입 비교 호가 대비 5.65% 낮음"
-      ]
+      "exclusiveArea": 84.98,
+      "transaction": {
+        "cutoff": "2026-12-02",
+        "excludeDirect": false,
+        "validCount": 47,
+        "lowest": {
+          "dealAmount": 109500,
+          "contractDate": "2026-08-03",
+          "floor": 1,
+          "directTrade": true,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11500-7244"
+        },
+        "highest": {
+          "dealAmount": 174000,
+          "contractDate": "2026-07-17",
+          "floor": 14,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11500-7244"
+        },
+        "latest": {
+          "dealAmount": 174000,
+          "contractDate": "2026-09-21",
+          "floor": 15,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11500-7244"
+        },
+        "recent30Count": 0,
+        "recent90Count": 1,
+        "recent90Median": 174000,
+        "dataStartDate": "2020-04-03",
+        "excludingDirect": {
+          "cutoff": "2026-12-02",
+          "excludeDirect": true,
+          "validCount": 45,
+          "lowest": {
+            "dealAmount": 115000,
+            "contractDate": "2020-04-03",
+            "floor": 14,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11500-7244"
+          },
+          "highest": {
+            "dealAmount": 174000,
+            "contractDate": "2026-07-17",
+            "floor": 14,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11500-7244"
+          },
+          "latest": {
+            "dealAmount": 174000,
+            "contractDate": "2026-09-21",
+            "floor": 15,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11500-7244"
+          },
+          "recent30Count": 0,
+          "recent90Count": 1,
+          "recent90Median": 174000,
+          "dataStartDate": "2020-04-03"
+        },
+        "lastSyncedAt": "2026-12-03T02:00:51.332Z",
+        "matchedTradeCount": 51,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -34.43,
+        "actualHighVsAskPercent": 4.19,
+        "currentAskDiscountToRecentPercent": -4.02,
+        "currentAskDiscountToRecent90MedianPercent": -4.02,
+        "historicalPricePositionPercent": 89.15
+      },
+      "kbPrice": null,
+      "recent90DayMedianDiscountPercent": -4.02,
+      "historicalPricePositionPercent": 89.15
     }
   ]
 }
