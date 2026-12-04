@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T20:03:39.863Z",
-  "reportDate": "2026-12-04",
-  "approvedCount": 166,
+  "generatedAt": "2026-12-04T20:03:40.949Z",
+  "reportDate": "2026-12-05",
+  "approvedCount": 167,
   "mappings": [
     {
       "complexNumber": 107482,
@@ -1993,6 +1993,18 @@
       "jibun": "44",
       "naverExclusiveArea": 84.82,
       "exclusiveArea": 84.82,
+      "status": "APPROVED",
+      "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+    },
+    {
+      "complexNumber": 22627,
+      "supplySpaceName": "109B㎡",
+      "districtCode": "11710",
+      "aptSeq": "11710-6346",
+      "legalDongCode": "1171010100",
+      "jibun": "19",
+      "naverExclusiveArea": 84.97,
+      "exclusiveArea": 84.97,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
     }

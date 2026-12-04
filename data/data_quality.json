@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:03:25.738Z",
+  "generatedAt": "2026-12-04T20:03:26.570Z",
   "status": "LIMITED",
   "issues": [
     {
@@ -57,7 +57,7 @@
     },
     {
       "code": "MOLIT_PARTIAL_MAPPING",
-      "message": "196개 공급타입 중 166개 매핑 검증"
+      "message": "196개 공급타입 중 165개 매핑 검증"
     }
   ],
   "missingComplexes": [
@@ -165,8 +165,8 @@
     },
     {
       "complexNumber": 131224,
-      "observedCards": 25,
-      "candidateCount": 24,
+      "observedCards": 26,
+      "candidateCount": 25,
       "capped": false,
       "naverAddress": {
         "name": "마곡엠밸리9단지",
@@ -219,8 +219,8 @@
     },
     {
       "complexNumber": 107504,
-      "observedCards": 10,
-      "candidateCount": 10,
+      "observedCards": 8,
+      "candidateCount": 8,
       "capped": false,
       "naverAddress": {
         "name": "마곡엠밸리14단지",
@@ -274,8 +274,8 @@
     },
     {
       "complexNumber": 654,
-      "observedCards": 20,
-      "candidateCount": 17,
+      "observedCards": 21,
+      "candidateCount": 18,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지3단지",
@@ -307,8 +307,8 @@
     },
     {
       "complexNumber": 658,
-      "observedCards": 8,
-      "candidateCount": 7,
+      "observedCards": 9,
+      "candidateCount": 8,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지6단지",
@@ -318,8 +318,8 @@
     },
     {
       "complexNumber": 659,
-      "observedCards": 16,
-      "candidateCount": 16,
+      "observedCards": 17,
+      "candidateCount": 17,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지7단지",
@@ -382,8 +382,8 @@
     },
     {
       "complexNumber": 438,
-      "observedCards": 11,
-      "candidateCount": 11,
+      "observedCards": 13,
+      "candidateCount": 12,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지13단지",
@@ -405,7 +405,7 @@
     {
       "complexNumber": 236,
       "observedCards": 60,
-      "candidateCount": 42,
+      "candidateCount": 45,
       "capped": true,
       "naverAddress": {
         "name": "은마",
@@ -416,7 +416,7 @@
     {
       "complexNumber": 11698,
       "observedCards": 23,
-      "candidateCount": 17,
+      "candidateCount": 18,
       "capped": false,
       "naverAddress": {
         "name": "도곡렉슬",
@@ -427,7 +427,7 @@
     {
       "complexNumber": 180280,
       "observedCards": 137,
-      "candidateCount": 100,
+      "candidateCount": 98,
       "capped": true,
       "naverAddress": {
         "name": "래미안대치팰리스",
@@ -437,7 +437,7 @@
     },
     {
       "complexNumber": 134062,
-      "observedCards": 85,
+      "observedCards": 84,
       "candidateCount": 67,
       "capped": true,
       "naverAddress": {
@@ -449,7 +449,7 @@
     {
       "complexNumber": 128527,
       "observedCards": 30,
-      "candidateCount": 26,
+      "candidateCount": 27,
       "capped": true,
       "naverAddress": {
         "name": "개포자이프레지던스",
@@ -459,7 +459,7 @@
     },
     {
       "complexNumber": 112228,
-      "observedCards": 44,
+      "observedCards": 43,
       "candidateCount": 36,
       "capped": true,
       "naverAddress": {
@@ -471,7 +471,7 @@
     {
       "complexNumber": 119219,
       "observedCards": 60,
-      "candidateCount": 44,
+      "candidateCount": 46,
       "capped": true,
       "naverAddress": {
         "name": "개포래미안포레스트",
@@ -481,7 +481,7 @@
     },
     {
       "complexNumber": 19418,
-      "observedCards": 26,
+      "observedCards": 25,
       "candidateCount": 17,
       "capped": false,
       "naverAddress": {
@@ -503,8 +503,8 @@
     },
     {
       "complexNumber": 142155,
-      "observedCards": 61,
-      "candidateCount": 50,
+      "observedCards": 69,
+      "candidateCount": 58,
       "capped": true,
       "naverAddress": {
         "name": "래미안원베일리",
@@ -514,7 +514,7 @@
     },
     {
       "complexNumber": 107613,
-      "observedCards": 65,
+      "observedCards": 64,
       "candidateCount": 54,
       "capped": true,
       "naverAddress": {
@@ -536,7 +536,7 @@
     },
     {
       "complexNumber": 126726,
-      "observedCards": 39,
+      "observedCards": 38,
       "candidateCount": 31,
       "capped": true,
       "naverAddress": {
@@ -548,7 +548,7 @@
     {
       "complexNumber": 111515,
       "observedCards": 89,
-      "candidateCount": 69,
+      "candidateCount": 68,
       "capped": true,
       "naverAddress": {
         "name": "헬리오시티",
@@ -558,8 +558,8 @@
     },
     {
       "complexNumber": 22675,
-      "observedCards": 58,
-      "candidateCount": 35,
+      "observedCards": 29,
+      "candidateCount": 14,
       "capped": true,
       "naverAddress": {
         "name": "파크리오",
@@ -569,8 +569,8 @@
     },
     {
       "complexNumber": 22627,
-      "observedCards": 29,
-      "candidateCount": 9,
+      "observedCards": 53,
+      "candidateCount": 22,
       "capped": true,
       "naverAddress": {
         "name": "잠실엘스",
@@ -591,8 +591,8 @@
     },
     {
       "complexNumber": 19127,
-      "observedCards": 30,
-      "candidateCount": 12,
+      "observedCards": 29,
+      "candidateCount": 10,
       "capped": true,
       "naverAddress": {
         "name": "트리지움",
@@ -603,7 +603,7 @@
     {
       "complexNumber": 15011,
       "observedCards": 30,
-      "candidateCount": 15,
+      "candidateCount": 17,
       "capped": true,
       "naverAddress": {
         "name": "레이크팰리스",
@@ -625,7 +625,7 @@
     {
       "complexNumber": 1303,
       "observedCards": 30,
-      "candidateCount": 29,
+      "candidateCount": 28,
       "capped": true,
       "naverAddress": {
         "name": "개포주공6단지",
@@ -646,8 +646,8 @@
     },
     {
       "complexNumber": 105,
-      "observedCards": 31,
-      "candidateCount": 12,
+      "observedCards": 30,
+      "candidateCount": 15,
       "capped": true,
       "naverAddress": {
         "name": "한보미도맨션1,2차",
@@ -659,7 +659,7 @@
   "fullInventoryVerified": false,
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
-    "transactionLastSyncedAt": "2026-12-03T20:03:31.496Z",
-    "approvedTransactionTypeCount": 166
+    "transactionLastSyncedAt": "2026-12-04T20:03:32.656Z",
+    "approvedTransactionTypeCount": 165
   }
 }
