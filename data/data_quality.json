@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:03:31.184Z",
+  "generatedAt": "2026-12-08T08:18:47.181Z",
   "status": "LIMITED",
   "issues": [
     {
@@ -57,7 +57,7 @@
     },
     {
       "code": "MOLIT_PARTIAL_MAPPING",
-      "message": "197개 공급타입 중 166개 매핑 검증"
+      "message": "198개 공급타입 중 167개 매핑 검증"
     }
   ],
   "missingComplexes": [
@@ -88,8 +88,8 @@
     },
     {
       "complexNumber": 107960,
-      "observedCards": 3,
-      "candidateCount": 3,
+      "observedCards": 4,
+      "candidateCount": 4,
       "capped": false,
       "naverAddress": {
         "name": "마곡엠밸리2단지",
@@ -110,8 +110,8 @@
     },
     {
       "complexNumber": 107483,
-      "observedCards": 3,
-      "candidateCount": 3,
+      "observedCards": 4,
+      "candidateCount": 4,
       "capped": false,
       "naverAddress": {
         "name": "마곡엠밸리4단지",
@@ -197,8 +197,8 @@
     },
     {
       "complexNumber": 112281,
-      "observedCards": 2,
-      "candidateCount": 2,
+      "observedCards": 3,
+      "candidateCount": 3,
       "capped": false,
       "naverAddress": {
         "name": "마곡엠밸리12단지",
@@ -219,8 +219,8 @@
     },
     {
       "complexNumber": 107504,
-      "observedCards": 7,
-      "candidateCount": 7,
+      "observedCards": 8,
+      "candidateCount": 8,
       "capped": false,
       "naverAddress": {
         "name": "마곡엠밸리14단지",
@@ -252,8 +252,8 @@
     },
     {
       "complexNumber": 652,
-      "observedCards": 14,
-      "candidateCount": 14,
+      "observedCards": 15,
+      "candidateCount": 15,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지1단지",
@@ -263,8 +263,8 @@
     },
     {
       "complexNumber": 653,
-      "observedCards": 10,
-      "candidateCount": 10,
+      "observedCards": 11,
+      "candidateCount": 11,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지2단지",
@@ -275,7 +275,7 @@
     {
       "complexNumber": 654,
       "observedCards": 22,
-      "candidateCount": 19,
+      "candidateCount": 18,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지3단지",
@@ -285,7 +285,7 @@
     },
     {
       "complexNumber": 655,
-      "observedCards": 11,
+      "observedCards": 12,
       "candidateCount": 7,
       "capped": false,
       "naverAddress": {
@@ -382,8 +382,8 @@
     },
     {
       "complexNumber": 438,
-      "observedCards": 13,
-      "candidateCount": 12,
+      "observedCards": 14,
+      "candidateCount": 13,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지13단지",
@@ -405,7 +405,7 @@
     {
       "complexNumber": 236,
       "observedCards": 60,
-      "candidateCount": 48,
+      "candidateCount": 46,
       "capped": true,
       "naverAddress": {
         "name": "은마",
@@ -415,8 +415,8 @@
     },
     {
       "complexNumber": 11698,
-      "observedCards": 22,
-      "candidateCount": 17,
+      "observedCards": 24,
+      "candidateCount": 18,
       "capped": false,
       "naverAddress": {
         "name": "도곡렉슬",
@@ -427,7 +427,7 @@
     {
       "complexNumber": 180280,
       "observedCards": 136,
-      "candidateCount": 94,
+      "candidateCount": 95,
       "capped": true,
       "naverAddress": {
         "name": "래미안대치팰리스",
@@ -438,7 +438,7 @@
     {
       "complexNumber": 134062,
       "observedCards": 82,
-      "candidateCount": 67,
+      "candidateCount": 66,
       "capped": true,
       "naverAddress": {
         "name": "디에이치퍼스티어아이파크",
@@ -460,7 +460,7 @@
     {
       "complexNumber": 112228,
       "observedCards": 43,
-      "candidateCount": 36,
+      "candidateCount": 33,
       "capped": true,
       "naverAddress": {
         "name": "래미안블레스티지",
@@ -471,7 +471,7 @@
     {
       "complexNumber": 119219,
       "observedCards": 60,
-      "candidateCount": 46,
+      "candidateCount": 47,
       "capped": true,
       "naverAddress": {
         "name": "개포래미안포레스트",
@@ -482,7 +482,7 @@
     {
       "complexNumber": 19418,
       "observedCards": 25,
-      "candidateCount": 17,
+      "candidateCount": 18,
       "capped": false,
       "naverAddress": {
         "name": "대치아이파크",
@@ -503,8 +503,8 @@
     },
     {
       "complexNumber": 142155,
-      "observedCards": 69,
-      "candidateCount": 59,
+      "observedCards": 71,
+      "candidateCount": 60,
       "capped": true,
       "naverAddress": {
         "name": "래미안원베일리",
@@ -514,8 +514,8 @@
     },
     {
       "complexNumber": 107613,
-      "observedCards": 63,
-      "candidateCount": 52,
+      "observedCards": 65,
+      "candidateCount": 51,
       "capped": true,
       "naverAddress": {
         "name": "아크로리버파크",
@@ -537,7 +537,7 @@
     {
       "complexNumber": 126726,
       "observedCards": 38,
-      "candidateCount": 32,
+      "candidateCount": 33,
       "capped": true,
       "naverAddress": {
         "name": "서초그랑자이",
@@ -548,7 +548,7 @@
     {
       "complexNumber": 111515,
       "observedCards": 89,
-      "candidateCount": 70,
+      "candidateCount": 68,
       "capped": true,
       "naverAddress": {
         "name": "헬리오시티",
@@ -558,7 +558,7 @@
     },
     {
       "complexNumber": 22675,
-      "observedCards": 29,
+      "observedCards": 30,
       "candidateCount": 14,
       "capped": true,
       "naverAddress": {
@@ -569,7 +569,7 @@
     },
     {
       "complexNumber": 22627,
-      "observedCards": 51,
+      "observedCards": 52,
       "candidateCount": 22,
       "capped": true,
       "naverAddress": {
@@ -581,7 +581,7 @@
     {
       "complexNumber": 22746,
       "observedCards": 41,
-      "candidateCount": 25,
+      "candidateCount": 24,
       "capped": true,
       "naverAddress": {
         "name": "리센츠",
@@ -592,7 +592,7 @@
     {
       "complexNumber": 19127,
       "observedCards": 30,
-      "candidateCount": 11,
+      "candidateCount": 12,
       "capped": true,
       "naverAddress": {
         "name": "트리지움",
@@ -603,7 +603,7 @@
     {
       "complexNumber": 15011,
       "observedCards": 30,
-      "candidateCount": 15,
+      "candidateCount": 16,
       "capped": true,
       "naverAddress": {
         "name": "레이크팰리스",
@@ -613,8 +613,8 @@
     },
     {
       "complexNumber": 634,
-      "observedCards": 56,
-      "candidateCount": 52,
+      "observedCards": 55,
+      "candidateCount": 50,
       "capped": true,
       "naverAddress": {
         "name": "올림픽선수기자촌",
@@ -625,7 +625,7 @@
     {
       "complexNumber": 1303,
       "observedCards": 30,
-      "candidateCount": 28,
+      "candidateCount": 29,
       "capped": true,
       "naverAddress": {
         "name": "개포주공6단지",
@@ -647,7 +647,7 @@
     {
       "complexNumber": 105,
       "observedCards": 30,
-      "candidateCount": 14,
+      "candidateCount": 18,
       "capped": true,
       "naverAddress": {
         "name": "한보미도맨션1,2차",
@@ -659,7 +659,7 @@
   "fullInventoryVerified": false,
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
-    "transactionLastSyncedAt": "2026-12-06T20:03:37.373Z",
-    "approvedTransactionTypeCount": 166
+    "transactionLastSyncedAt": "2026-12-08T08:18:53.221Z",
+    "approvedTransactionTypeCount": 167
   }
 }
