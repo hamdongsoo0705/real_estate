@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T08:18:47.181Z",
+  "generatedAt": "2026-12-08T20:03:35.465Z",
   "status": "LIMITED",
   "issues": [
     {
@@ -405,7 +405,7 @@
     {
       "complexNumber": 236,
       "observedCards": 60,
-      "candidateCount": 46,
+      "candidateCount": 47,
       "capped": true,
       "naverAddress": {
         "name": "은마",
@@ -559,7 +559,7 @@
     {
       "complexNumber": 22675,
       "observedCards": 30,
-      "candidateCount": 14,
+      "candidateCount": 13,
       "capped": true,
       "naverAddress": {
         "name": "파크리오",
@@ -592,7 +592,7 @@
     {
       "complexNumber": 19127,
       "observedCards": 30,
-      "candidateCount": 12,
+      "candidateCount": 13,
       "capped": true,
       "naverAddress": {
         "name": "트리지움",
@@ -603,7 +603,7 @@
     {
       "complexNumber": 15011,
       "observedCards": 30,
-      "candidateCount": 16,
+      "candidateCount": 15,
       "capped": true,
       "naverAddress": {
         "name": "레이크팰리스",
@@ -614,7 +614,7 @@
     {
       "complexNumber": 634,
       "observedCards": 55,
-      "candidateCount": 50,
+      "candidateCount": 51,
       "capped": true,
       "naverAddress": {
         "name": "올림픽선수기자촌",
@@ -659,7 +659,7 @@
   "fullInventoryVerified": false,
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
-    "transactionLastSyncedAt": "2026-12-08T08:18:53.221Z",
+    "transactionLastSyncedAt": "2026-12-08T20:03:42.184Z",
     "approvedTransactionTypeCount": 167
   }
 }
