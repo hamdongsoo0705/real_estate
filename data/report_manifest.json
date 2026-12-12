@@ -1,31 +1,31 @@
 {
   "schemaVersion": 2,
-  "runId": "41f2b2ea-52c6-4cdd-84b8-1f4a33c65d93",
-  "generatedAt": "2026-12-08T20:03:35.465Z",
-  "reportDateKst": "2026-12-09",
-  "previousAt": "2026-12-08T08:18:47.181Z",
+  "runId": "4ac09b7f-e103-47a6-9527-e4a577e3e49b",
+  "generatedAt": "2026-12-12T04:25:13.653Z",
+  "reportDateKst": "2026-12-12",
+  "previousAt": "2026-12-08T20:03:35.465Z",
   "status": "LIMITED",
   "files": {
-    "complex_mapping.json": "309b24d0b6c4290ee12629a65d1bf43ea96bb835a85b3924ece6ff2864888d28",
-    "transaction_summary.json": "2ecdd491ae4fbe8ab63f60b887a1f15309af58837aa6221fd6d9112b45dd9004",
-    "kb_prices.json": "676785b2794bf0e0814a295c32caaea0a1ee4846f9c822fbd3b00e8278bf06ad",
-    "daily_analysis.json": "3aa17dfa4b1155b28bc1d9b882f68112d0c8f228cd737427bb20bbf20e80c985",
-    "daily_changes.json": "0874ab3f1f15470617b65c6d7add57a6793b46f3437575a839de5831eaba3e75",
-    "tenant_candidates.json": "4a9cd2ac73c1301e8c4a5b742be70334973eab777f8bd4a44719ab95f40eb9da",
-    "bargain_candidates.json": "9f0c6442c12f3a87662c15d57b2d02b8c03739530f9591df672655bc3c95402f",
-    "data_quality.json": "572de264dc5e8be601e9ad4faa48f06c91781ab074b387a7e64a951fd11fa79e",
-    "daily_report.xlsx": "a2ed1c1d6e2a224b6e0e6b154fc1f6f6c8d0f1ce37e140350a80457fb4e3bcf1",
-    "latest.json": "6f76fad49ad24909f53ec38a82ef7866313667ed1516c6e430aaf416ebe04d1d",
-    "latest.csv": "f3fc610579d16b72c51d64b9cc766ea254ce15b1404e7c88f7d6cbf1c2fa17a9",
-    "candidates.json": "99a4d4dc46fedf9817941415583f2de5c0d8c943f036ad6d4354becf2b9d65e3"
+    "complex_mapping.json": "cb6af670626f1c083055d18881e7dfa7e36ebfcf6f00c3852921fc70db029dd3",
+    "transaction_summary.json": "8a12057311e7f8d0294746409a1a9054e51f7ef8dadde1ddfec9736b9815846c",
+    "kb_prices.json": "5254a21295e2793bd9fa0d39df720be08ed81f5ba31ac8766d7cb66605258f0a",
+    "daily_analysis.json": "3d6fb8fdf8e9dafeb147606350721b284163d7ab9afa52045e78b7119ed4c95c",
+    "daily_changes.json": "edc0d94730595c17ee4f14de8da4580298f45928a6406dd083a72554884544fd",
+    "tenant_candidates.json": "0d0a379dccd26d9dba524a72870a0a45cfc7faaebe4adbb437510ab7dc505b38",
+    "bargain_candidates.json": "7e67ce7d83c12c71bbeadad2897fbdcb1f925b9b01d3d56370df535fa3ba0930",
+    "data_quality.json": "a87164f5cd371c0d643448c986ea925f52559d9d597a88f38aac2da1e765a6ed",
+    "daily_report.xlsx": "f4c80071f87527fe43acdcae7e624f420e6da4dc4bb5f623b7c793bb8d412a0d",
+    "latest.json": "3ce920681884abf6b4e6353bbf010e05e983aa4526e1d7d00c7693ed89e95a79",
+    "latest.csv": "bf0245b49c39b0fef39155d21254334620cbd6afb3503ca9c70978caab63b644",
+    "candidates.json": "cc4c5ed3ee9991a31dc7b0d6c66b3f9caaa0d63dfa5ed1a6ed7c4e495fff5196"
   },
   "analysisStatus": "SUCCESS_WITH_LIMITATIONS",
-  "listingCount": 461,
+  "listingCount": 463,
   "supplyTypeCount": 198,
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
-    "transactionLastSyncedAt": "2026-12-08T20:03:42.184Z",
-    "approvedTransactionTypeCount": 167
+    "transactionLastSyncedAt": "2026-12-12T04:25:37.906Z",
+    "approvedTransactionTypeCount": 168
   },
   "caveat": "신규/미관측은 수집 화면에서의 변화이며 실제 등록/삭제 또는 거래 성사를 뜻하지 않음. 최저가도 수집 화면 내 관측 최저가임."
 }

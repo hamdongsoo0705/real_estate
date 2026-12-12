@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T20:03:51.889Z",
-  "reportDate": "2026-12-09",
-  "approvedCount": 169,
+  "generatedAt": "2026-12-12T04:27:10.366Z",
+  "reportDate": "2026-12-12",
+  "approvedCount": 174,
   "mappings": [
     {
       "complexNumber": 107482,
@@ -2029,6 +2029,66 @@
       "jibun": "35",
       "naverExclusiveArea": 84.97,
       "exclusiveArea": 84.97,
+      "status": "APPROVED",
+      "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+    },
+    {
+      "complexNumber": 112280,
+      "supplySpaceName": "119C㎡",
+      "districtCode": "11500",
+      "aptSeq": "11500-7467",
+      "legalDongCode": "1150010500",
+      "jibun": "746",
+      "naverExclusiveArea": 84.89,
+      "exclusiveArea": 84.89,
+      "status": "APPROVED",
+      "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+    },
+    {
+      "complexNumber": 180280,
+      "supplySpaceName": "124㎡",
+      "districtCode": "11680",
+      "aptSeq": "11680-4394",
+      "legalDongCode": "1168010600",
+      "jibun": "1027",
+      "naverExclusiveArea": 93.18,
+      "exclusiveArea": 93.18,
+      "status": "APPROVED",
+      "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+    },
+    {
+      "complexNumber": 142155,
+      "supplySpaceName": "112Q㎡",
+      "districtCode": "11650",
+      "aptSeq": "11650-5126",
+      "legalDongCode": "1165010700",
+      "jibun": "1",
+      "naverExclusiveArea": 84.98,
+      "exclusiveArea": 84.98,
+      "status": "APPROVED",
+      "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+    },
+    {
+      "complexNumber": 111515,
+      "supplySpaceName": "107J1㎡",
+      "districtCode": "11710",
+      "aptSeq": "11710-8865",
+      "legalDongCode": "1171010700",
+      "jibun": "913",
+      "naverExclusiveArea": 84.96,
+      "exclusiveArea": 84.96,
+      "status": "APPROVED",
+      "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+    },
+    {
+      "complexNumber": 111515,
+      "supplySpaceName": "107J2㎡",
+      "districtCode": "11710",
+      "aptSeq": "11710-8865",
+      "legalDongCode": "1171010700",
+      "jibun": "913",
+      "naverExclusiveArea": 84.96,
+      "exclusiveArea": 84.96,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
     }
