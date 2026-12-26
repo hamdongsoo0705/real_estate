@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:03:35.079Z",
+  "generatedAt": "2026-12-26T20:03:45.657Z",
   "status": "LIMITED",
   "issues": [
     {
@@ -54,7 +54,7 @@
     },
     {
       "code": "MOLIT_PARTIAL_MAPPING",
-      "message": "198개 공급타입 중 169개 매핑 검증"
+      "message": "200개 공급타입 중 172개 매핑 검증"
     }
   ],
   "missingComplexes": [
@@ -246,8 +246,8 @@
     },
     {
       "complexNumber": 652,
-      "observedCards": 14,
-      "candidateCount": 14,
+      "observedCards": 15,
+      "candidateCount": 15,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지1단지",
@@ -268,7 +268,7 @@
     },
     {
       "complexNumber": 654,
-      "observedCards": 21,
+      "observedCards": 20,
       "candidateCount": 18,
       "capped": false,
       "naverAddress": {
@@ -399,7 +399,7 @@
     {
       "complexNumber": 236,
       "observedCards": 60,
-      "candidateCount": 41,
+      "candidateCount": 40,
       "capped": true,
       "naverAddress": {
         "name": "은마",
@@ -420,8 +420,8 @@
     },
     {
       "complexNumber": 180280,
-      "observedCards": 132,
-      "candidateCount": 95,
+      "observedCards": 133,
+      "candidateCount": 94,
       "capped": true,
       "naverAddress": {
         "name": "래미안대치팰리스",
@@ -443,7 +443,7 @@
     {
       "complexNumber": 128527,
       "observedCards": 30,
-      "candidateCount": 26,
+      "candidateCount": 25,
       "capped": true,
       "naverAddress": {
         "name": "개포자이프레지던스",
@@ -464,8 +464,8 @@
     },
     {
       "complexNumber": 119219,
-      "observedCards": 55,
-      "candidateCount": 38,
+      "observedCards": 57,
+      "candidateCount": 40,
       "capped": true,
       "naverAddress": {
         "name": "개포래미안포레스트",
@@ -497,8 +497,8 @@
     },
     {
       "complexNumber": 142155,
-      "observedCards": 62,
-      "candidateCount": 51,
+      "observedCards": 77,
+      "candidateCount": 59,
       "capped": true,
       "naverAddress": {
         "name": "래미안원베일리",
@@ -509,7 +509,7 @@
     {
       "complexNumber": 107613,
       "observedCards": 67,
-      "candidateCount": 57,
+      "candidateCount": 56,
       "capped": true,
       "naverAddress": {
         "name": "아크로리버파크",
@@ -520,7 +520,7 @@
     {
       "complexNumber": 23759,
       "observedCards": 30,
-      "candidateCount": 26,
+      "candidateCount": 23,
       "capped": true,
       "naverAddress": {
         "name": "래미안퍼스티지",
@@ -530,8 +530,8 @@
     },
     {
       "complexNumber": 126726,
-      "observedCards": 53,
-      "candidateCount": 47,
+      "observedCards": 54,
+      "candidateCount": 48,
       "capped": true,
       "naverAddress": {
         "name": "서초그랑자이",
@@ -541,8 +541,8 @@
     },
     {
       "complexNumber": 111515,
-      "observedCards": 60,
-      "candidateCount": 48,
+      "observedCards": 88,
+      "candidateCount": 73,
       "capped": true,
       "naverAddress": {
         "name": "헬리오시티",
@@ -553,7 +553,7 @@
     {
       "complexNumber": 22675,
       "observedCards": 30,
-      "candidateCount": 21,
+      "candidateCount": 19,
       "capped": true,
       "naverAddress": {
         "name": "파크리오",
@@ -575,7 +575,7 @@
     {
       "complexNumber": 22746,
       "observedCards": 33,
-      "candidateCount": 19,
+      "candidateCount": 20,
       "capped": true,
       "naverAddress": {
         "name": "리센츠",
@@ -607,7 +607,7 @@
     },
     {
       "complexNumber": 634,
-      "observedCards": 55,
+      "observedCards": 54,
       "candidateCount": 49,
       "capped": true,
       "naverAddress": {
@@ -641,7 +641,7 @@
     {
       "complexNumber": 105,
       "observedCards": 30,
-      "candidateCount": 14,
+      "candidateCount": 13,
       "capped": true,
       "naverAddress": {
         "name": "한보미도맨션1,2차",
@@ -653,7 +653,7 @@
   "fullInventoryVerified": false,
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
-    "transactionLastSyncedAt": "2026-12-25T20:03:40.701Z",
-    "approvedTransactionTypeCount": 169
+    "transactionLastSyncedAt": "2026-12-26T20:03:51.946Z",
+    "approvedTransactionTypeCount": 172
   }
 }
