@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T20:03:58.826Z",
-  "reportDate": "2026-12-29",
+  "generatedAt": "2026-12-29T20:04:06.978Z",
+  "reportDate": "2026-12-30",
   "timezone": "Asia/Seoul",
   "transactionPeriodStart": "2020-01-01",
-  "transactionPeriodEnd": "2026-12-28",
-  "transactionLastSyncedAt": "2026-12-28T20:03:50.108Z",
+  "transactionPeriodEnd": "2026-12-29",
+  "transactionLastSyncedAt": "2026-12-29T20:03:58.290Z",
   "successfulPartitionCount": 420,
-  "listingCollectedAt": "2026-12-28T20:03:44.006Z",
-  "observedSupplyTypeCount": 202,
-  "approvedSupplyTypeCount": 173,
+  "listingCollectedAt": "2026-12-29T20:03:52.117Z",
+  "observedSupplyTypeCount": 204,
+  "approvedSupplyTypeCount": 175,
   "analysisStatus": "PARTIAL_MAPPING",
   "warnings": [
-    "관측된 202개 공급타입 중 173개만 실거래 단지·면적 매핑이 검증됐습니다."
+    "관측된 204개 공급타입 중 175개만 실거래 단지·면적 매핑이 검증됐습니다."
   ],
   "rows": [
     {
@@ -25,11 +25,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 165000,
-        "articleNumber": "2670584542",
-        "articleConfirmDate": "2026.12.28"
+        "articleNumber": "2670788962",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 6,
         "lowest": {
@@ -61,7 +61,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-07-10",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 6,
           "lowest": {
@@ -93,7 +93,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-07-10"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 7,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -120,7 +120,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 15,
         "lowest": {
@@ -152,7 +152,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 14,
           "lowest": {
@@ -184,7 +184,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 16,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -208,10 +208,10 @@
       "currentAskMinimum": {
         "dealPrice": 165000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 11,
         "lowest": {
@@ -243,7 +243,7 @@
         "recent90Median": 157500,
         "dataStartDate": "2020-01-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 9,
           "lowest": {
@@ -275,7 +275,7 @@
           "recent90Median": 157500,
           "dataStartDate": "2020-01-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 11,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -302,7 +302,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 15,
         "lowest": {
@@ -334,7 +334,7 @@
         "recent90Median": 157500,
         "dataStartDate": "2020-01-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 13,
           "lowest": {
@@ -366,7 +366,7 @@
           "recent90Median": 157500,
           "dataStartDate": "2020-01-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 15,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -393,7 +393,7 @@
         "articleConfirmDate": "2026.12.25"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 8,
         "lowest": {
@@ -425,7 +425,7 @@
         "recent90Median": 157500,
         "dataStartDate": "2020-01-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 7,
           "lowest": {
@@ -457,7 +457,7 @@
           "recent90Median": 157500,
           "dataStartDate": "2020-01-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 8,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -484,7 +484,7 @@
         "articleConfirmDate": "2026.12.11"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 7,
         "lowest": {
@@ -516,7 +516,7 @@
         "recent90Median": 162000,
         "dataStartDate": "2020-08-22",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 7,
           "lowest": {
@@ -548,7 +548,7 @@
           "recent90Median": 162000,
           "dataStartDate": "2020-08-22"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 7,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -575,7 +575,7 @@
         "articleConfirmDate": "2026.12.07"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 5,
         "lowest": {
@@ -607,7 +607,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 5,
           "lowest": {
@@ -639,7 +639,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 5,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -666,7 +666,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 10,
         "lowest": {
@@ -698,7 +698,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 10,
           "lowest": {
@@ -730,7 +730,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 11,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -754,10 +754,10 @@
       "currentAskMinimum": {
         "dealPrice": 180000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 13,
         "lowest": {
@@ -789,7 +789,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-02-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 13,
           "lowest": {
@@ -821,7 +821,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-02-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 13,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -848,7 +848,7 @@
         "articleConfirmDate": "2026.12.21"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 20,
         "lowest": {
@@ -880,7 +880,7 @@
         "recent90Median": 181000,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 20,
           "lowest": {
@@ -912,7 +912,7 @@
           "recent90Median": 181000,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 21,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -939,7 +939,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 49,
         "lowest": {
@@ -971,7 +971,7 @@
         "recent90Median": 184000,
         "dataStartDate": "2020-01-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 49,
           "lowest": {
@@ -1003,7 +1003,7 @@
           "recent90Median": 184000,
           "dataStartDate": "2020-01-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 49,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1027,10 +1027,10 @@
       "currentAskMinimum": {
         "dealPrice": 220000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 27,
         "lowest": {
@@ -1062,7 +1062,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-22",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 26,
           "lowest": {
@@ -1094,7 +1094,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-22"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 31,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1121,7 +1121,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 8,
         "lowest": {
@@ -1153,7 +1153,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-07-08",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 7,
           "lowest": {
@@ -1185,7 +1185,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-07-08"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 8,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1212,7 +1212,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 26,
         "lowest": {
@@ -1244,7 +1244,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-02-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 26,
           "lowest": {
@@ -1276,7 +1276,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-02-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 26,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1303,7 +1303,7 @@
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 23,
         "lowest": {
@@ -1335,7 +1335,7 @@
         "recent90Median": 176000,
         "dataStartDate": "2023-03-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 23,
           "lowest": {
@@ -1367,7 +1367,7 @@
           "recent90Median": 176000,
           "dataStartDate": "2023-03-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 26,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1394,7 +1394,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 18,
         "lowest": {
@@ -1426,7 +1426,7 @@
         "recent90Median": null,
         "dataStartDate": "2023-04-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 18,
           "lowest": {
@@ -1458,7 +1458,7 @@
           "recent90Median": null,
           "dataStartDate": "2023-04-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 23,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1481,11 +1481,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 190000,
-        "articleNumber": "2669827024",
-        "articleConfirmDate": "2026.12.23"
+        "articleNumber": "",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 15,
         "lowest": {
@@ -1517,7 +1517,7 @@
         "recent90Median": null,
         "dataStartDate": "2023-04-22",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 15,
           "lowest": {
@@ -1549,7 +1549,7 @@
           "recent90Median": null,
           "dataStartDate": "2023-04-22"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 18,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1576,7 +1576,7 @@
         "articleConfirmDate": "2026.12.08"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 18,
         "lowest": {
@@ -1608,7 +1608,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-02-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 18,
           "lowest": {
@@ -1640,7 +1640,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-02-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 20,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1663,11 +1663,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 179000,
-        "articleNumber": "",
+        "articleNumber": "2670783226",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 15,
         "lowest": {
@@ -1699,7 +1699,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 15,
           "lowest": {
@@ -1731,7 +1731,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 16,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1755,10 +1755,10 @@
       "currentAskMinimum": {
         "dealPrice": 179000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.26"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 15,
         "lowest": {
@@ -1790,7 +1790,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 15,
           "lowest": {
@@ -1822,7 +1822,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 16,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1845,13 +1845,13 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 172000,
-        "articleNumber": "2670276155",
-        "articleConfirmDate": "2026.12.26"
+        "articleNumber": "",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
-        "validCount": 227,
+        "validCount": 228,
         "lowest": {
           "dealAmount": 98200,
           "contractDate": "2021-06-26",
@@ -1869,21 +1869,21 @@
           "aptSeq": "11500-7596"
         },
         "latest": {
-          "dealAmount": 180000,
-          "contractDate": "2026-11-26",
-          "floor": 13,
+          "dealAmount": 174500,
+          "contractDate": "2026-12-12",
+          "floor": 4,
           "directTrade": false,
-          "exclusiveArea": 84.9805,
+          "exclusiveArea": 84.9881,
           "aptSeq": "11500-7596"
         },
-        "recent30Count": 0,
-        "recent90Count": 6,
-        "recent90Median": 176500,
+        "recent30Count": 1,
+        "recent90Count": 7,
+        "recent90Median": 174500,
         "dataStartDate": "2020-01-06",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
-          "validCount": 224,
+          "validCount": 225,
           "lowest": {
             "dealAmount": 98200,
             "contractDate": "2021-06-26",
@@ -1901,28 +1901,28 @@
             "aptSeq": "11500-7596"
           },
           "latest": {
-            "dealAmount": 180000,
-            "contractDate": "2026-11-26",
-            "floor": 13,
+            "dealAmount": 174500,
+            "contractDate": "2026-12-12",
+            "floor": 4,
             "directTrade": false,
-            "exclusiveArea": 84.9805,
+            "exclusiveArea": 84.9881,
             "aptSeq": "11500-7596"
           },
-          "recent30Count": 0,
-          "recent90Count": 5,
-          "recent90Median": 180000,
+          "recent30Count": 1,
+          "recent90Count": 6,
+          "recent90Median": 177250,
           "dataStartDate": "2020-01-06"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
-        "matchedTradeCount": 240,
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
+        "matchedTradeCount": 241,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
         "actualLowVsAskPercent": -42.91,
         "actualHighVsAskPercent": 10.47,
-        "currentAskDiscountToRecentPercent": -4.44,
-        "currentAskDiscountToRecent90MedianPercent": -2.55,
+        "currentAskDiscountToRecentPercent": -1.43,
+        "currentAskDiscountToRecent90MedianPercent": -1.43,
         "historicalPricePositionPercent": 80.39
       }
     },
@@ -1936,13 +1936,13 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 174000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleNumber": "2670783999",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
-        "validCount": 227,
+        "validCount": 228,
         "lowest": {
           "dealAmount": 98200,
           "contractDate": "2021-06-26",
@@ -1960,21 +1960,21 @@
           "aptSeq": "11500-7596"
         },
         "latest": {
-          "dealAmount": 180000,
-          "contractDate": "2026-11-26",
-          "floor": 13,
+          "dealAmount": 174500,
+          "contractDate": "2026-12-12",
+          "floor": 4,
           "directTrade": false,
-          "exclusiveArea": 84.9805,
+          "exclusiveArea": 84.9881,
           "aptSeq": "11500-7596"
         },
-        "recent30Count": 0,
-        "recent90Count": 6,
-        "recent90Median": 176500,
+        "recent30Count": 1,
+        "recent90Count": 7,
+        "recent90Median": 174500,
         "dataStartDate": "2020-01-06",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
-          "validCount": 224,
+          "validCount": 225,
           "lowest": {
             "dealAmount": 98200,
             "contractDate": "2021-06-26",
@@ -1992,28 +1992,28 @@
             "aptSeq": "11500-7596"
           },
           "latest": {
-            "dealAmount": 180000,
-            "contractDate": "2026-11-26",
-            "floor": 13,
+            "dealAmount": 174500,
+            "contractDate": "2026-12-12",
+            "floor": 4,
             "directTrade": false,
-            "exclusiveArea": 84.9805,
+            "exclusiveArea": 84.9881,
             "aptSeq": "11500-7596"
           },
-          "recent30Count": 0,
-          "recent90Count": 5,
-          "recent90Median": 180000,
+          "recent30Count": 1,
+          "recent90Count": 6,
+          "recent90Median": 177250,
           "dataStartDate": "2020-01-06"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
-        "matchedTradeCount": 240,
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
+        "matchedTradeCount": 241,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
         "actualLowVsAskPercent": -43.56,
         "actualHighVsAskPercent": 9.2,
-        "currentAskDiscountToRecentPercent": -3.33,
-        "currentAskDiscountToRecent90MedianPercent": -1.42,
+        "currentAskDiscountToRecentPercent": -0.29,
+        "currentAskDiscountToRecent90MedianPercent": -0.29,
         "historicalPricePositionPercent": 82.57
       }
     },
@@ -2031,7 +2031,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 52,
         "lowest": {
@@ -2063,7 +2063,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-08",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 51,
           "lowest": {
@@ -2095,7 +2095,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-08"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 55,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2122,7 +2122,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 52,
         "lowest": {
@@ -2154,7 +2154,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-08",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 51,
           "lowest": {
@@ -2186,7 +2186,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-08"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 55,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2213,7 +2213,7 @@
         "articleConfirmDate": "2026.12.15"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 47,
         "lowest": {
@@ -2245,7 +2245,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-04-03",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 45,
           "lowest": {
@@ -2277,7 +2277,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-04-03"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 51,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2304,9 +2304,9 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
-        "validCount": 294,
+        "validCount": 295,
         "lowest": {
           "dealAmount": 174500,
           "contractDate": "2020-04-22",
@@ -2324,21 +2324,21 @@
           "aptSeq": "11680-218"
         },
         "latest": {
-          "dealAmount": 281000,
-          "contractDate": "2026-12-08",
-          "floor": 1,
+          "dealAmount": 307000,
+          "contractDate": "2026-12-29",
+          "floor": 10,
           "directTrade": false,
           "exclusiveArea": 76.79,
           "aptSeq": "11680-218"
         },
-        "recent30Count": 2,
-        "recent90Count": 29,
+        "recent30Count": 3,
+        "recent90Count": 30,
         "recent90Median": 313000,
         "dataStartDate": "2020-02-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
-          "validCount": 293,
+          "validCount": 294,
           "lowest": {
             "dealAmount": 174500,
             "contractDate": "2020-04-22",
@@ -2356,27 +2356,27 @@
             "aptSeq": "11680-218"
           },
           "latest": {
-            "dealAmount": 281000,
-            "contractDate": "2026-12-08",
-            "floor": 1,
+            "dealAmount": 307000,
+            "contractDate": "2026-12-29",
+            "floor": 10,
             "directTrade": false,
             "exclusiveArea": 76.79,
             "aptSeq": "11680-218"
           },
-          "recent30Count": 2,
-          "recent90Count": 29,
+          "recent30Count": 3,
+          "recent90Count": 30,
           "recent90Median": 313000,
           "dataStartDate": "2020-02-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
-        "matchedTradeCount": 312,
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
+        "matchedTradeCount": 313,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
         "actualLowVsAskPercent": -35.96,
         "actualHighVsAskPercent": 39.45,
-        "currentAskDiscountToRecentPercent": -3.02,
+        "currentAskDiscountToRecentPercent": -11.24,
         "currentAskDiscountToRecent90MedianPercent": -12.94,
         "historicalPricePositionPercent": 47.69
       }
@@ -2395,7 +2395,7 @@
         "articleConfirmDate": "2026.12.21"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 206,
         "lowest": {
@@ -2427,7 +2427,7 @@
         "recent90Median": 343000,
         "dataStartDate": "2020-01-14",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 202,
           "lowest": {
@@ -2459,7 +2459,7 @@
           "recent90Median": 343000,
           "dataStartDate": "2020-01-14"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 215,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2486,7 +2486,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 58,
         "lowest": {
@@ -2518,7 +2518,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 56,
           "lowest": {
@@ -2550,7 +2550,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 59,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2572,12 +2572,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 370000,
-        "articleNumber": "2670614999",
-        "articleConfirmDate": "2026.12.28"
+        "dealPrice": 365000,
+        "articleNumber": "2670909706",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 58,
         "lowest": {
@@ -2609,7 +2609,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 56,
           "lowest": {
@@ -2641,17 +2641,17 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 59,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -32.43,
-        "actualHighVsAskPercent": 28.38,
-        "currentAskDiscountToRecentPercent": -15.91,
+        "actualLowVsAskPercent": -31.51,
+        "actualHighVsAskPercent": 30.14,
+        "currentAskDiscountToRecentPercent": -17.05,
         "currentAskDiscountToRecent90MedianPercent": null,
-        "historicalPricePositionPercent": 53.33
+        "historicalPricePositionPercent": 51.11
       }
     },
     {
@@ -2664,11 +2664,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 370000,
-        "articleNumber": "2670577213",
-        "articleConfirmDate": "2026.12.28"
+        "articleNumber": "2670928334",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 58,
         "lowest": {
@@ -2700,7 +2700,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 56,
           "lowest": {
@@ -2732,7 +2732,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 59,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2759,7 +2759,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 57,
         "lowest": {
@@ -2791,7 +2791,7 @@
         "recent90Median": 467250,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 56,
           "lowest": {
@@ -2823,7 +2823,7 @@
           "recent90Median": 467250,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 58,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2845,12 +2845,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 274000,
-        "articleNumber": "2670673427",
-        "articleConfirmDate": "2026.12.28"
+        "dealPrice": 272000,
+        "articleNumber": "2670859846",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 32,
         "lowest": {
@@ -2882,7 +2882,7 @@
         "recent90Median": null,
         "dataStartDate": "2021-01-17",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 32,
           "lowest": {
@@ -2914,17 +2914,17 @@
           "recent90Median": null,
           "dataStartDate": "2021-01-17"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 37,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -22.63,
-        "actualHighVsAskPercent": 18.61,
-        "currentAskDiscountToRecentPercent": -3.52,
+        "actualLowVsAskPercent": -22.06,
+        "actualHighVsAskPercent": 19.49,
+        "currentAskDiscountToRecentPercent": -4.23,
         "currentAskDiscountToRecent90MedianPercent": null,
-        "historicalPricePositionPercent": 54.87
+        "historicalPricePositionPercent": 53.1
       }
     },
     {
@@ -2941,7 +2941,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 93,
         "lowest": {
@@ -2973,7 +2973,7 @@
         "recent90Median": 330000,
         "dataStartDate": "2021-08-25",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 92,
           "lowest": {
@@ -3005,7 +3005,7 @@
           "recent90Median": 330000,
           "dataStartDate": "2021-08-25"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 101,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -3028,11 +3028,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 280000,
-        "articleNumber": "2670578318",
-        "articleConfirmDate": "2026.12.28"
+        "articleNumber": "",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 90,
         "lowest": {
@@ -3064,7 +3064,7 @@
         "recent90Median": 330000,
         "dataStartDate": "2021-08-25",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 90,
           "lowest": {
@@ -3096,7 +3096,7 @@
           "recent90Median": 330000,
           "dataStartDate": "2021-08-25"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 95,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -3123,7 +3123,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 15,
         "lowest": {
@@ -3155,7 +3155,7 @@
         "recent90Median": null,
         "dataStartDate": "2021-09-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 15,
           "lowest": {
@@ -3187,7 +3187,7 @@
           "recent90Median": null,
           "dataStartDate": "2021-09-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 17,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -3214,7 +3214,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 36,
         "lowest": {
@@ -3246,7 +3246,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 35,
           "lowest": {
@@ -3278,7 +3278,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 36,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -3305,7 +3305,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 36,
         "lowest": {
@@ -3337,7 +3337,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 35,
           "lowest": {
@@ -3369,7 +3369,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 36,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -3396,7 +3396,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 36,
         "lowest": {
@@ -3428,7 +3428,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 35,
           "lowest": {
@@ -3460,7 +3460,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 36,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -3487,7 +3487,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 36,
         "lowest": {
@@ -3519,7 +3519,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 35,
           "lowest": {
@@ -3551,7 +3551,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 36,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -3573,12 +3573,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 386500,
-        "articleNumber": "2670344591",
-        "articleConfirmDate": "2026.12.26"
+        "dealPrice": 386000,
+        "articleNumber": "2670895339",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 202,
         "lowest": {
@@ -3610,7 +3610,7 @@
         "recent90Median": 455000,
         "dataStartDate": "2020-01-31",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 200,
           "lowest": {
@@ -3642,17 +3642,17 @@
           "recent90Median": 455000,
           "dataStartDate": "2020-01-31"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 207,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -36.87,
-        "actualHighVsAskPercent": 34.54,
-        "currentAskDiscountToRecentPercent": -17.41,
-        "currentAskDiscountToRecent90MedianPercent": -15.05,
-        "historicalPricePositionPercent": 51.63
+        "actualLowVsAskPercent": -36.79,
+        "actualHighVsAskPercent": 34.72,
+        "currentAskDiscountToRecentPercent": -17.52,
+        "currentAskDiscountToRecent90MedianPercent": -15.16,
+        "historicalPricePositionPercent": 51.45
       }
     },
     {
@@ -3669,7 +3669,7 @@
         "articleConfirmDate": "2026.12.18"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 89,
         "lowest": {
@@ -3701,7 +3701,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 89,
           "lowest": {
@@ -3733,7 +3733,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 99,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -3756,7 +3756,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": null,
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 88,
         "lowest": {
@@ -3788,7 +3788,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 88,
           "lowest": {
@@ -3820,7 +3820,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 98,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -3836,12 +3836,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 469600,
-        "articleNumber": "2667779475",
-        "articleConfirmDate": "2026.12.14"
+        "dealPrice": 460000,
+        "articleNumber": "2670813872",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 89,
         "lowest": {
@@ -3873,7 +3873,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 89,
           "lowest": {
@@ -3905,17 +3905,17 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 99,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -35.05,
-        "actualHighVsAskPercent": 53.32,
-        "currentAskDiscountToRecentPercent": -29.81,
-        "currentAskDiscountToRecent90MedianPercent": -15,
-        "historicalPricePositionPercent": 39.66
+        "actualLowVsAskPercent": -33.7,
+        "actualHighVsAskPercent": 56.52,
+        "currentAskDiscountToRecentPercent": -31.24,
+        "currentAskDiscountToRecent90MedianPercent": -16.74,
+        "historicalPricePositionPercent": 37.35
       }
     },
     {
@@ -3932,7 +3932,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 88,
         "lowest": {
@@ -3964,7 +3964,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 88,
           "lowest": {
@@ -3996,7 +3996,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 98,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4023,7 +4023,7 @@
         "articleConfirmDate": "2026.12.15"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 158,
         "lowest": {
@@ -4055,7 +4055,7 @@
         "recent90Median": 542000,
         "dataStartDate": "2020-02-29",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 158,
           "lowest": {
@@ -4087,7 +4087,7 @@
           "recent90Median": 542000,
           "dataStartDate": "2020-02-29"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 168,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4114,7 +4114,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 158,
         "lowest": {
@@ -4146,7 +4146,7 @@
         "recent90Median": 542000,
         "dataStartDate": "2020-02-29",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 158,
           "lowest": {
@@ -4178,7 +4178,7 @@
           "recent90Median": 542000,
           "dataStartDate": "2020-02-29"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 168,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4205,7 +4205,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 158,
         "lowest": {
@@ -4237,7 +4237,7 @@
         "recent90Median": 542000,
         "dataStartDate": "2020-02-29",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 158,
           "lowest": {
@@ -4269,7 +4269,7 @@
           "recent90Median": 542000,
           "dataStartDate": "2020-02-29"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 168,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4291,12 +4291,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 428800,
-        "articleNumber": "2669477257",
-        "articleConfirmDate": "2026.12.21"
+        "dealPrice": 428000,
+        "articleNumber": "",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 158,
         "lowest": {
@@ -4328,7 +4328,7 @@
         "recent90Median": 542000,
         "dataStartDate": "2020-02-29",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 158,
           "lowest": {
@@ -4360,17 +4360,17 @@
           "recent90Median": 542000,
           "dataStartDate": "2020-02-29"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 168,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -37.5,
-        "actualHighVsAskPercent": 46.92,
-        "currentAskDiscountToRecentPercent": -20.89,
-        "currentAskDiscountToRecent90MedianPercent": -20.89,
-        "historicalPricePositionPercent": 44.42
+        "actualLowVsAskPercent": -37.38,
+        "actualHighVsAskPercent": 47.2,
+        "currentAskDiscountToRecentPercent": -21.03,
+        "currentAskDiscountToRecent90MedianPercent": -21.03,
+        "historicalPricePositionPercent": 44.2
       }
     },
     {
@@ -4387,7 +4387,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 41,
         "lowest": {
@@ -4419,7 +4419,7 @@
         "recent90Median": null,
         "dataStartDate": "2021-04-10",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 41,
           "lowest": {
@@ -4451,7 +4451,7 @@
           "recent90Median": null,
           "dataStartDate": "2021-04-10"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 42,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4478,7 +4478,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 5,
         "lowest": {
@@ -4510,7 +4510,7 @@
         "recent90Median": null,
         "dataStartDate": "2023-04-25",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 5,
           "lowest": {
@@ -4542,7 +4542,7 @@
           "recent90Median": null,
           "dataStartDate": "2023-04-25"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 5,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4565,11 +4565,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 420000,
-        "articleNumber": "2670732669",
-        "articleConfirmDate": "2026.12.28"
+        "articleNumber": "2670932557",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 5,
         "lowest": {
@@ -4601,7 +4601,7 @@
         "recent90Median": null,
         "dataStartDate": "2023-04-25",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 5,
           "lowest": {
@@ -4633,7 +4633,7 @@
           "recent90Median": null,
           "dataStartDate": "2023-04-25"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 5,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4660,7 +4660,7 @@
         "articleConfirmDate": "2026.12.16"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 4,
         "lowest": {
@@ -4692,7 +4692,7 @@
         "recent90Median": 438000,
         "dataStartDate": "2023-09-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 4,
           "lowest": {
@@ -4724,7 +4724,7 @@
           "recent90Median": 438000,
           "dataStartDate": "2023-09-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 4,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4751,7 +4751,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 19,
         "lowest": {
@@ -4783,7 +4783,7 @@
         "recent90Median": 407000,
         "dataStartDate": "2021-09-14",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 19,
           "lowest": {
@@ -4815,7 +4815,7 @@
           "recent90Median": 407000,
           "dataStartDate": "2021-09-14"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 20,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4842,7 +4842,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 2,
         "lowest": {
@@ -4874,7 +4874,7 @@
         "recent90Median": null,
         "dataStartDate": "2024-09-09",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 2,
           "lowest": {
@@ -4906,7 +4906,7 @@
           "recent90Median": null,
           "dataStartDate": "2024-09-09"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 2,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -4933,7 +4933,7 @@
         "articleConfirmDate": "2026.12.15"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -4965,7 +4965,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -4997,7 +4997,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -5020,11 +5020,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 250000,
-        "articleNumber": "2670387133",
-        "articleConfirmDate": "2026.12.26"
+        "articleNumber": "2670898329",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -5056,7 +5056,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -5088,7 +5088,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -5110,12 +5110,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 248000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "dealPrice": 247000,
+        "articleNumber": "2667398510",
+        "articleConfirmDate": "2026.12.11"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -5147,7 +5147,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -5179,17 +5179,17 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -44.35,
-        "actualHighVsAskPercent": 27.02,
-        "currentAskDiscountToRecentPercent": -13.59,
-        "currentAskDiscountToRecent90MedianPercent": -13.29,
-        "historicalPricePositionPercent": 62.15
+        "actualLowVsAskPercent": -44.13,
+        "actualHighVsAskPercent": 27.53,
+        "currentAskDiscountToRecentPercent": -13.94,
+        "currentAskDiscountToRecent90MedianPercent": -13.64,
+        "historicalPricePositionPercent": 61.58
       }
     },
     {
@@ -5206,7 +5206,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 80,
         "lowest": {
@@ -5238,7 +5238,7 @@
         "recent90Median": null,
         "dataStartDate": "2021-02-03",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 78,
           "lowest": {
@@ -5270,7 +5270,7 @@
           "recent90Median": null,
           "dataStartDate": "2021-02-03"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 81,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -5297,7 +5297,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 377,
         "lowest": {
@@ -5329,7 +5329,7 @@
         "recent90Median": 289500,
         "dataStartDate": "2020-01-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 374,
           "lowest": {
@@ -5361,7 +5361,7 @@
           "recent90Median": 289500,
           "dataStartDate": "2020-01-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 389,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -5385,10 +5385,10 @@
       "currentAskMinimum": {
         "dealPrice": 250000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.24"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 378,
         "lowest": {
@@ -5420,7 +5420,7 @@
         "recent90Median": 284000,
         "dataStartDate": "2020-01-23",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 374,
           "lowest": {
@@ -5452,7 +5452,7 @@
           "recent90Median": 284000,
           "dataStartDate": "2020-01-23"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 393,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -5479,7 +5479,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 78,
         "lowest": {
@@ -5511,7 +5511,7 @@
         "recent90Median": 314000,
         "dataStartDate": "2020-02-07",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 77,
           "lowest": {
@@ -5543,7 +5543,7 @@
           "recent90Median": 314000,
           "dataStartDate": "2020-02-07"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 79,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -5570,9 +5570,9 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
-        "validCount": 409,
+        "validCount": 410,
         "lowest": {
           "dealAmount": 170000,
           "contractDate": "2023-06-23",
@@ -5591,20 +5591,20 @@
         },
         "latest": {
           "dealAmount": 290000,
-          "contractDate": "2026-12-12",
-          "floor": 9,
+          "contractDate": "2026-12-22",
+          "floor": 3,
           "directTrade": false,
           "exclusiveArea": 84.8,
           "aptSeq": "11710-6346"
         },
-        "recent30Count": 2,
-        "recent90Count": 12,
-        "recent90Median": 318500,
+        "recent30Count": 3,
+        "recent90Count": 13,
+        "recent90Median": 317000,
         "dataStartDate": "2020-01-06",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
-          "validCount": 400,
+          "validCount": 401,
           "lowest": {
             "dealAmount": 180000,
             "contractDate": "2020-02-28",
@@ -5623,19 +5623,19 @@
           },
           "latest": {
             "dealAmount": 290000,
-            "contractDate": "2026-12-12",
-            "floor": 9,
+            "contractDate": "2026-12-22",
+            "floor": 3,
             "directTrade": false,
             "exclusiveArea": 84.8,
             "aptSeq": "11710-6346"
           },
-          "recent30Count": 2,
-          "recent90Count": 12,
-          "recent90Median": 318500,
+          "recent30Count": 3,
+          "recent90Count": 13,
+          "recent90Median": 317000,
           "dataStartDate": "2020-01-06"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
-        "matchedTradeCount": 417,
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
+        "matchedTradeCount": 418,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
@@ -5643,7 +5643,7 @@
         "actualLowVsAskPercent": -39.29,
         "actualHighVsAskPercent": 28.57,
         "currentAskDiscountToRecentPercent": -3.45,
-        "currentAskDiscountToRecent90MedianPercent": -12.09,
+        "currentAskDiscountToRecent90MedianPercent": -11.67,
         "historicalPricePositionPercent": 57.89
       }
     },
@@ -5661,7 +5661,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 533,
         "lowest": {
@@ -5693,7 +5693,7 @@
         "recent90Median": 335000,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 532,
           "lowest": {
@@ -5725,7 +5725,7 @@
           "recent90Median": 335500,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 544,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -5749,10 +5749,10 @@
       "currentAskMinimum": {
         "dealPrice": 305000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.26"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 533,
         "lowest": {
@@ -5784,7 +5784,7 @@
         "recent90Median": 335000,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 532,
           "lowest": {
@@ -5816,7 +5816,7 @@
           "recent90Median": 335500,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 544,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -5843,7 +5843,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 193,
         "lowest": {
@@ -5875,7 +5875,7 @@
         "recent90Median": 305000,
         "dataStartDate": "2020-02-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 193,
           "lowest": {
@@ -5907,7 +5907,7 @@
           "recent90Median": 305000,
           "dataStartDate": "2020-02-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 200,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -5934,7 +5934,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 150,
         "lowest": {
@@ -5966,7 +5966,7 @@
         "recent90Median": 305000,
         "dataStartDate": "2020-01-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 149,
           "lowest": {
@@ -5998,7 +5998,7 @@
           "recent90Median": 305000,
           "dataStartDate": "2020-01-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 160,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6020,12 +6020,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 317500,
-        "articleNumber": "2670199079",
-        "articleConfirmDate": "2026.12.24"
+        "dealPrice": 314500,
+        "articleNumber": "2670936445",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 40,
         "lowest": {
@@ -6057,7 +6057,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-03-12",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 40,
           "lowest": {
@@ -6089,17 +6089,17 @@
           "recent90Median": null,
           "dataStartDate": "2020-03-12"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 44,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -40.16,
-        "actualHighVsAskPercent": 22.68,
-        "currentAskDiscountToRecentPercent": -2.31,
+        "actualLowVsAskPercent": -39.59,
+        "actualHighVsAskPercent": 23.85,
+        "currentAskDiscountToRecentPercent": -3.23,
         "currentAskDiscountToRecent90MedianPercent": null,
-        "historicalPricePositionPercent": 63.91
+        "historicalPricePositionPercent": 62.41
       }
     },
     {
@@ -6116,7 +6116,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 35,
         "lowest": {
@@ -6148,7 +6148,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-31",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 35,
           "lowest": {
@@ -6180,7 +6180,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-31"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 41,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6207,7 +6207,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 32,
         "lowest": {
@@ -6239,7 +6239,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 32,
           "lowest": {
@@ -6271,7 +6271,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 32,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6298,7 +6298,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 38,
         "lowest": {
@@ -6330,7 +6330,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 37,
           "lowest": {
@@ -6362,7 +6362,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 38,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6389,7 +6389,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 6,
         "lowest": {
@@ -6421,7 +6421,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 6,
           "lowest": {
@@ -6453,7 +6453,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 6,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6480,7 +6480,7 @@
         "articleConfirmDate": "2026.12.17"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 26,
         "lowest": {
@@ -6512,7 +6512,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 26,
           "lowest": {
@@ -6544,7 +6544,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 29,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6568,10 +6568,10 @@
       "currentAskMinimum": {
         "dealPrice": 280000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.21"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 8,
         "lowest": {
@@ -6603,7 +6603,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-25",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 8,
           "lowest": {
@@ -6635,7 +6635,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-25"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 8,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6662,7 +6662,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 8,
         "lowest": {
@@ -6694,7 +6694,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-25",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 8,
           "lowest": {
@@ -6726,7 +6726,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-25"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 8,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6750,10 +6750,10 @@
       "currentAskMinimum": {
         "dealPrice": 285000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 9,
         "lowest": {
@@ -6785,7 +6785,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-03-31",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 9,
           "lowest": {
@@ -6817,7 +6817,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-03-31"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 9,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6844,7 +6844,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 8,
         "lowest": {
@@ -6876,7 +6876,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-17",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 8,
           "lowest": {
@@ -6908,7 +6908,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-17"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 8,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -6932,10 +6932,10 @@
       "currentAskMinimum": {
         "dealPrice": 290000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.26"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 21,
         "lowest": {
@@ -6967,7 +6967,7 @@
         "recent90Median": 280000,
         "dataStartDate": "2021-02-26",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 21,
           "lowest": {
@@ -6999,7 +6999,7 @@
           "recent90Median": 280000,
           "dataStartDate": "2021-02-26"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 23,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7026,7 +7026,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 10,
         "lowest": {
@@ -7058,7 +7058,7 @@
         "recent90Median": null,
         "dataStartDate": "2021-03-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 10,
           "lowest": {
@@ -7090,7 +7090,7 @@
           "recent90Median": null,
           "dataStartDate": "2021-03-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 12,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7117,7 +7117,7 @@
         "articleConfirmDate": "2026.12.01"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 4,
         "lowest": {
@@ -7149,7 +7149,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-08",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 4,
           "lowest": {
@@ -7181,7 +7181,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-08"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 4,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7208,7 +7208,7 @@
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 25,
         "lowest": {
@@ -7240,7 +7240,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-02-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 25,
           "lowest": {
@@ -7272,7 +7272,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-02-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 26,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7296,10 +7296,10 @@
       "currentAskMinimum": {
         "dealPrice": 270000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 12,
         "lowest": {
@@ -7331,7 +7331,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-25",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 12,
           "lowest": {
@@ -7363,7 +7363,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-25"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 12,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7387,10 +7387,10 @@
       "currentAskMinimum": {
         "dealPrice": 280000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.22"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 31,
         "lowest": {
@@ -7422,7 +7422,7 @@
         "recent90Median": 287500,
         "dataStartDate": "2020-04-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 31,
           "lowest": {
@@ -7454,7 +7454,7 @@
           "recent90Median": 287500,
           "dataStartDate": "2020-04-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 32,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7481,7 +7481,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 9,
         "lowest": {
@@ -7513,7 +7513,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-12",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 9,
           "lowest": {
@@ -7545,7 +7545,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-12"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 9,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7572,7 +7572,7 @@
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 22,
         "lowest": {
@@ -7604,7 +7604,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-03-09",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 22,
           "lowest": {
@@ -7636,7 +7636,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-03-09"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 22,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7663,7 +7663,7 @@
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 5,
         "lowest": {
@@ -7695,7 +7695,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-26",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 5,
           "lowest": {
@@ -7727,7 +7727,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-26"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 5,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7754,7 +7754,7 @@
         "articleConfirmDate": "2026.12.18"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 25,
         "lowest": {
@@ -7786,7 +7786,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 24,
           "lowest": {
@@ -7818,7 +7818,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 25,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7845,7 +7845,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 18,
         "lowest": {
@@ -7877,7 +7877,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-07-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 17,
           "lowest": {
@@ -7909,7 +7909,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-07-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 18,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -7936,7 +7936,7 @@
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 12,
         "lowest": {
@@ -7968,7 +7968,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 12,
           "lowest": {
@@ -8000,7 +8000,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 12,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8027,7 +8027,7 @@
         "articleConfirmDate": "2026.12.17"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 1,
         "lowest": {
@@ -8059,7 +8059,7 @@
         "recent90Median": null,
         "dataStartDate": "2024-04-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 1,
           "lowest": {
@@ -8091,7 +8091,7 @@
           "recent90Median": null,
           "dataStartDate": "2024-04-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 1,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8118,7 +8118,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 6,
         "lowest": {
@@ -8150,7 +8150,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-03-17",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 6,
           "lowest": {
@@ -8182,7 +8182,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-03-17"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 6,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8204,12 +8204,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 315000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.24"
+        "dealPrice": 310000,
+        "articleNumber": "2670948752",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 14,
         "lowest": {
@@ -8241,7 +8241,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-12-30",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 14,
           "lowest": {
@@ -8273,17 +8273,17 @@
           "recent90Median": null,
           "dataStartDate": "2020-12-30"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 14,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -38.41,
-        "actualHighVsAskPercent": -3.17,
-        "currentAskDiscountToRecentPercent": 3.28,
+        "actualLowVsAskPercent": -37.42,
+        "actualHighVsAskPercent": -1.61,
+        "currentAskDiscountToRecentPercent": 1.64,
         "currentAskDiscountToRecent90MedianPercent": null,
-        "historicalPricePositionPercent": 109.01
+        "historicalPricePositionPercent": 104.5
       }
     },
     {
@@ -8297,10 +8297,10 @@
       "currentAskMinimum": {
         "dealPrice": 297000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.24"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 36,
         "lowest": {
@@ -8332,7 +8332,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 36,
           "lowest": {
@@ -8364,7 +8364,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 39,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8391,7 +8391,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 18,
         "lowest": {
@@ -8423,7 +8423,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-27",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 18,
           "lowest": {
@@ -8455,7 +8455,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-27"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 21,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8482,7 +8482,7 @@
         "articleConfirmDate": "2026.12.19"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 21,
         "lowest": {
@@ -8514,7 +8514,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 21,
           "lowest": {
@@ -8546,7 +8546,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 21,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8573,7 +8573,7 @@
         "articleConfirmDate": "2026.12.01"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 35,
         "lowest": {
@@ -8605,7 +8605,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 35,
           "lowest": {
@@ -8637,7 +8637,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 35,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8661,10 +8661,10 @@
       "currentAskMinimum": {
         "dealPrice": 330000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.15"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 65,
         "lowest": {
@@ -8696,7 +8696,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-02-17",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 64,
           "lowest": {
@@ -8728,7 +8728,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-02-17"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 70,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8755,7 +8755,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 24,
         "lowest": {
@@ -8787,7 +8787,7 @@
         "recent90Median": 289000,
         "dataStartDate": "2020-06-09",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 24,
           "lowest": {
@@ -8819,7 +8819,7 @@
           "recent90Median": 289000,
           "dataStartDate": "2020-06-09"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 25,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8846,7 +8846,7 @@
         "articleConfirmDate": "2026.12.14"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 7,
         "lowest": {
@@ -8878,7 +8878,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-11-03",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 7,
           "lowest": {
@@ -8910,7 +8910,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-11-03"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 7,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -8937,7 +8937,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 60,
         "lowest": {
@@ -8969,7 +8969,7 @@
         "recent90Median": 291500,
         "dataStartDate": "2020-02-03",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 59,
           "lowest": {
@@ -9001,7 +9001,7 @@
           "recent90Median": 291500,
           "dataStartDate": "2020-02-03"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 63,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9028,7 +9028,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 10,
         "lowest": {
@@ -9060,7 +9060,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-03-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 10,
           "lowest": {
@@ -9092,7 +9092,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-03-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 11,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9116,10 +9116,10 @@
       "currentAskMinimum": {
         "dealPrice": 250000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 52,
         "lowest": {
@@ -9151,7 +9151,7 @@
         "recent90Median": 249000,
         "dataStartDate": "2020-01-10",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 52,
           "lowest": {
@@ -9183,7 +9183,7 @@
           "recent90Median": 249000,
           "dataStartDate": "2020-01-10"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 57,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9210,7 +9210,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 34,
         "lowest": {
@@ -9242,7 +9242,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 33,
           "lowest": {
@@ -9274,7 +9274,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 35,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9301,7 +9301,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 9,
         "lowest": {
@@ -9333,7 +9333,7 @@
         "recent90Median": 249000,
         "dataStartDate": "2020-05-30",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 9,
           "lowest": {
@@ -9365,7 +9365,7 @@
           "recent90Median": 249000,
           "dataStartDate": "2020-05-30"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 10,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9392,7 +9392,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 22,
         "lowest": {
@@ -9424,7 +9424,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 22,
           "lowest": {
@@ -9456,7 +9456,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 22,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9480,10 +9480,10 @@
       "currentAskMinimum": {
         "dealPrice": 263000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 3,
         "lowest": {
@@ -9515,7 +9515,7 @@
         "recent90Median": null,
         "dataStartDate": "2024-06-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 3,
           "lowest": {
@@ -9547,7 +9547,7 @@
           "recent90Median": null,
           "dataStartDate": "2024-06-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 3,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9574,7 +9574,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 75,
         "lowest": {
@@ -9606,7 +9606,7 @@
         "recent90Median": 263500,
         "dataStartDate": "2020-03-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 72,
           "lowest": {
@@ -9638,7 +9638,7 @@
           "recent90Median": 263500,
           "dataStartDate": "2020-03-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 77,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9660,12 +9660,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 200000,
-        "articleNumber": "2670552905",
-        "articleConfirmDate": "2026.12.28"
+        "dealPrice": 191000,
+        "articleNumber": "",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 49,
         "lowest": {
@@ -9697,7 +9697,7 @@
         "recent90Median": 184000,
         "dataStartDate": "2020-01-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 49,
           "lowest": {
@@ -9729,17 +9729,17 @@
           "recent90Median": 184000,
           "dataStartDate": "2020-01-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 49,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -50,
-        "actualHighVsAskPercent": -8,
-        "currentAskDiscountToRecentPercent": 8.7,
-        "currentAskDiscountToRecent90MedianPercent": 8.7,
-        "historicalPricePositionPercent": 119.05
+        "actualLowVsAskPercent": -47.64,
+        "actualHighVsAskPercent": -3.66,
+        "currentAskDiscountToRecentPercent": 3.8,
+        "currentAskDiscountToRecent90MedianPercent": 3.8,
+        "historicalPricePositionPercent": 108.33
       }
     },
     {
@@ -9756,7 +9756,7 @@
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 27,
         "lowest": {
@@ -9788,7 +9788,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-22",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 26,
           "lowest": {
@@ -9820,7 +9820,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-22"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 31,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9847,7 +9847,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 5,
         "lowest": {
@@ -9879,7 +9879,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-22",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 5,
           "lowest": {
@@ -9911,7 +9911,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-22"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 5,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -9938,7 +9938,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 9,
         "lowest": {
@@ -9970,7 +9970,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-07-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 9,
           "lowest": {
@@ -10002,7 +10002,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-07-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 9,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10026,10 +10026,10 @@
       "currentAskMinimum": {
         "dealPrice": 182000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.26"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 15,
         "lowest": {
@@ -10061,7 +10061,7 @@
         "recent90Median": null,
         "dataStartDate": "2023-04-22",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 15,
           "lowest": {
@@ -10093,7 +10093,7 @@
           "recent90Median": null,
           "dataStartDate": "2023-04-22"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 18,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10116,7 +10116,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": null,
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 3,
         "lowest": {
@@ -10148,7 +10148,7 @@
         "recent90Median": 170000,
         "dataStartDate": "2023-04-22",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 3,
           "lowest": {
@@ -10180,7 +10180,7 @@
           "recent90Median": 170000,
           "dataStartDate": "2023-04-22"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 4,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10201,7 +10201,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 16,
         "lowest": {
@@ -10233,7 +10233,7 @@
         "recent90Median": 177000,
         "dataStartDate": "2021-06-26",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 16,
           "lowest": {
@@ -10265,7 +10265,7 @@
           "recent90Median": 177000,
           "dataStartDate": "2021-06-26"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 17,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10292,7 +10292,7 @@
         "articleConfirmDate": "2026.12.11"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 14,
         "lowest": {
@@ -10324,7 +10324,7 @@
         "recent90Median": null,
         "dataStartDate": "2023-04-22",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 14,
           "lowest": {
@@ -10356,7 +10356,7 @@
           "recent90Median": null,
           "dataStartDate": "2023-04-22"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 17,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10383,7 +10383,7 @@
         "articleConfirmDate": "2026.12.16"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 24,
         "lowest": {
@@ -10415,7 +10415,7 @@
         "recent90Median": 176000,
         "dataStartDate": "2023-03-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 24,
           "lowest": {
@@ -10447,7 +10447,7 @@
           "recent90Median": 176000,
           "dataStartDate": "2023-03-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 27,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10474,7 +10474,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 38,
         "lowest": {
@@ -10506,7 +10506,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 37,
           "lowest": {
@@ -10538,7 +10538,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 38,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10565,7 +10565,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 10,
         "lowest": {
@@ -10597,7 +10597,7 @@
         "recent90Median": 189000,
         "dataStartDate": "2020-03-28",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 10,
           "lowest": {
@@ -10629,7 +10629,7 @@
           "recent90Median": 189000,
           "dataStartDate": "2020-03-28"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 11,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10656,7 +10656,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 13,
         "lowest": {
@@ -10688,7 +10688,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 13,
           "lowest": {
@@ -10720,7 +10720,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 13,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10747,7 +10747,7 @@
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 26,
         "lowest": {
@@ -10779,7 +10779,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 26,
           "lowest": {
@@ -10811,7 +10811,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 29,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10838,7 +10838,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 9,
         "lowest": {
@@ -10870,7 +10870,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-02-12",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 9,
           "lowest": {
@@ -10902,7 +10902,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-02-12"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 9,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -10929,7 +10929,7 @@
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 21,
         "lowest": {
@@ -10961,7 +10961,7 @@
         "recent90Median": 280000,
         "dataStartDate": "2021-02-26",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 21,
           "lowest": {
@@ -10993,7 +10993,7 @@
           "recent90Median": 280000,
           "dataStartDate": "2021-02-26"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 23,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11020,7 +11020,7 @@
         "articleConfirmDate": "2026.12.18"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 10,
         "lowest": {
@@ -11052,7 +11052,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-03-10",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 10,
           "lowest": {
@@ -11084,7 +11084,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-03-10"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 10,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11111,7 +11111,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 21,
         "lowest": {
@@ -11143,7 +11143,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 21,
           "lowest": {
@@ -11175,7 +11175,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 21,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11202,7 +11202,7 @@
         "articleConfirmDate": "2026.12.19"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 25,
         "lowest": {
@@ -11234,7 +11234,7 @@
         "recent90Median": 297000,
         "dataStartDate": "2020-06-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 25,
           "lowest": {
@@ -11266,7 +11266,7 @@
           "recent90Median": 297000,
           "dataStartDate": "2020-06-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 25,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11293,7 +11293,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 2,
         "lowest": {
@@ -11325,7 +11325,7 @@
         "recent90Median": 305000,
         "dataStartDate": "2026-05-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 2,
           "lowest": {
@@ -11357,7 +11357,7 @@
           "recent90Median": 305000,
           "dataStartDate": "2026-05-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 2,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11384,7 +11384,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 7,
         "lowest": {
@@ -11416,7 +11416,7 @@
         "recent90Median": null,
         "dataStartDate": "2021-01-09",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 7,
           "lowest": {
@@ -11448,7 +11448,7 @@
           "recent90Median": null,
           "dataStartDate": "2021-01-09"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 7,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11471,7 +11471,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": null,
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 5,
         "lowest": {
@@ -11503,7 +11503,7 @@
         "recent90Median": 248000,
         "dataStartDate": "2021-04-26",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 5,
           "lowest": {
@@ -11535,7 +11535,7 @@
           "recent90Median": 248000,
           "dataStartDate": "2021-04-26"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 5,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11556,7 +11556,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 30,
         "lowest": {
@@ -11588,7 +11588,7 @@
         "recent90Median": 355500,
         "dataStartDate": "2020-03-08",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 29,
           "lowest": {
@@ -11620,7 +11620,7 @@
           "recent90Median": 355500,
           "dataStartDate": "2020-03-08"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 31,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11647,7 +11647,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 30,
         "lowest": {
@@ -11679,7 +11679,7 @@
         "recent90Median": 355500,
         "dataStartDate": "2020-03-08",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 29,
           "lowest": {
@@ -11711,7 +11711,7 @@
           "recent90Median": 355500,
           "dataStartDate": "2020-03-08"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 31,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11738,7 +11738,7 @@
         "articleConfirmDate": "2026.12.07"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 20,
         "lowest": {
@@ -11770,7 +11770,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 20,
           "lowest": {
@@ -11802,7 +11802,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 20,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11829,7 +11829,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 20,
         "lowest": {
@@ -11861,7 +11861,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 20,
           "lowest": {
@@ -11893,7 +11893,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 20,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -11920,7 +11920,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 20,
         "lowest": {
@@ -11952,7 +11952,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 20,
           "lowest": {
@@ -11984,7 +11984,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 20,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12011,7 +12011,7 @@
         "articleConfirmDate": "2026.12.15"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 20,
         "lowest": {
@@ -12043,7 +12043,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 20,
           "lowest": {
@@ -12075,7 +12075,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 20,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12102,7 +12102,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 20,
         "lowest": {
@@ -12134,7 +12134,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 20,
           "lowest": {
@@ -12166,7 +12166,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-20"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 20,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12193,7 +12193,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 57,
         "lowest": {
@@ -12225,7 +12225,7 @@
         "recent90Median": 467250,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 56,
           "lowest": {
@@ -12257,7 +12257,7 @@
           "recent90Median": 467250,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 58,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12284,7 +12284,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 57,
         "lowest": {
@@ -12316,7 +12316,7 @@
         "recent90Median": 467250,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 56,
           "lowest": {
@@ -12348,7 +12348,7 @@
           "recent90Median": 467250,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 58,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12375,7 +12375,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 57,
         "lowest": {
@@ -12407,7 +12407,7 @@
         "recent90Median": 467250,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 56,
           "lowest": {
@@ -12439,7 +12439,7 @@
           "recent90Median": 467250,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 58,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12466,7 +12466,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 115,
         "lowest": {
@@ -12498,7 +12498,7 @@
         "recent90Median": 318500,
         "dataStartDate": "2020-02-13",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 114,
           "lowest": {
@@ -12530,7 +12530,7 @@
           "recent90Median": 318500,
           "dataStartDate": "2020-02-13"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 119,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12557,7 +12557,7 @@
         "articleConfirmDate": "2026.12.03"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 1,
         "lowest": {
@@ -12589,7 +12589,7 @@
         "recent90Median": null,
         "dataStartDate": "2025-07-03",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 1,
           "lowest": {
@@ -12621,7 +12621,7 @@
           "recent90Median": null,
           "dataStartDate": "2025-07-03"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 1,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12648,7 +12648,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 15,
         "lowest": {
@@ -12680,7 +12680,7 @@
         "recent90Median": null,
         "dataStartDate": "2021-09-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 15,
           "lowest": {
@@ -12712,7 +12712,7 @@
           "recent90Median": null,
           "dataStartDate": "2021-09-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 17,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12739,7 +12739,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 89,
         "lowest": {
@@ -12771,7 +12771,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 89,
           "lowest": {
@@ -12803,7 +12803,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 99,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12824,9 +12824,13 @@
       "exclusiveArea": 84.98,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
-      "currentAskMinimum": null,
+      "currentAskMinimum": {
+        "dealPrice": 475000,
+        "articleNumber": "2670894045",
+        "articleConfirmDate": "2026.12.29"
+      },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 88,
         "lowest": {
@@ -12858,7 +12862,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 88,
           "lowest": {
@@ -12890,12 +12894,18 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 98,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
-      "comparison": null
+      "comparison": {
+        "actualLowVsAskPercent": -35.79,
+        "actualHighVsAskPercent": 51.58,
+        "currentAskDiscountToRecentPercent": -29,
+        "currentAskDiscountToRecent90MedianPercent": -14.03,
+        "historicalPricePositionPercent": 40.96
+      }
     },
     {
       "complexNumber": 142155,
@@ -12907,7 +12917,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": null,
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 88,
         "lowest": {
@@ -12939,7 +12949,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 88,
           "lowest": {
@@ -12971,7 +12981,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 98,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -12992,7 +13002,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 89,
         "lowest": {
@@ -13024,7 +13034,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 89,
           "lowest": {
@@ -13056,7 +13066,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 99,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -13083,7 +13093,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 80,
         "lowest": {
@@ -13115,7 +13125,7 @@
         "recent90Median": 570000,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 80,
           "lowest": {
@@ -13147,7 +13157,7 @@
           "recent90Median": 570000,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 90,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -13170,11 +13180,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 430000,
-        "articleNumber": "2669615516",
-        "articleConfirmDate": "2026.12.22"
+        "articleNumber": "2670902543",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 158,
         "lowest": {
@@ -13206,7 +13216,7 @@
         "recent90Median": 542000,
         "dataStartDate": "2020-02-29",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 158,
           "lowest": {
@@ -13238,7 +13248,7 @@
           "recent90Median": 542000,
           "dataStartDate": "2020-02-29"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 168,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -13265,7 +13275,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 158,
         "lowest": {
@@ -13297,7 +13307,7 @@
         "recent90Median": 542000,
         "dataStartDate": "2020-02-29",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 158,
           "lowest": {
@@ -13329,7 +13339,7 @@
           "recent90Median": 542000,
           "dataStartDate": "2020-02-29"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 168,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -13352,7 +13362,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": null,
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 158,
         "lowest": {
@@ -13384,7 +13394,7 @@
         "recent90Median": 542000,
         "dataStartDate": "2020-02-29",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 158,
           "lowest": {
@@ -13416,7 +13426,7 @@
           "recent90Median": 542000,
           "dataStartDate": "2020-02-29"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 168,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -13432,12 +13442,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 415000,
+        "dealPrice": 412000,
         "articleNumber": "2670191802",
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 187,
         "lowest": {
@@ -13469,7 +13479,7 @@
         "recent90Median": 502500,
         "dataStartDate": "2020-04-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 187,
           "lowest": {
@@ -13501,17 +13511,17 @@
           "recent90Median": 502500,
           "dataStartDate": "2020-04-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 196,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -37.35,
-        "actualHighVsAskPercent": 38.55,
-        "currentAskDiscountToRecentPercent": -13.54,
-        "currentAskDiscountToRecent90MedianPercent": -17.41,
-        "historicalPricePositionPercent": 49.21
+        "actualLowVsAskPercent": -36.89,
+        "actualHighVsAskPercent": 39.56,
+        "currentAskDiscountToRecentPercent": -14.17,
+        "currentAskDiscountToRecent90MedianPercent": -18.01,
+        "historicalPricePositionPercent": 48.25
       }
     },
     {
@@ -13523,12 +13533,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 415000,
-        "articleNumber": "2670172552",
-        "articleConfirmDate": "2026.12.24"
+        "dealPrice": 410000,
+        "articleNumber": "2670940379",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 187,
         "lowest": {
@@ -13560,7 +13570,7 @@
         "recent90Median": 502500,
         "dataStartDate": "2020-04-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 187,
           "lowest": {
@@ -13592,17 +13602,17 @@
           "recent90Median": 502500,
           "dataStartDate": "2020-04-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 196,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -37.35,
-        "actualHighVsAskPercent": 38.55,
-        "currentAskDiscountToRecentPercent": -13.54,
-        "currentAskDiscountToRecent90MedianPercent": -17.41,
-        "historicalPricePositionPercent": 49.21
+        "actualLowVsAskPercent": -36.59,
+        "actualHighVsAskPercent": 40.24,
+        "currentAskDiscountToRecentPercent": -14.58,
+        "currentAskDiscountToRecent90MedianPercent": -18.41,
+        "historicalPricePositionPercent": 47.62
       }
     },
     {
@@ -13614,12 +13624,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 413500,
-        "articleNumber": "2669591326",
-        "articleConfirmDate": "2026.12.22"
+        "dealPrice": 413000,
+        "articleNumber": "2670924430",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 187,
         "lowest": {
@@ -13651,7 +13661,7 @@
         "recent90Median": 502500,
         "dataStartDate": "2020-04-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 187,
           "lowest": {
@@ -13683,17 +13693,17 @@
           "recent90Median": 502500,
           "dataStartDate": "2020-04-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 196,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -37.12,
-        "actualHighVsAskPercent": 39.06,
-        "currentAskDiscountToRecentPercent": -13.85,
-        "currentAskDiscountToRecent90MedianPercent": -17.71,
-        "historicalPricePositionPercent": 48.73
+        "actualLowVsAskPercent": -37.05,
+        "actualHighVsAskPercent": 39.23,
+        "currentAskDiscountToRecentPercent": -13.96,
+        "currentAskDiscountToRecent90MedianPercent": -17.81,
+        "historicalPricePositionPercent": 48.57
       }
     },
     {
@@ -13710,7 +13720,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 3,
         "lowest": {
@@ -13742,7 +13752,7 @@
         "recent90Median": null,
         "dataStartDate": "2024-05-18",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 3,
           "lowest": {
@@ -13774,7 +13784,7 @@
           "recent90Median": null,
           "dataStartDate": "2024-05-18"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 3,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -13801,7 +13811,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 5,
         "lowest": {
@@ -13833,7 +13843,7 @@
         "recent90Median": null,
         "dataStartDate": "2023-04-25",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 5,
           "lowest": {
@@ -13865,7 +13875,7 @@
           "recent90Median": null,
           "dataStartDate": "2023-04-25"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 5,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -13892,7 +13902,7 @@
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 1,
         "lowest": {
@@ -13924,7 +13934,7 @@
         "recent90Median": null,
         "dataStartDate": "2025-06-26",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 1,
           "lowest": {
@@ -13956,7 +13966,7 @@
           "recent90Median": null,
           "dataStartDate": "2025-06-26"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 1,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -13983,7 +13993,7 @@
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -14015,7 +14025,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -14047,7 +14057,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -14074,7 +14084,7 @@
         "articleConfirmDate": "2026.12.14"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -14106,7 +14116,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -14138,7 +14148,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -14161,7 +14171,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": null,
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -14193,7 +14203,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -14225,7 +14235,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -14246,7 +14256,7 @@
         "articleConfirmDate": "2026.12.01"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -14278,7 +14288,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -14310,7 +14320,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -14334,10 +14344,10 @@
       "currentAskMinimum": {
         "dealPrice": 250000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -14369,7 +14379,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -14401,7 +14411,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -14428,7 +14438,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 377,
         "lowest": {
@@ -14460,7 +14470,7 @@
         "recent90Median": 289500,
         "dataStartDate": "2020-01-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 374,
           "lowest": {
@@ -14492,7 +14502,7 @@
           "recent90Median": 289500,
           "dataStartDate": "2020-01-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 389,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -14514,12 +14524,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 308000,
-        "articleNumber": "2668180072",
-        "articleConfirmDate": "2026.12.15"
+        "dealPrice": 300000,
+        "articleNumber": "2670939291",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 533,
         "lowest": {
@@ -14551,7 +14561,7 @@
         "recent90Median": 335000,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 532,
           "lowest": {
@@ -14583,17 +14593,17 @@
           "recent90Median": 335500,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 544,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -48.05,
-        "actualHighVsAskPercent": 19.97,
-        "currentAskDiscountToRecentPercent": -2.22,
-        "currentAskDiscountToRecent90MedianPercent": -8.06,
-        "historicalPricePositionPercent": 70.64
+        "actualLowVsAskPercent": -46.67,
+        "actualHighVsAskPercent": 23.17,
+        "currentAskDiscountToRecentPercent": -4.76,
+        "currentAskDiscountToRecent90MedianPercent": -10.45,
+        "historicalPricePositionPercent": 66.83
       }
     },
     {
@@ -14605,12 +14615,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 310000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "dealPrice": 300000,
+        "articleNumber": "2670815751",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 533,
         "lowest": {
@@ -14642,7 +14652,7 @@
         "recent90Median": 335000,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 532,
           "lowest": {
@@ -14674,17 +14684,17 @@
           "recent90Median": 335500,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 544,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -48.39,
-        "actualHighVsAskPercent": 19.19,
-        "currentAskDiscountToRecentPercent": -1.59,
-        "currentAskDiscountToRecent90MedianPercent": -7.46,
-        "historicalPricePositionPercent": 71.6
+        "actualLowVsAskPercent": -46.67,
+        "actualHighVsAskPercent": 23.17,
+        "currentAskDiscountToRecentPercent": -4.76,
+        "currentAskDiscountToRecent90MedianPercent": -10.45,
+        "historicalPricePositionPercent": 66.83
       }
     },
     {
@@ -14697,7 +14707,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": null,
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 533,
         "lowest": {
@@ -14729,7 +14739,7 @@
         "recent90Median": 335000,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 532,
           "lowest": {
@@ -14761,7 +14771,7 @@
           "recent90Median": 335500,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 544,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -14779,10 +14789,10 @@
       "currentAskMinimum": {
         "dealPrice": 300000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 533,
         "lowest": {
@@ -14814,7 +14824,7 @@
         "recent90Median": 335000,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 532,
           "lowest": {
@@ -14846,7 +14856,7 @@
           "recent90Median": 335500,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 544,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -14868,12 +14878,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 409000,
-        "articleNumber": "2667954903",
-        "articleConfirmDate": "2026.12.14"
+        "dealPrice": 370000,
+        "articleNumber": "2667489715",
+        "articleConfirmDate": "2026.12.11"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 16,
         "lowest": {
@@ -14905,7 +14915,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-17",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 16,
           "lowest": {
@@ -14937,17 +14947,17 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-17"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 16,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -42.54,
-        "actualHighVsAskPercent": -2.2,
-        "currentAskDiscountToRecentPercent": 7.63,
+        "actualLowVsAskPercent": -36.49,
+        "actualHighVsAskPercent": 8.11,
+        "currentAskDiscountToRecentPercent": -2.63,
         "currentAskDiscountToRecent90MedianPercent": null,
-        "historicalPricePositionPercent": 105.45
+        "historicalPricePositionPercent": 81.82
       }
     },
     {
@@ -14964,7 +14974,7 @@
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 176,
         "lowest": {
@@ -14996,7 +15006,7 @@
         "recent90Median": 293500,
         "dataStartDate": "2020-01-18",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 175,
           "lowest": {
@@ -15028,7 +15038,7 @@
           "recent90Median": 293500,
           "dataStartDate": "2020-01-18"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 183,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15055,7 +15065,7 @@
         "articleConfirmDate": "2026.12.09"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 64,
         "lowest": {
@@ -15087,7 +15097,7 @@
         "recent90Median": 318000,
         "dataStartDate": "2020-02-07",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 64,
           "lowest": {
@@ -15119,7 +15129,7 @@
           "recent90Median": 318000,
           "dataStartDate": "2020-02-07"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 65,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15146,7 +15156,7 @@
         "articleConfirmDate": "2026.12.16"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 89,
         "lowest": {
@@ -15178,7 +15188,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 89,
           "lowest": {
@@ -15210,7 +15220,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 99,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15237,7 +15247,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 150,
         "lowest": {
@@ -15269,7 +15279,7 @@
         "recent90Median": 305000,
         "dataStartDate": "2020-01-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 149,
           "lowest": {
@@ -15301,7 +15311,7 @@
           "recent90Median": 305000,
           "dataStartDate": "2020-01-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 160,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15328,7 +15338,7 @@
         "articleConfirmDate": "2026.12.15"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 13,
         "lowest": {
@@ -15360,7 +15370,7 @@
         "recent90Median": 175500,
         "dataStartDate": "2020-06-26",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 13,
           "lowest": {
@@ -15392,7 +15402,7 @@
           "recent90Median": 175500,
           "dataStartDate": "2020-06-26"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 13,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15419,7 +15429,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 3,
         "lowest": {
@@ -15451,7 +15461,7 @@
         "recent90Median": null,
         "dataStartDate": "2025-03-10",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 3,
           "lowest": {
@@ -15483,7 +15493,7 @@
           "recent90Median": null,
           "dataStartDate": "2025-03-10"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 3,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15506,7 +15516,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": null,
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 88,
         "lowest": {
@@ -15538,7 +15548,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 88,
           "lowest": {
@@ -15570,7 +15580,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 98,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15587,11 +15597,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 260000,
-        "articleNumber": "2670726923",
-        "articleConfirmDate": "2026.12.28"
+        "articleNumber": "",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -15623,7 +15633,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -15655,7 +15665,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15679,10 +15689,10 @@
       "currentAskMinimum": {
         "dealPrice": 260000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.29"
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -15714,7 +15724,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -15746,7 +15756,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15769,7 +15779,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": null,
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 89,
         "lowest": {
@@ -15801,7 +15811,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 89,
           "lowest": {
@@ -15833,7 +15843,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 99,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -15848,9 +15858,13 @@
       "exclusiveArea": 84.93,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
-      "currentAskMinimum": null,
+      "currentAskMinimum": {
+        "dealPrice": 475000,
+        "articleNumber": "2670893884",
+        "articleConfirmDate": "2026.12.29"
+      },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 85,
         "lowest": {
@@ -15882,7 +15896,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 85,
           "lowest": {
@@ -15914,12 +15928,18 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 95,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
-      "comparison": null
+      "comparison": {
+        "actualLowVsAskPercent": -35.79,
+        "actualHighVsAskPercent": 51.58,
+        "currentAskDiscountToRecentPercent": -29,
+        "currentAskDiscountToRecent90MedianPercent": -14.03,
+        "historicalPricePositionPercent": 40.96
+      }
     },
     {
       "complexNumber": 22746,
@@ -15930,12 +15950,12 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 305000,
+        "dealPrice": 300000,
         "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 533,
         "lowest": {
@@ -15967,7 +15987,7 @@
         "recent90Median": 335000,
         "dataStartDate": "2020-01-04",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 532,
           "lowest": {
@@ -15999,17 +16019,17 @@
           "recent90Median": 335500,
           "dataStartDate": "2020-01-04"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 544,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -47.54,
-        "actualHighVsAskPercent": 21.15,
-        "currentAskDiscountToRecentPercent": -3.17,
-        "currentAskDiscountToRecent90MedianPercent": -8.96,
-        "historicalPricePositionPercent": 69.21
+        "actualLowVsAskPercent": -46.67,
+        "actualHighVsAskPercent": 23.17,
+        "currentAskDiscountToRecentPercent": -4.76,
+        "currentAskDiscountToRecent90MedianPercent": -10.45,
+        "historicalPricePositionPercent": 66.83
       }
     },
     {
@@ -16022,11 +16042,11 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 370000,
-        "articleNumber": "2670422525",
-        "articleConfirmDate": "2026.12.26"
+        "articleNumber": "2670904006",
+        "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 58,
         "lowest": {
@@ -16058,7 +16078,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 56,
           "lowest": {
@@ -16090,7 +16110,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 59,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -16117,7 +16137,7 @@
         "articleConfirmDate": "2026.12.16"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 88,
         "lowest": {
@@ -16149,7 +16169,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 88,
           "lowest": {
@@ -16181,7 +16201,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 98,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -16208,7 +16228,7 @@
         "articleConfirmDate": "2026.12.21"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 88,
         "lowest": {
@@ -16240,7 +16260,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 88,
           "lowest": {
@@ -16272,7 +16292,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 98,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -16299,7 +16319,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 89,
         "lowest": {
@@ -16331,7 +16351,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 89,
           "lowest": {
@@ -16363,7 +16383,7 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 99,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -16390,7 +16410,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -16422,7 +16442,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -16454,7 +16474,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -16481,7 +16501,7 @@
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 5,
         "lowest": {
@@ -16513,7 +16533,7 @@
         "recent90Median": null,
         "dataStartDate": "2025-03-20",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 4,
           "lowest": {
@@ -16545,7 +16565,7 @@
           "recent90Median": null,
           "dataStartDate": "2025-07-09"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 6,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -16572,7 +16592,7 @@
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 6,
         "lowest": {
@@ -16604,7 +16624,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-06-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 6,
           "lowest": {
@@ -16636,7 +16656,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-06-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 6,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"

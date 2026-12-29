@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:03:44.006Z",
+  "generatedAt": "2026-12-29T20:03:52.117Z",
   "scope": "observed_candidates",
   "rows": [
     {
@@ -18,7 +18,7 @@
       "region": "마곡",
       "exclusiveArea": 84.95,
       "articleUrl": "https://fin.land.naver.com/articles/2668217869",
-      "collectedAt": "2026-12-28T19:50:22.174Z",
+      "collectedAt": "2026-12-29T19:50:21.435Z",
       "sourceText": "관심매물\n마곡엠밸리2단지 206동\n매매 17억변동\n하락내역 보기\n아파트114B㎡ (전용84.95B)중/13층남향\n\n\"\n전세안고, 막힘없는 햇살좋은집.\n\"\n\n집주인확인매물 2026.12.15\n제일풍경채단지내(031-318-4888)공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "전세안고",
@@ -37,7 +37,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 8,
         "lowest": {
@@ -69,7 +69,7 @@
         "recent90Median": 157500,
         "dataStartDate": "2020-01-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 7,
           "lowest": {
@@ -101,7 +101,7 @@
           "recent90Median": 157500,
           "dataStartDate": "2020-01-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 8,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -132,7 +132,7 @@
       "region": "마곡",
       "exclusiveArea": 84.65,
       "articleUrl": "https://fin.land.naver.com/articles/2670674471",
-      "collectedAt": "2026-12-28T19:51:41.110Z",
+      "collectedAt": "2026-12-29T19:51:41.671Z",
       "sourceText": "관심매물\n마곡엠밸리9단지 901동\n매매 20억\n아파트117D㎡ (전용84.65D)고/14층남서향\n\n\"\n세안고, 27년 9월, 융자무, 산책로뷰, 깔끔하고 조용한 동, 공항초\n\"\n\n집주인확인매물 2026.12.28\n마곡9단지부동산공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "세안고",
@@ -145,13 +145,13 @@
       "comparisonFloorInfo": "중/16층",
       "comparisonTenantStatus": "미확인",
       "discountToComparisonPercent": 16.28,
-      "previousDealPrice": null,
-      "priceChange": null,
+      "previousDealPrice": 200000,
+      "priceChange": 0,
       "recentTransactionDiscountPercent": 12.99,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 16,
         "lowest": {
@@ -183,7 +183,7 @@
         "recent90Median": 177000,
         "dataStartDate": "2021-06-26",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 16,
           "lowest": {
@@ -215,7 +215,7 @@
           "recent90Median": 177000,
           "dataStartDate": "2021-06-26"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 17,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -246,7 +246,7 @@
       "region": "마곡",
       "exclusiveArea": 84.98,
       "articleUrl": "https://fin.land.naver.com/articles/2667223626",
-      "collectedAt": "2026-12-28T19:52:21.600Z",
+      "collectedAt": "2026-12-29T19:52:22.226Z",
       "sourceText": "관심매물\n마곡13단지힐스테이트마스터 1317동\n매매 17억 8,000\n아파트115B㎡ (전용84.98B)저/16층남향\n\n\"\n세안고 매매 풀시스템에어컨설치 편리하고 전망트인 수납좋은구조 깨끗한집\n\"\n\n집주인확인매물 2026.12.10\n13단지내현대(2663-6600)공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "세안고",
@@ -261,13 +261,13 @@
       "discountToComparisonPercent": 2.3,
       "previousDealPrice": 178000,
       "priceChange": 0,
-      "recentTransactionDiscountPercent": -1.11,
+      "recentTransactionDiscountPercent": 2.01,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
-        "validCount": 227,
+        "validCount": 228,
         "lowest": {
           "dealAmount": 98200,
           "contractDate": "2021-06-26",
@@ -285,21 +285,21 @@
           "aptSeq": "11500-7596"
         },
         "latest": {
-          "dealAmount": 180000,
-          "contractDate": "2026-11-26",
-          "floor": 13,
+          "dealAmount": 174500,
+          "contractDate": "2026-12-12",
+          "floor": 4,
           "directTrade": false,
-          "exclusiveArea": 84.9805,
+          "exclusiveArea": 84.9881,
           "aptSeq": "11500-7596"
         },
-        "recent30Count": 0,
-        "recent90Count": 6,
-        "recent90Median": 176500,
+        "recent30Count": 1,
+        "recent90Count": 7,
+        "recent90Median": 174500,
         "dataStartDate": "2020-01-06",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
-          "validCount": 224,
+          "validCount": 225,
           "lowest": {
             "dealAmount": 98200,
             "contractDate": "2021-06-26",
@@ -317,31 +317,31 @@
             "aptSeq": "11500-7596"
           },
           "latest": {
-            "dealAmount": 180000,
-            "contractDate": "2026-11-26",
-            "floor": 13,
+            "dealAmount": 174500,
+            "contractDate": "2026-12-12",
+            "floor": 4,
             "directTrade": false,
-            "exclusiveArea": 84.9805,
+            "exclusiveArea": 84.9881,
             "aptSeq": "11500-7596"
           },
-          "recent30Count": 0,
-          "recent90Count": 5,
-          "recent90Median": 180000,
+          "recent30Count": 1,
+          "recent90Count": 6,
+          "recent90Median": 177250,
           "dataStartDate": "2020-01-06"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
-        "matchedTradeCount": 240,
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
+        "matchedTradeCount": 241,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "transactionComparison": {
         "actualLowVsAskPercent": -44.83,
         "actualHighVsAskPercent": 6.74,
-        "currentAskDiscountToRecentPercent": -1.11,
-        "currentAskDiscountToRecent90MedianPercent": 0.85,
+        "currentAskDiscountToRecentPercent": 2.01,
+        "currentAskDiscountToRecent90MedianPercent": 2.01,
         "historicalPricePositionPercent": 86.93
       },
-      "recent90DayMedianDiscountPercent": 0.85,
+      "recent90DayMedianDiscountPercent": 2.01,
       "historicalPricePositionPercent": 86.93
     },
     {
@@ -360,7 +360,7 @@
       "region": "마곡",
       "exclusiveArea": 84.92,
       "articleUrl": "https://fin.land.naver.com/articles/2669418203",
-      "collectedAt": "2026-12-28T19:52:54.559Z",
+      "collectedAt": "2026-12-29T19:52:55.642Z",
       "sourceText": "관심매물\n이미지\n6\n개\n마곡힐스테이트 107동\n매매 18억\n아파트113B㎡ (전용84.92B)중/15층남향\n\n\"\nSun. 최신 특 올인테리어 너무 이쁜집. 햇살좋은 남향 판상형. 세안고\n\"\n\n집주인확인매물 2026.12.21\n마곡태양공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "세안고",
@@ -379,7 +379,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 52,
         "lowest": {
@@ -411,7 +411,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-08",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 51,
           "lowest": {
@@ -443,7 +443,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-08"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 55,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -474,7 +474,7 @@
       "region": "마곡",
       "exclusiveArea": 84.98,
       "articleUrl": "https://fin.land.naver.com/articles/2668116933",
-      "collectedAt": "2026-12-28T19:52:54.559Z",
+      "collectedAt": "2026-12-29T19:52:55.642Z",
       "sourceText": "관심매물\n마곡힐스테이트 102동\n매매 16억 7,000\n아파트114A㎡ (전용84.98A)중/15층남서향\n\n\"\n세안고 투자 강추 9호선 신방화 초역세권 공항초 수납공간 충분\n\"\n\n집주인확인매물 2026.12.15\n마곡행복공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "세안고",
@@ -493,7 +493,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 47,
         "lowest": {
@@ -525,7 +525,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-04-03",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 45,
           "lowest": {
@@ -557,7 +557,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-04-03"
         },
-        "lastSyncedAt": "2026-12-28T20:03:45.653Z",
+        "lastSyncedAt": "2026-12-29T20:03:53.798Z",
         "matchedTradeCount": 51,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -575,6 +575,120 @@
     {
       "complexName": "목동신시가지1단지",
       "complexNumber": 652,
+      "supplySpace": 112,
+      "supplySpaceName": "112F㎡",
+      "articleNumber": "2670744152",
+      "dealPrice": 290000,
+      "dongName": "123동",
+      "floorInfo": "13/15층",
+      "articleConfirmDate": "2026.12.29",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "35 새로나옴, 조합원승계가, 세안고, 3BAY구조, 채광굿,구올수리",
+      "realtorCount": 1,
+      "region": "목동",
+      "exclusiveArea": 88.5,
+      "articleUrl": "https://fin.land.naver.com/articles/2670744152",
+      "collectedAt": "2026-12-29T19:53:09.233Z",
+      "sourceText": "관심매물\n목동신시가지1단지 123동\n매매 29억\n재건축112F㎡ (전용88.5F)13/15층남서향\n\n\"\n35 새로나옴, 조합원승계가, 세안고, 3BAY구조, 채광굿,구올수리\n\"\n\n확인매물 2026.12.29\n우리공인중개사사무소\n부동산뱅크\n매물 보러가기",
+      "classification": "확정 표현",
+      "matchedKeyword": "세안고",
+      "originalDescription": "35 새로나옴, 조합원승계가, 세안고, 3BAY구조, 채광굿,구올수리",
+      "deposit": null,
+      "leaseExpiry": null,
+      "requiredCapital": null,
+      "comparisonDealPrice": 285000,
+      "comparisonDongName": "119동",
+      "comparisonFloorInfo": "11/15층",
+      "comparisonTenantStatus": "미확인",
+      "discountToComparisonPercent": 1.75,
+      "previousDealPrice": null,
+      "priceChange": null,
+      "recentTransactionDiscountPercent": 28.89,
+      "landTransactionPermission": "별도 확인 필요",
+      "ownerOccupancyDeferral": "별도 확인 필요",
+      "transaction": {
+        "cutoff": "2026-12-29",
+        "excludeDirect": false,
+        "validCount": 9,
+        "lowest": {
+          "dealAmount": 155000,
+          "contractDate": "2020-06-06",
+          "floor": 3,
+          "directTrade": false,
+          "exclusiveArea": 88.5,
+          "aptSeq": "11470-17"
+        },
+        "highest": {
+          "dealAmount": 225000,
+          "contractDate": "2025-03-31",
+          "floor": 10,
+          "directTrade": false,
+          "exclusiveArea": 88.5,
+          "aptSeq": "11470-17"
+        },
+        "latest": {
+          "dealAmount": 225000,
+          "contractDate": "2025-03-31",
+          "floor": 10,
+          "directTrade": false,
+          "exclusiveArea": 88.5,
+          "aptSeq": "11470-17"
+        },
+        "recent30Count": 0,
+        "recent90Count": 0,
+        "recent90Median": null,
+        "dataStartDate": "2020-03-31",
+        "excludingDirect": {
+          "cutoff": "2026-12-29",
+          "excludeDirect": true,
+          "validCount": 9,
+          "lowest": {
+            "dealAmount": 155000,
+            "contractDate": "2020-06-06",
+            "floor": 3,
+            "directTrade": false,
+            "exclusiveArea": 88.5,
+            "aptSeq": "11470-17"
+          },
+          "highest": {
+            "dealAmount": 225000,
+            "contractDate": "2025-03-31",
+            "floor": 10,
+            "directTrade": false,
+            "exclusiveArea": 88.5,
+            "aptSeq": "11470-17"
+          },
+          "latest": {
+            "dealAmount": 225000,
+            "contractDate": "2025-03-31",
+            "floor": 10,
+            "directTrade": false,
+            "exclusiveArea": 88.5,
+            "aptSeq": "11470-17"
+          },
+          "recent30Count": 0,
+          "recent90Count": 0,
+          "recent90Median": null,
+          "dataStartDate": "2020-03-31"
+        },
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
+        "matchedTradeCount": 9,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -46.55,
+        "actualHighVsAskPercent": -22.41,
+        "currentAskDiscountToRecentPercent": 28.89,
+        "currentAskDiscountToRecent90MedianPercent": null,
+        "historicalPricePositionPercent": 192.86
+      },
+      "recent90DayMedianDiscountPercent": null,
+      "historicalPricePositionPercent": 192.86
+    },
+    {
+      "complexName": "목동신시가지1단지",
+      "complexNumber": 652,
       "supplySpace": 118,
       "supplySpaceName": "118B㎡",
       "articleNumber": "2665083224",
@@ -588,7 +702,7 @@
       "region": "목동",
       "exclusiveArea": 96.9,
       "articleUrl": "https://fin.land.naver.com/articles/2665083224",
-      "collectedAt": "2026-12-28T19:53:08.375Z",
+      "collectedAt": "2026-12-29T19:53:09.233Z",
       "sourceText": "관심매물\n목동신시가지1단지 105동\n매매 28억 5,000\n재건축118B㎡ (전용96.9B)1/5층남서향\n\n\"\n35 지분26.71,조합원지위승계,로얄동,올수리, 세안고, 학군우수\n\"\n\n확인매물 2026.12.01\n우리공인중개사사무소\n부동산뱅크\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "세안고",
@@ -607,7 +721,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 4,
         "lowest": {
@@ -639,7 +753,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-08",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 4,
           "lowest": {
@@ -671,7 +785,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-08"
         },
-        "lastSyncedAt": "2026-12-28T20:03:46.755Z",
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
         "matchedTradeCount": 4,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -685,6 +799,120 @@
       },
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": 107.14
+    },
+    {
+      "complexName": "목동신시가지14단지",
+      "complexNumber": 669,
+      "supplySpace": 129,
+      "supplySpaceName": "129A㎡",
+      "articleNumber": "2670721023",
+      "dealPrice": 290000,
+      "dongName": "1410동",
+      "floorInfo": "9/15층",
+      "articleConfirmDate": "2026.12.28",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "38A 지분26.29 전세안고 28년 2월입주방4화2확장올수리",
+      "realtorCount": 1,
+      "region": "목동",
+      "exclusiveArea": 108.28,
+      "articleUrl": "https://fin.land.naver.com/articles/2670721023",
+      "collectedAt": "2026-12-29T19:55:48.784Z",
+      "sourceText": "관심매물\n목동신시가지14단지 1410동\n매매 29억\n재건축129A㎡ (전용108.28A)9/15층남서향\n\n\"\n38A 지분26.29 전세안고 28년 2월입주방4화2확장올수리\n\"\n\n확인매물 2026.12.28\n부동산랜드공인중개사사무소\n부동산뱅크\n매물 보러가기",
+      "classification": "확정 표현",
+      "matchedKeyword": "전세안고",
+      "originalDescription": "38A 지분26.29 전세안고 28년 2월입주방4화2확장올수리",
+      "deposit": null,
+      "leaseExpiry": null,
+      "requiredCapital": null,
+      "comparisonDealPrice": 265000,
+      "comparisonDongName": "1419동",
+      "comparisonFloorInfo": "10/15층",
+      "comparisonTenantStatus": "미확인",
+      "discountToComparisonPercent": 9.43,
+      "previousDealPrice": null,
+      "priceChange": null,
+      "recentTransactionDiscountPercent": 10.27,
+      "landTransactionPermission": "별도 확인 필요",
+      "ownerOccupancyDeferral": "별도 확인 필요",
+      "transaction": {
+        "cutoff": "2026-12-29",
+        "excludeDirect": false,
+        "validCount": 75,
+        "lowest": {
+          "dealAmount": 123000,
+          "contractDate": "2022-12-21",
+          "floor": 14,
+          "directTrade": true,
+          "exclusiveArea": 108.28,
+          "aptSeq": "11470-123"
+        },
+        "highest": {
+          "dealAmount": 283000,
+          "contractDate": "2026-01-26",
+          "floor": 12,
+          "directTrade": false,
+          "exclusiveArea": 108.28,
+          "aptSeq": "11470-123"
+        },
+        "latest": {
+          "dealAmount": 263000,
+          "contractDate": "2026-11-18",
+          "floor": 6,
+          "directTrade": false,
+          "exclusiveArea": 108.28,
+          "aptSeq": "11470-123"
+        },
+        "recent30Count": 0,
+        "recent90Count": 2,
+        "recent90Median": 263500,
+        "dataStartDate": "2020-03-11",
+        "excludingDirect": {
+          "cutoff": "2026-12-29",
+          "excludeDirect": true,
+          "validCount": 72,
+          "lowest": {
+            "dealAmount": 150500,
+            "contractDate": "2020-06-16",
+            "floor": 7,
+            "directTrade": false,
+            "exclusiveArea": 108.28,
+            "aptSeq": "11470-123"
+          },
+          "highest": {
+            "dealAmount": 283000,
+            "contractDate": "2026-01-26",
+            "floor": 12,
+            "directTrade": false,
+            "exclusiveArea": 108.28,
+            "aptSeq": "11470-123"
+          },
+          "latest": {
+            "dealAmount": 263000,
+            "contractDate": "2026-11-18",
+            "floor": 6,
+            "directTrade": false,
+            "exclusiveArea": 108.28,
+            "aptSeq": "11470-123"
+          },
+          "recent30Count": 0,
+          "recent90Count": 2,
+          "recent90Median": 263500,
+          "dataStartDate": "2020-03-11"
+        },
+        "lastSyncedAt": "2026-12-29T20:03:54.896Z",
+        "matchedTradeCount": 77,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -57.59,
+        "actualHighVsAskPercent": -2.41,
+        "currentAskDiscountToRecentPercent": 10.27,
+        "currentAskDiscountToRecent90MedianPercent": 10.06,
+        "historicalPricePositionPercent": 104.38
+      },
+      "recent90DayMedianDiscountPercent": 10.06,
+      "historicalPricePositionPercent": 104.38
     },
     {
       "complexName": "은마아파트",
@@ -702,7 +930,7 @@
       "region": "강남",
       "exclusiveArea": 84.43,
       "articleUrl": "https://fin.land.naver.com/articles/2669482975",
-      "collectedAt": "2026-12-28T19:56:01.605Z",
+      "collectedAt": "2026-12-29T19:56:02.991Z",
       "sourceText": "관심매물\n은마 28동\n매매 30억 1,900변동\n하락내역 보기\n재건축115㎡ (전용84.43)저/14층남향\n\n\"\n전세안고가능한 매매도있음,근저당10억가능한 매매도있음\n\"\n\n확인매물 2026.12.21\n단지내.리치공인중개사사무소\n부동산포스\n매물 보러가기",
       "classification": "선택 가능 또는 협의",
       "matchedKeyword": "전세안고",
@@ -721,7 +949,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 206,
         "lowest": {
@@ -753,7 +981,7 @@
         "recent90Median": 343000,
         "dataStartDate": "2020-01-14",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 202,
           "lowest": {
@@ -785,7 +1013,7 @@
           "recent90Median": 343000,
           "dataStartDate": "2020-01-14"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 215,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -816,7 +1044,7 @@
       "region": "강남",
       "exclusiveArea": 84.43,
       "articleUrl": "https://fin.land.naver.com/articles/2668835544",
-      "collectedAt": "2026-12-28T19:56:01.605Z",
+      "collectedAt": "2026-12-29T19:56:02.991Z",
       "sourceText": "관심매물\n은마 27동\n매매 30억 3,000변동\n하락내역 보기\n재건축115㎡ (전용84.43)저/14층남동향\n\n\"\n전세 승계 가능 급매물, 무주택 실수요자 추천 매물 안전한 조합원승계\n\"\n\n확인매물 2026.12.18\n엘리트공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "선택 가능 또는 협의",
       "matchedKeyword": "전세 승계",
@@ -829,13 +1057,13 @@
       "comparisonFloorInfo": "저/14층",
       "comparisonTenantStatus": "미확인",
       "discountToComparisonPercent": 0.36,
-      "previousDealPrice": null,
-      "priceChange": null,
+      "previousDealPrice": 303000,
+      "priceChange": 0,
       "recentTransactionDiscountPercent": -8.73,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 206,
         "lowest": {
@@ -867,7 +1095,7 @@
         "recent90Median": 343000,
         "dataStartDate": "2020-01-14",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 202,
           "lowest": {
@@ -899,7 +1127,7 @@
           "recent90Median": 343000,
           "dataStartDate": "2020-01-14"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 215,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -930,7 +1158,7 @@
       "region": "강남",
       "exclusiveArea": 84.43,
       "articleUrl": "https://fin.land.naver.com/articles/2670719413",
-      "collectedAt": "2026-12-28T19:56:01.605Z",
+      "collectedAt": "2026-12-29T19:56:02.991Z",
       "sourceText": "관심매물\n은마 25동\n매매 30억 5,000\n재건축115㎡ (전용84.43)저/14층남향\n\n\"\n34急賣物 전세끼고매매 무주택자매수 단지내삼일공인02 563 3331\n\"\n\n확인매물 2026.12.28\n삼일공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "전세끼고",
@@ -943,13 +1171,13 @@
       "comparisonFloorInfo": "저/14층",
       "comparisonTenantStatus": "미확인",
       "discountToComparisonPercent": 1.03,
-      "previousDealPrice": null,
-      "priceChange": null,
+      "previousDealPrice": 305000,
+      "priceChange": 0,
       "recentTransactionDiscountPercent": -8.13,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 206,
         "lowest": {
@@ -981,7 +1209,7 @@
         "recent90Median": 343000,
         "dataStartDate": "2020-01-14",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 202,
           "lowest": {
@@ -1013,7 +1241,7 @@
           "recent90Median": 343000,
           "dataStartDate": "2020-01-14"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 215,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1044,7 +1272,7 @@
       "region": "강남",
       "exclusiveArea": 84.92,
       "articleUrl": "https://fin.land.naver.com/articles/2669698348/out-link-bridge?cpId=asil",
-      "collectedAt": "2026-12-28T19:56:14.130Z",
+      "collectedAt": "2026-12-29T19:56:15.447Z",
       "sourceText": "관심매물\n도곡렉슬 206동\n매매 36억\n아파트110B㎡ (전용84.92B)저/23층남향\n\n\"\n33급매 주인직 올확장 전세안고매수\n\"\n\n확인매물 2026.12.22\n동부스타공인중개사사무소\n아실\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "전세안고",
@@ -1063,7 +1291,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 30,
         "lowest": {
@@ -1095,7 +1323,7 @@
         "recent90Median": 355500,
         "dataStartDate": "2020-03-08",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 29,
           "lowest": {
@@ -1127,7 +1355,7 @@
           "recent90Median": 355500,
           "dataStartDate": "2020-03-08"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 31,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1158,7 +1386,7 @@
       "region": "강남",
       "exclusiveArea": 84.99,
       "articleUrl": "https://fin.land.naver.com/articles/2669795035",
-      "collectedAt": "2026-12-28T19:57:01.566Z",
+      "collectedAt": "2026-12-29T19:57:03.653Z",
       "sourceText": "관심매물\n래미안대치팰리스 105동\n매매 40억\n아파트111C㎡ (전용84.99C)고/22층남향\n\n\"\n34 판상형 급매 세안고 추천매물\n\"\n\n확인매물 2026.12.23\n선경(562-7070)부동산중개사무소\n매경부동산\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "세안고",
@@ -1177,7 +1405,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 58,
         "lowest": {
@@ -1209,7 +1437,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-05-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 56,
           "lowest": {
@@ -1241,7 +1469,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-05-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 59,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1255,120 +1483,6 @@
       },
       "recent90DayMedianDiscountPercent": null,
       "historicalPricePositionPercent": 66.67
-    },
-    {
-      "complexName": "래미안대치팰리스",
-      "complexNumber": 180280,
-      "supplySpace": 113,
-      "supplySpaceName": "113A㎡",
-      "articleNumber": "2670593196",
-      "dealPrice": 380000,
-      "dongName": "106동",
-      "floorInfo": "중/35층",
-      "articleConfirmDate": "2026.12.28",
-      "exposureStartDate": "",
-      "articleFeatureDescription": "34 세안고 로얄동 남향",
-      "realtorCount": 1,
-      "region": "강남",
-      "exclusiveArea": 84.97,
-      "articleUrl": "https://fin.land.naver.com/articles/2670593196",
-      "collectedAt": "2026-12-28T19:57:01.566Z",
-      "sourceText": "관심매물\n이미지\n2\n개\n래미안대치팰리스 106동\n매매 38억\n아파트113A㎡ (전용84.97A)중/35층남향\n\n\"\n34 세안고 로얄동 남향\n\"\n\n확인매물 2026.12.28\n래미안현대공인중개사사무소\n매경부동산\n매물 보러가기",
-      "classification": "확정 표현",
-      "matchedKeyword": "세안고",
-      "originalDescription": "34 세안고 로얄동 남향",
-      "deposit": null,
-      "leaseExpiry": null,
-      "requiredCapital": null,
-      "comparisonDealPrice": 370000,
-      "comparisonDongName": "107동",
-      "comparisonFloorInfo": "고/30층",
-      "comparisonTenantStatus": "미확인",
-      "discountToComparisonPercent": 2.7,
-      "previousDealPrice": null,
-      "priceChange": null,
-      "recentTransactionDiscountPercent": -13.64,
-      "landTransactionPermission": "별도 확인 필요",
-      "ownerOccupancyDeferral": "별도 확인 필요",
-      "transaction": {
-        "cutoff": "2026-12-28",
-        "excludeDirect": false,
-        "validCount": 58,
-        "lowest": {
-          "dealAmount": 250000,
-          "contractDate": "2025-10-14",
-          "floor": 19,
-          "directTrade": true,
-          "exclusiveArea": 84.97,
-          "aptSeq": "11680-4394"
-        },
-        "highest": {
-          "dealAmount": 475000,
-          "contractDate": "2025-11-06",
-          "floor": 21,
-          "directTrade": false,
-          "exclusiveArea": 84.97,
-          "aptSeq": "11680-4394"
-        },
-        "latest": {
-          "dealAmount": 440000,
-          "contractDate": "2026-06-03",
-          "floor": 15,
-          "directTrade": false,
-          "exclusiveArea": 84.97,
-          "aptSeq": "11680-4394"
-        },
-        "recent30Count": 0,
-        "recent90Count": 0,
-        "recent90Median": null,
-        "dataStartDate": "2020-05-11",
-        "excludingDirect": {
-          "cutoff": "2026-12-28",
-          "excludeDirect": true,
-          "validCount": 56,
-          "lowest": {
-            "dealAmount": 282000,
-            "contractDate": "2023-02-14",
-            "floor": 18,
-            "directTrade": false,
-            "exclusiveArea": 84.97,
-            "aptSeq": "11680-4394"
-          },
-          "highest": {
-            "dealAmount": 475000,
-            "contractDate": "2025-11-06",
-            "floor": 21,
-            "directTrade": false,
-            "exclusiveArea": 84.97,
-            "aptSeq": "11680-4394"
-          },
-          "latest": {
-            "dealAmount": 440000,
-            "contractDate": "2026-06-03",
-            "floor": 15,
-            "directTrade": false,
-            "exclusiveArea": 84.97,
-            "aptSeq": "11680-4394"
-          },
-          "recent30Count": 0,
-          "recent90Count": 0,
-          "recent90Median": null,
-          "dataStartDate": "2020-05-11"
-        },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
-        "matchedTradeCount": 59,
-        "mappingStatus": "APPROVED",
-        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
-      },
-      "transactionComparison": {
-        "actualLowVsAskPercent": -34.21,
-        "actualHighVsAskPercent": 25,
-        "currentAskDiscountToRecentPercent": -13.64,
-        "currentAskDiscountToRecent90MedianPercent": null,
-        "historicalPricePositionPercent": 57.78
-      },
-      "recent90DayMedianDiscountPercent": null,
-      "historicalPricePositionPercent": 57.78
     },
     {
       "complexName": "대치아이파크",
@@ -1386,7 +1500,7 @@
       "region": "강남",
       "exclusiveArea": 84.93,
       "articleUrl": "https://fin.land.naver.com/articles/2664778058",
-      "collectedAt": "2026-12-28T19:58:41.955Z",
+      "collectedAt": "2026-12-29T19:58:44.540Z",
       "sourceText": "관심매물\n대치아이파크 108동\n매매 40억\n아파트107C㎡ (전용84.93C)고/25층남향\n\n\"\n햇살 좋고 밝은 집. 정문 상가동 이용 편리. R동 R층 전세 안고 매매\n\"\n\n확인매물 2026.11.30\n삼정포레스트공인중개사사무소\n부동산써브\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "전세 안고",
@@ -1405,7 +1519,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 36,
         "lowest": {
@@ -1437,7 +1551,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 35,
           "lowest": {
@@ -1469,7 +1583,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 36,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1500,7 +1614,7 @@
       "region": "강남",
       "exclusiveArea": 84.95,
       "articleUrl": "https://fin.land.naver.com/articles/2670642650",
-      "collectedAt": "2026-12-28T19:58:41.955Z",
+      "collectedAt": "2026-12-29T19:58:44.540Z",
       "sourceText": "관심매물\n대치아이파크 109동\n매매 36억\n아파트108A㎡ (전용84.95A)고/24층남서향\n\n\"\n주인의뢰 확장 학원가출입편리 세안고 무주택자 매수가능\n\"\n\n확인매물 2026.12.28\n참공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "선택 가능 또는 협의",
       "matchedKeyword": "세안고",
@@ -1513,13 +1627,13 @@
       "comparisonFloorInfo": "중/24층",
       "comparisonTenantStatus": "미확인",
       "discountToComparisonPercent": -2.7,
-      "previousDealPrice": null,
-      "priceChange": null,
+      "previousDealPrice": 360000,
+      "priceChange": 0,
       "recentTransactionDiscountPercent": 0,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 36,
         "lowest": {
@@ -1551,7 +1665,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 35,
           "lowest": {
@@ -1583,7 +1697,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 36,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1614,7 +1728,7 @@
       "region": "강남",
       "exclusiveArea": 84.95,
       "articleUrl": "https://fin.land.naver.com/articles/2666039287",
-      "collectedAt": "2026-12-28T19:58:41.955Z",
+      "collectedAt": "2026-12-29T19:58:44.540Z",
       "sourceText": "관심매물\n대치아이파크 109동\n매매 37억\n아파트108A㎡ (전용84.95A)중/24층남서향\n\n\"\n32. 세안고 매매가능합니다.\n\"\n\n확인매물 2026.12.04\n골드공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "선택 가능 또는 협의",
       "matchedKeyword": "세안고",
@@ -1633,7 +1747,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 36,
         "lowest": {
@@ -1665,7 +1779,7 @@
         "recent90Median": null,
         "dataStartDate": "2020-01-11",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 35,
           "lowest": {
@@ -1697,7 +1811,7 @@
           "recent90Median": null,
           "dataStartDate": "2020-01-11"
         },
-        "lastSyncedAt": "2026-12-28T20:03:47.847Z",
+        "lastSyncedAt": "2026-12-29T20:03:56.009Z",
         "matchedTradeCount": 36,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1717,37 +1831,37 @@
       "complexNumber": 142155,
       "supplySpace": 112,
       "supplySpaceName": "112K㎡",
-      "articleNumber": "2667779475",
-      "dealPrice": 469600,
-      "dongName": "112동",
-      "floorInfo": "중/33층",
-      "articleConfirmDate": "2026.12.14",
+      "articleNumber": "2670813872",
+      "dealPrice": 460000,
+      "dongName": "115동",
+      "floorInfo": "저/34층",
+      "articleConfirmDate": "2026.12.29",
       "exposureStartDate": "",
-      "articleFeatureDescription": "근저당가능한 매매도있음,세안고가능한 매매도있음",
+      "articleFeatureDescription": "34 트인뷰 세안고 풀옵션 관리 최상",
       "realtorCount": 1,
       "region": "서초",
       "exclusiveArea": 84.95,
-      "articleUrl": "https://fin.land.naver.com/articles/2667779475",
-      "collectedAt": "2026-12-28T19:59:29.624Z",
-      "sourceText": "관심매물\n래미안원베일리 112동\n매매 46억 9,600변동\n하락내역 보기\n아파트112K㎡ (전용84.95K)중/33층남향\n\n\"\n근저당가능한 매매도있음,세안고가능한 매매도있음\n\"\n\n확인매물 2026.12.14\n단지내.모두공인중개사사무소\n부동산포스\n매물 보러가기",
-      "classification": "선택 가능 또는 협의",
+      "articleUrl": "https://fin.land.naver.com/articles/2670813872",
+      "collectedAt": "2026-12-29T19:59:31.766Z",
+      "sourceText": "관심매물\n래미안원베일리 115동\n매매 46억\n아파트112K㎡ (전용84.95K)저/34층남동향\n\n\"\n34 트인뷰 세안고 풀옵션 관리 최상\n\"\n\n확인매물 2026.12.29\n반포더드림공인중개사사무소\n부동산뱅크\n매물 보러가기",
+      "classification": "확정 표현",
       "matchedKeyword": "세안고",
-      "originalDescription": "근저당가능한 매매도있음,세안고가능한 매매도있음",
+      "originalDescription": "34 트인뷰 세안고 풀옵션 관리 최상",
       "deposit": null,
       "leaseExpiry": null,
       "requiredCapital": null,
-      "comparisonDealPrice": 473500,
-      "comparisonDongName": "115동",
-      "comparisonFloorInfo": "저/34층",
+      "comparisonDealPrice": 469600,
+      "comparisonDongName": "112동",
+      "comparisonFloorInfo": "중/33층",
       "comparisonTenantStatus": "미확인",
-      "discountToComparisonPercent": -0.82,
-      "previousDealPrice": 470000,
-      "priceChange": -400,
-      "recentTransactionDiscountPercent": -29.81,
+      "discountToComparisonPercent": -2.04,
+      "previousDealPrice": null,
+      "priceChange": null,
+      "recentTransactionDiscountPercent": -31.24,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 89,
         "lowest": {
@@ -1779,7 +1893,7 @@
         "recent90Median": 552500,
         "dataStartDate": "2023-04-01",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 89,
           "lowest": {
@@ -1811,7 +1925,121 @@
           "recent90Median": 552500,
           "dataStartDate": "2023-04-01"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
+        "matchedTradeCount": 99,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -33.7,
+        "actualHighVsAskPercent": 56.52,
+        "currentAskDiscountToRecentPercent": -31.24,
+        "currentAskDiscountToRecent90MedianPercent": -16.74,
+        "historicalPricePositionPercent": 37.35
+      },
+      "recent90DayMedianDiscountPercent": -16.74,
+      "historicalPricePositionPercent": 37.35
+    },
+    {
+      "complexName": "래미안원베일리",
+      "complexNumber": 142155,
+      "supplySpace": 112,
+      "supplySpaceName": "112K㎡",
+      "articleNumber": "2667779475",
+      "dealPrice": 469600,
+      "dongName": "112동",
+      "floorInfo": "중/33층",
+      "articleConfirmDate": "2026.12.14",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "근저당가능한 매매도있음,세안고가능한 매매도있음",
+      "realtorCount": 1,
+      "region": "서초",
+      "exclusiveArea": 84.95,
+      "articleUrl": "https://fin.land.naver.com/articles/2667779475",
+      "collectedAt": "2026-12-29T19:59:31.766Z",
+      "sourceText": "관심매물\n래미안원베일리 112동\n매매 46억 9,600변동\n하락내역 보기\n아파트112K㎡ (전용84.95K)중/33층남향\n\n\"\n근저당가능한 매매도있음,세안고가능한 매매도있음\n\"\n\n확인매물 2026.12.14\n단지내.모두공인중개사사무소\n부동산포스\n매물 보러가기",
+      "classification": "선택 가능 또는 협의",
+      "matchedKeyword": "세안고",
+      "originalDescription": "근저당가능한 매매도있음,세안고가능한 매매도있음",
+      "deposit": null,
+      "leaseExpiry": null,
+      "requiredCapital": null,
+      "comparisonDealPrice": 460000,
+      "comparisonDongName": "115동",
+      "comparisonFloorInfo": "저/34층",
+      "comparisonTenantStatus": "미확인",
+      "discountToComparisonPercent": 2.09,
+      "previousDealPrice": 469600,
+      "priceChange": 0,
+      "recentTransactionDiscountPercent": -29.81,
+      "landTransactionPermission": "별도 확인 필요",
+      "ownerOccupancyDeferral": "별도 확인 필요",
+      "transaction": {
+        "cutoff": "2026-12-29",
+        "excludeDirect": false,
+        "validCount": 89,
+        "lowest": {
+          "dealAmount": 305000,
+          "contractDate": "2023-04-01",
+          "floor": 2,
+          "directTrade": false,
+          "exclusiveArea": 84.97,
+          "aptSeq": "11650-5126"
+        },
+        "highest": {
+          "dealAmount": 720000,
+          "contractDate": "2025-06-27",
+          "floor": 12,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11650-5126"
+        },
+        "latest": {
+          "dealAmount": 669000,
+          "contractDate": "2026-11-24",
+          "floor": 9,
+          "directTrade": false,
+          "exclusiveArea": 84.98,
+          "aptSeq": "11650-5126"
+        },
+        "recent30Count": 0,
+        "recent90Count": 6,
+        "recent90Median": 552500,
+        "dataStartDate": "2023-04-01",
+        "excludingDirect": {
+          "cutoff": "2026-12-29",
+          "excludeDirect": true,
+          "validCount": 89,
+          "lowest": {
+            "dealAmount": 305000,
+            "contractDate": "2023-04-01",
+            "floor": 2,
+            "directTrade": false,
+            "exclusiveArea": 84.97,
+            "aptSeq": "11650-5126"
+          },
+          "highest": {
+            "dealAmount": 720000,
+            "contractDate": "2025-06-27",
+            "floor": 12,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11650-5126"
+          },
+          "latest": {
+            "dealAmount": 669000,
+            "contractDate": "2026-11-24",
+            "floor": 9,
+            "directTrade": false,
+            "exclusiveArea": 84.98,
+            "aptSeq": "11650-5126"
+          },
+          "recent30Count": 0,
+          "recent90Count": 6,
+          "recent90Median": 552500,
+          "dataStartDate": "2023-04-01"
+        },
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 99,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1831,19 +2059,19 @@
       "complexNumber": 107613,
       "supplySpace": 110,
       "supplySpaceName": "110E㎡",
-      "articleNumber": "2669819045",
+      "articleNumber": "2670827403",
       "dealPrice": 480000,
       "dongName": "102동",
       "floorInfo": "저/22층",
-      "articleConfirmDate": "2026.12.23",
+      "articleConfirmDate": "2026.12.29",
       "exposureStartDate": "",
       "articleFeatureDescription": "전세 안고 o 무주택 매수인 o 정원뷰",
       "realtorCount": 1,
       "region": "서초",
       "exclusiveArea": 84.98,
-      "articleUrl": "https://fin.land.naver.com/articles/2669819045",
-      "collectedAt": "2026-12-28T19:59:54.338Z",
-      "sourceText": "관심매물\n아크로리버파크 102동\n매매 48억\n아파트110E㎡ (전용84.98E)저/22층남서향\n\n\"\n전세 안고 o 무주택 매수인 o 정원뷰\n\"\n\n집주인확인매물 2026.12.23\n베스트 공인중개사\n매경부동산\n매물 보러가기",
+      "articleUrl": "https://fin.land.naver.com/articles/2670827403",
+      "collectedAt": "2026-12-29T19:59:56.197Z",
+      "sourceText": "관심매물\n아크로리버파크 102동\n매매 48억\n아파트110E㎡ (전용84.98E)저/22층남서향\n\n\"\n전세 안고 o 무주택 매수인 o 정원뷰\n\"\n\n집주인확인매물 2026.12.29\n베스트 공인중개사\n매경부동산\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "전세 안고",
       "originalDescription": "전세 안고 o 무주택 매수인 o 정원뷰",
@@ -1855,13 +2083,13 @@
       "comparisonFloorInfo": "중/22층",
       "comparisonTenantStatus": "미확인",
       "discountToComparisonPercent": 11.63,
-      "previousDealPrice": 480000,
-      "priceChange": 0,
+      "previousDealPrice": null,
+      "priceChange": null,
       "recentTransactionDiscountPercent": -11.44,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 158,
         "lowest": {
@@ -1893,7 +2121,7 @@
         "recent90Median": 542000,
         "dataStartDate": "2020-02-29",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 158,
           "lowest": {
@@ -1925,7 +2153,7 @@
           "recent90Median": 542000,
           "dataStartDate": "2020-02-29"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 168,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -1956,7 +2184,7 @@
       "region": "서초",
       "exclusiveArea": 84.93,
       "articleUrl": "https://fin.land.naver.com/articles/2668760505",
-      "collectedAt": "2026-12-28T20:00:08.858Z",
+      "collectedAt": "2026-12-29T20:00:11.731Z",
       "sourceText": "관심매물\n래미안퍼스티지 128동\n매매 41억 8,400변동\n하락내역 보기\n아파트113L1㎡ (전용84.93L1)중/31층남향\n\n\"\n근저당가능한 매매도있음,세안고가능한 매매도있음\n\"\n\n확인매물 2026.12.17\n단지내.리치공인중개사사무소\n부동산포스\n매물 보러가기",
       "classification": "선택 가능 또는 협의",
       "matchedKeyword": "세안고",
@@ -1964,18 +2192,18 @@
       "deposit": null,
       "leaseExpiry": null,
       "requiredCapital": null,
-      "comparisonDealPrice": 415000,
+      "comparisonDealPrice": 412000,
       "comparisonDongName": "128동",
       "comparisonFloorInfo": "고/31층",
       "comparisonTenantStatus": "미확인",
-      "discountToComparisonPercent": 0.82,
+      "discountToComparisonPercent": 1.55,
       "previousDealPrice": 418400,
       "priceChange": 0,
       "recentTransactionDiscountPercent": -12.83,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 187,
         "lowest": {
@@ -2007,7 +2235,7 @@
         "recent90Median": 502500,
         "dataStartDate": "2020-04-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 187,
           "lowest": {
@@ -2039,7 +2267,7 @@
           "recent90Median": 502500,
           "dataStartDate": "2020-04-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 196,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2059,22 +2287,22 @@
       "complexNumber": 126726,
       "supplySpace": 112,
       "supplySpaceName": "112A㎡",
-      "articleNumber": "2669535817",
+      "articleNumber": "2670847331",
       "dealPrice": 380000,
       "dongName": "108동",
       "floorInfo": "중/35층",
-      "articleConfirmDate": "2026.12.22",
+      "articleConfirmDate": "2026.12.29",
       "exposureStartDate": "",
-      "articleFeatureDescription": "34 급매 전세17억 안고 갭투자 트인전망 특급물건 좋은 추천매물",
+      "articleFeatureDescription": "34 급매 전세17억 안고 갭투자 트인전망 특급물건 추천매물",
       "realtorCount": 1,
       "region": "서초",
       "exclusiveArea": 84.51,
-      "articleUrl": "https://fin.land.naver.com/articles/2669535817",
-      "collectedAt": "2026-12-28T20:00:49.440Z",
-      "sourceText": "관심매물\n이미지\n5\n개\n서초그랑자이 108동\n매매 38억\n아파트112A㎡ (전용84.51A)중/35층남향\n\n\"\n34 급매 전세17억 안고 갭투자 트인전망 특급물건 좋은 추천매물\n\"\n\n집주인확인매물 2026.12.22\n강남공인중개사사무소\n부동산뱅크\n매물 보러가기",
+      "articleUrl": "https://fin.land.naver.com/articles/2670847331",
+      "collectedAt": "2026-12-29T20:00:53.280Z",
+      "sourceText": "관심매물\n이미지\n5\n개\n서초그랑자이 108동\n매매 38억\n아파트112A㎡ (전용84.51A)중/35층남향\n\n\"\n34 급매 전세17억 안고 갭투자 트인전망 특급물건 추천매물\n\"\n\n집주인확인매물 2026.12.29\n강남공인중개사사무소\n부동산뱅크\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "갭투자",
-      "originalDescription": "34 급매 전세17억 안고 갭투자 트인전망 특급물건 좋은 추천매물",
+      "originalDescription": "34 급매 전세17억 안고 갭투자 트인전망 특급물건 추천매물",
       "deposit": null,
       "leaseExpiry": null,
       "requiredCapital": null,
@@ -2083,13 +2311,13 @@
       "comparisonFloorInfo": "중/35층",
       "comparisonTenantStatus": "미확인",
       "discountToComparisonPercent": 0.53,
-      "previousDealPrice": 380000,
-      "priceChange": 0,
+      "previousDealPrice": null,
+      "priceChange": null,
       "recentTransactionDiscountPercent": -5,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 41,
         "lowest": {
@@ -2121,7 +2349,7 @@
         "recent90Median": null,
         "dataStartDate": "2021-04-10",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 41,
           "lowest": {
@@ -2153,7 +2381,7 @@
           "recent90Median": null,
           "dataStartDate": "2021-04-10"
         },
-        "lastSyncedAt": "2026-12-28T20:03:48.963Z",
+        "lastSyncedAt": "2026-12-29T20:03:57.135Z",
         "matchedTradeCount": 42,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2184,7 +2412,7 @@
       "region": "송파",
       "exclusiveArea": 84.98,
       "articleUrl": "https://fin.land.naver.com/articles/2668739309",
-      "collectedAt": "2026-12-28T20:01:16.243Z",
+      "collectedAt": "2026-12-29T20:01:19.870Z",
       "sourceText": "관심매물\n헬리오시티 208동\n매매 25억 5,000\n아파트109E㎡ (전용84.98E)저/35층남향\n\n\"\n33p 해누리학군 풀에어컨 거실큰인기구조 세안고\n\"\n\n확인매물 2026.12.17\n바른(단지내)공인중개사사무소\n매경부동산\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "세안고",
@@ -2203,7 +2431,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 765,
         "lowest": {
@@ -2235,7 +2463,7 @@
         "recent90Median": 286000,
         "dataStartDate": "2020-02-24",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 756,
           "lowest": {
@@ -2267,7 +2495,7 @@
           "recent90Median": 286000,
           "dataStartDate": "2020-02-24"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 798,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2298,7 +2526,7 @@
       "region": "송파",
       "exclusiveArea": 84.79,
       "articleUrl": "https://fin.land.naver.com/articles/2670005189",
-      "collectedAt": "2026-12-28T20:01:31.194Z",
+      "collectedAt": "2026-12-29T20:01:36.745Z",
       "sourceText": "관심매물\n파크리오 311동\n매매 25억 5,000\n아파트108B㎡ (전용84.79B)고/30층남향\n\n\"\n강추33 초급매 l 세안고매매 l 올확장 고층한강뷰 채광좋은집\n\"\n\n확인매물 2026.12.24\n유명월드공인중개사사무소\n부동산뱅크\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "세안고",
@@ -2317,7 +2545,7 @@
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 377,
         "lowest": {
@@ -2349,7 +2577,7 @@
         "recent90Median": 289500,
         "dataStartDate": "2020-01-15",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 374,
           "lowest": {
@@ -2381,7 +2609,7 @@
           "recent90Median": 289500,
           "dataStartDate": "2020-01-15"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 389,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2412,7 +2640,7 @@
       "region": "송파",
       "exclusiveArea": 84.9,
       "articleUrl": "https://fin.land.naver.com/articles/2670657075",
-      "collectedAt": "2026-12-28T20:01:31.194Z",
+      "collectedAt": "2026-12-29T20:01:36.745Z",
       "sourceText": "관심매물\n파크리오 212동\n매매 25억 5,000\n아파트109C㎡ (전용84.9C)저/36층남향\n\n\"\n막힘없는 조망권.올확장.아주아주 착한 매매가.세안고\n\"\n\n확인매물 2026.12.28\n늘조은공인중개사사무소\n부동산뱅크\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "세안고",
@@ -2421,17 +2649,17 @@
       "leaseExpiry": null,
       "requiredCapital": null,
       "comparisonDealPrice": 250000,
-      "comparisonDongName": "311동",
+      "comparisonDongName": "310동",
       "comparisonFloorInfo": "저/30층",
       "comparisonTenantStatus": "미확인",
       "discountToComparisonPercent": 2,
-      "previousDealPrice": null,
-      "priceChange": null,
+      "previousDealPrice": 255000,
+      "priceChange": 0,
       "recentTransactionDiscountPercent": -8.6,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 378,
         "lowest": {
@@ -2463,7 +2691,7 @@
         "recent90Median": 284000,
         "dataStartDate": "2020-01-23",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 374,
           "lowest": {
@@ -2495,7 +2723,7 @@
           "recent90Median": 284000,
           "dataStartDate": "2020-01-23"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 393,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2509,6 +2737,120 @@
       },
       "recent90DayMedianDiscountPercent": -10.21,
       "historicalPricePositionPercent": 71.59
+    },
+    {
+      "complexName": "리센츠",
+      "complexNumber": 22746,
+      "supplySpace": 110,
+      "supplySpaceName": "110H㎡",
+      "articleNumber": "2667167822",
+      "dealPrice": 315000,
+      "dongName": "204동",
+      "floorInfo": "중/33층",
+      "articleConfirmDate": "2026.12.10",
+      "exposureStartDate": "",
+      "articleFeatureDescription": "리센츠 33 한강공원 접근성최고 밝은구조, 세안고",
+      "realtorCount": 1,
+      "region": "송파",
+      "exclusiveArea": 84.99,
+      "articleUrl": "https://fin.land.naver.com/articles/2667167822",
+      "collectedAt": "2026-12-29T20:02:12.737Z",
+      "sourceText": "관심매물\n리센츠 204동\n매매 31억 5,000\n아파트110H㎡ (전용84.99H)중/33층남동향\n\n\"\n리센츠 33 한강공원 접근성최고 밝은구조, 세안고\n\"\n\n확인매물 2026.12.10\n한양공인중개사사무소\n부동산뱅크\n매물 보러가기",
+      "classification": "확정 표현",
+      "matchedKeyword": "세안고",
+      "originalDescription": "리센츠 33 한강공원 접근성최고 밝은구조, 세안고",
+      "deposit": null,
+      "leaseExpiry": null,
+      "requiredCapital": null,
+      "comparisonDealPrice": 305000,
+      "comparisonDongName": "204동",
+      "comparisonFloorInfo": "중/33층",
+      "comparisonTenantStatus": "미확인",
+      "discountToComparisonPercent": 3.28,
+      "previousDealPrice": null,
+      "priceChange": null,
+      "recentTransactionDiscountPercent": 0,
+      "landTransactionPermission": "별도 확인 필요",
+      "ownerOccupancyDeferral": "별도 확인 필요",
+      "transaction": {
+        "cutoff": "2026-12-29",
+        "excludeDirect": false,
+        "validCount": 533,
+        "lowest": {
+          "dealAmount": 160000,
+          "contractDate": "2020-03-06",
+          "floor": 8,
+          "directTrade": false,
+          "exclusiveArea": 84.99,
+          "aptSeq": "11710-6249"
+        },
+        "highest": {
+          "dealAmount": 369500,
+          "contractDate": "2026-07-24",
+          "floor": 15,
+          "directTrade": false,
+          "exclusiveArea": 84.99,
+          "aptSeq": "11710-6249"
+        },
+        "latest": {
+          "dealAmount": 315000,
+          "contractDate": "2026-12-18",
+          "floor": 17,
+          "directTrade": false,
+          "exclusiveArea": 84.99,
+          "aptSeq": "11710-6249"
+        },
+        "recent30Count": 1,
+        "recent90Count": 15,
+        "recent90Median": 335000,
+        "dataStartDate": "2020-01-04",
+        "excludingDirect": {
+          "cutoff": "2026-12-29",
+          "excludeDirect": true,
+          "validCount": 532,
+          "lowest": {
+            "dealAmount": 160000,
+            "contractDate": "2020-03-06",
+            "floor": 8,
+            "directTrade": false,
+            "exclusiveArea": 84.99,
+            "aptSeq": "11710-6249"
+          },
+          "highest": {
+            "dealAmount": 369500,
+            "contractDate": "2026-07-24",
+            "floor": 15,
+            "directTrade": false,
+            "exclusiveArea": 84.99,
+            "aptSeq": "11710-6249"
+          },
+          "latest": {
+            "dealAmount": 315000,
+            "contractDate": "2026-12-18",
+            "floor": 17,
+            "directTrade": false,
+            "exclusiveArea": 84.99,
+            "aptSeq": "11710-6249"
+          },
+          "recent30Count": 1,
+          "recent90Count": 14,
+          "recent90Median": 335500,
+          "dataStartDate": "2020-01-04"
+        },
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
+        "matchedTradeCount": 544,
+        "mappingStatus": "APPROVED",
+        "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
+      },
+      "transactionComparison": {
+        "actualLowVsAskPercent": -49.21,
+        "actualHighVsAskPercent": 17.3,
+        "currentAskDiscountToRecentPercent": 0,
+        "currentAskDiscountToRecent90MedianPercent": -5.97,
+        "historicalPricePositionPercent": 73.99
+      },
+      "recent90DayMedianDiscountPercent": -5.97,
+      "historicalPricePositionPercent": 73.99
     },
     {
       "complexName": "트리지움",
@@ -2526,7 +2868,7 @@
       "region": "송파",
       "exclusiveArea": 84.97,
       "articleUrl": "https://fin.land.naver.com/articles/2670545694",
-      "collectedAt": "2026-12-28T20:02:17.815Z",
+      "collectedAt": "2026-12-29T20:02:25.839Z",
       "sourceText": "관심매물\n트리지움 321동\n매매 27억 7,000변동\n하락내역 보기\n아파트110B㎡ (전용84.97B)고/31층남동향\n\n\"\n로얄동로얄층 최저가 매수기회. 풀전세안고 무주택자만.확장.집상태좋음\n\"\n\n확인매물 2026.12.28\n잠실월드공인중개사사무소\n부동산뱅크\n매물 보러가기",
       "classification": "확정 표현",
       "matchedKeyword": "전세안고",
@@ -2539,13 +2881,13 @@
       "comparisonFloorInfo": null,
       "comparisonTenantStatus": "미확인",
       "discountToComparisonPercent": null,
-      "previousDealPrice": null,
-      "priceChange": null,
+      "previousDealPrice": 277000,
+      "priceChange": 0,
       "recentTransactionDiscountPercent": -8.58,
       "landTransactionPermission": "별도 확인 필요",
       "ownerOccupancyDeferral": "별도 확인 필요",
       "transaction": {
-        "cutoff": "2026-12-28",
+        "cutoff": "2026-12-29",
         "excludeDirect": false,
         "validCount": 150,
         "lowest": {
@@ -2577,7 +2919,7 @@
         "recent90Median": 305000,
         "dataStartDate": "2020-01-16",
         "excludingDirect": {
-          "cutoff": "2026-12-28",
+          "cutoff": "2026-12-29",
           "excludeDirect": true,
           "validCount": 149,
           "lowest": {
@@ -2609,7 +2951,7 @@
           "recent90Median": 305000,
           "dataStartDate": "2020-01-16"
         },
-        "lastSyncedAt": "2026-12-28T20:03:50.108Z",
+        "lastSyncedAt": "2026-12-29T20:03:58.290Z",
         "matchedTradeCount": 160,
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
@@ -2640,7 +2982,7 @@
       "region": "송파",
       "exclusiveArea": 83.06,
       "articleUrl": "https://fin.land.naver.com/articles/2667455834",
-      "collectedAt": "2026-12-28T20:02:58.638Z",
+      "collectedAt": "2026-12-29T20:03:06.809Z",
       "sourceText": "관심매물\n올림픽선수기자촌 312동\n매매 26억\n재건축112㎡ (전용83.06)저/24층남향\n\n\"\n애플 I 주인찐매물 I 세안고매매 I 보고 결정 조율가능\n\"\n\n집주인확인매물 2026.12.11\n애플부동산공인중개사사무소\n우리집부동산\n매물 보러가기",
       "classification": "선택 가능 또는 협의",
       "matchedKeyword": "세안고",
