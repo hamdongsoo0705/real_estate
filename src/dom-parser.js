@@ -11,7 +11,7 @@ export function koreanPriceToManwon(value) {
 
 export function parseRenderedCard(card, complex) {
   const text = String(card.text ?? '').replace(/\u00a0/g, ' ').trim();
-  const articleNumber = String(card.href ?? '').match(/\/articles\/(\d+)/)?.[1] ?? '';
+  const articleNumber = String(card.groupId || card.href || '').match(/(?:\/articles\/)?(\d+)$/)?.[1] ?? '';
   const priceText = text.match(/매매\s*([0-9.,]+억(?:\s*[0-9,]+)?|[0-9,]+만?)/)?.[1] ?? '';
   const supplyMatch = text.match(/([0-9]+(?:\.[0-9]+)?[A-Za-z0-9]*)㎡/);
   const supplySpaceName = supplyMatch?.[1] ?? '';
@@ -30,27 +30,25 @@ export function parseRenderedCard(card, complex) {
       ?? text.match(/([0-9]+층)/)?.[1] ?? '',
     articleConfirmDate: text.match(/확인매물\s*([0-9]{4}\.[0-9]{2}\.[0-9]{2})/)?.[1] ?? '',
     exposureStartDate: '',
-    articleFeatureDescription: quoted,
+    articleFeatureDescription: quoted || card.realtorArticles?.find((item) => item.description)?.description || '',
     realtorCount: Number(text.match(/중개사\s*([0-9]+)곳/)?.[1] ?? 1),
+    realtorArticles: card.realtorArticles ?? [],
+    groupDetailStatus: card.groupId ? card.groupDetailStatus ?? 'uncollected' : 'not_grouped',
+    groupDetailError: card.groupDetailError ?? null,
   };
 }
 
 export function selectRenderedListings(cards, complex, { minPyeong = 30, maxPyeong = 39, limit = 3 } = {}) {
   const unique = new Map();
-  for (const card of cards) {
+  for (const [index, card] of cards.entries()) {
     const row = parseRenderedCard(card, complex);
     if (row.supplySpace == null || row.dealPrice == null) continue;
     const pyeong = row.supplySpace * PYEONG_PER_SQM;
     if (pyeong < minPyeong || pyeong >= maxPyeong + 1) continue;
-    // Expanded representative groups contain one link per realtor. Treat
-    // listings with the same visible representative attributes as one group.
-    const representativeKey = [
-      row.supplySpaceName || row.supplySpace,
-      row.dealPrice,
-      row.dongName,
-      row.floorInfo,
-    ].join('|');
-    if (!unique.has(representativeKey)) unique.set(representativeKey, row);
+    // Only Naver's explicit representative ID proves that ads belong to the
+    // same group. Price, building and floor range are not a home identity.
+    const key = row.articleNumber ? `article:${row.articleNumber}` : `unidentified:${index}`;
+    if (!unique.has(key)) unique.set(key, row);
   }
 
   const byArea = new Map();

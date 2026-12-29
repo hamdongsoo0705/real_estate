@@ -1,3 +1,5 @@
+import { classifyListingTenant } from './tenant.js';
+export { classifyTenant } from './tenant.js';
 const KST = 'Asia/Seoul';
 
 export function kstDate(iso) {
@@ -35,28 +37,6 @@ function areaMinimums(rows) {
 
 function safeRate(numerator, denominator) {
   return Number.isFinite(numerator) && denominator > 0 ? Math.round(numerator / denominator * 10000) / 100 : null;
-}
-
-export function classifyTenant(description) {
-  const text = String(description ?? '').replace(/\s+/g, ' ').trim();
-  const matched = text.match(/세\s*안고|전세\s*(?:안고|끼고|승계)|(?:임차인|세입자)\s*승계|갭\s*투자/i);
-  if (!matched) return null;
-  let classification = '확정 표현';
-  if (/(?:불가|안\s*됨|불가능|아님|없음)/.test(text)) classification = '부정 표현';
-  else if (/(?:다른\s*매물|타\s*매물|별도\s*매물)/.test(text)) classification = '다른 매물 광고 가능성';
-  else if (/(?:가능|협의|선택|조정)/.test(text)) classification = '선택 가능 또는 협의';
-  else if (/(?:문의|확인\s*필요|미확인)/.test(text)) classification = '여부 불명확';
-  const depositText = text.match(/(?:전세\s*보증금|보증금|전세금)\s*(?:약|총)?\s*([0-9,.]+\s*억(?:\s*[0-9,]+\s*만?)?|[0-9,]+\s*만)/)?.[1];
-  const deposit = depositText ? koreanMoneyToManwon(depositText) : null;
-  const leaseExpiry = text.match(/(?:만기|임대차\s*종료)\s*(\d{4}[.\-/]\d{1,2}(?:[.\-/]\d{1,2})?)/)?.[1] ?? null;
-  return { classification, matchedKeyword: matched[0], deposit, leaseExpiry, evidence: text };
-}
-
-function koreanMoneyToManwon(value) {
-  const text = String(value).replaceAll(',', '').replaceAll(' ', '');
-  const eok = Number(text.match(/([0-9.]+)억/)?.[1] ?? 0);
-  const remainder = Number(text.match(/억([0-9.]+)/)?.[1] ?? text.match(/^([0-9.]+)만/)?.[1] ?? 0);
-  return eok || remainder ? Math.round(eok * 10000 + remainder) : null;
 }
 
 export function compareListings(currentRows, previousRows) {
@@ -116,15 +96,17 @@ export function analyze({ current, previous = null, candidates = null, previousC
     };
   });
   const tenant = [];
+  const tenantReview = [];
   for (const row of currentRows) {
-    const found = classifyTenant(row.articleFeatureDescription || row.sourceText);
+    const found = classifyListingTenant(row);
     if (!found) continue;
+    if (found.classification === '상세정보 미수집') { tenantReview.push({ ...row, ...found }); continue; }
+    if (['상충 정보', '여부 불명확'].includes(found.classification)) tenantReview.push({ ...row, ...found });
     const sameArea = areaGroups.get(areaKey(row)) ?? [];
     const comparisonRow = sameArea.find((item) => listingKey(item) !== listingKey(row)) ?? null;
     const prior = previousRows.find((item) => listingKey(item) === listingKey(row));
     tenant.push({
-      ...row, classification: found.classification, matchedKeyword: found.matchedKeyword,
-      originalDescription: found.evidence, deposit: found.deposit, leaseExpiry: found.leaseExpiry,
+      ...row, ...found,
       requiredCapital: found.deposit == null ? null : row.dealPrice - found.deposit,
       comparisonDealPrice: comparisonRow?.dealPrice ?? null,
       comparisonDongName: comparisonRow?.dongName ?? null, comparisonFloorInfo: comparisonRow?.floorInfo ?? null,
@@ -141,7 +123,7 @@ export function analyze({ current, previous = null, candidates = null, previousC
   const tentative = areas.flatMap((area) => {
     const group = areaGroups.get(areaKey(area));
     const lead = group?.[0];
-    if (!lead || classifyTenant(lead.articleFeatureDescription || lead.sourceText)) return [];
+    if (!lead || classifyListingTenant(lead)) return [];
     const secondDiscount = area.secondLowestDealPrice == null ? null
       : safeRate(area.secondLowestDealPrice - lead.dealPrice, area.secondLowestDealPrice);
     const dayDrop = area.lowestChangePercent == null ? null : -area.lowestChangePercent;
@@ -152,15 +134,14 @@ export function analyze({ current, previous = null, candidates = null, previousC
     if (dayDrop != null && dayDrop >= minDailyDrop) reasons.push(`직전 수집 최저호가 대비 ${dayDrop}% 하락`);
     const cautions = [];
     if (/^(?:저|1\/|1층)/.test(lead.floorInfo)) cautions.push('저층 또는 1층');
-    if (classifyTenant(lead.articleFeatureDescription || lead.sourceText)) cautions.push('임차인 승계 조건 확인 필요');
+    if (classifyListingTenant(lead)) cautions.push('임차인 승계 조건 확인 필요');
     return [{ ...lead, region: area.region, secondLowestDealPrice: area.secondLowestDealPrice,
       secondPriceDiscountPercent: secondDiscount, previousLowestDealPrice: area.previousLowestDealPrice,
       previousLowestDropPercent: dayDrop,
       recentTransactionDiscountPercent: null, recent90DayMedianDiscountPercent: null,
       historicalPricePositionPercent: null, reasons, cautions, status: '잠정 후보' }];
   }).sort((a, b) => (b.secondPriceDiscountPercent ?? -Infinity) - (a.secondPriceDiscountPercent ?? -Infinity)).slice(0, 10);
-  const tenantBargains = tenant.filter((row) => row.classification !== '부정 표현'
-    && row.classification !== '다른 매물 광고 가능성')
+  const tenantBargains = tenant.filter((row) => ['확정 표현', '선택 가능 또는 협의'].includes(row.classification))
     .map((row) => ({
       ...row,
       status: '잠정 세안고 후보',
@@ -187,6 +168,21 @@ export function analyze({ current, previous = null, candidates = null, previousC
   if (candidates?.scope === 'partial_merge') qualityIssues.push({ code: 'PARTIAL_MERGE' });
   const cappedComplexes = candidates?.coverage?.filter((item) => item.capped).map((item) => item.complexNumber) ?? [];
   if (cappedComplexes.length) qualityIssues.push({ code: 'POSSIBLE_CARD_CAP', complexes: cappedComplexes });
+  const groupStats = (candidates?.coverage ?? []).reduce((total, item) => {
+    for (const key of ['groupCount', 'expandedCount', 'failedCount', 'articleCount'])
+      total[key] += item.groupDetails?.[key] ?? 0;
+    return total;
+  }, { groupCount: 0, expandedCount: 0, failedCount: 0, articleCount: 0 });
+  const groupedRows = currentRows.filter((row) => row.realtorCount > 1);
+  // Older snapshots have no groupDetailStatus; they remain explicitly unknown.
+  const missingDescriptions = currentRows.filter((row) => !row.articleFeatureDescription
+    && !(row.realtorArticles ?? []).some((ad) => ad.description)).length;
+  const unverifiedTenants = tenantReview.length;
+  const depositCount = tenant.filter((row) => row.deposit != null).length;
+  const expiryCount = tenant.filter((row) => row.leaseExpiry != null).length;
+  const conflictingCount = tenant.filter((row) => row.conflictReasons?.length).length;
+  if (groupStats.failedCount) qualityIssues.push({ code: 'GROUP_DETAIL_INCOMPLETE', count: groupStats.failedCount,
+    message: `${groupStats.failedCount}개 그룹의 개별 광고를 전부 확인하지 못함` });
   qualityIssues.push({ code: 'FULL_INVENTORY_UNVERIFIED', message: '화면 표시 카드와 실제 전체 매물의 일치 여부는 검증되지 않음' });
   const obtained = currentRows.filter((row) => String(row.articleNumber ?? '').trim()).length;
   return {
@@ -200,7 +196,8 @@ export function analyze({ current, previous = null, candidates = null, previousC
       appearedCount: previous && comparisonScopeMatches ? comparison.appeared.length : null,
       missingCount: previous && comparisonScopeMatches ? comparison.missing.length : null,
       priceDownCount: previous ? comparison.priceDown.length : null, priceUpCount: previous ? comparison.priceUp.length : null,
-      tenantCandidateCount: tenant.length, bargainCandidateCount: tentative.length,
+      tenantCandidateCount: tenant.length, tenantReviewCount: tenantReview.length,
+      bargainCandidateCount: tentative.length,
       tenantBargainCandidateCount: tenantBargains.length,
     },
     disclaimer: '신규/미관측은 수집 화면에서의 변화이며 실제 등록/삭제 또는 거래 성사를 뜻하지 않음. 최저가도 수집 화면 내 관측 최저가임.',
@@ -208,10 +205,18 @@ export function analyze({ current, previous = null, candidates = null, previousC
     changes: { ...comparison, appearedLabel: '새로 관측', missingLabel: '이번 수집에서 미관측',
       comparisonScopeMatches, previousAt },
     tenantCandidates: tenant,
+    tenantReviewCandidates: tenantReview,
     bargainCandidates: tentative,
     tenantBargainCandidates: tenantBargains,
     quality: { generatedAt: current.generatedAt, status: current.failures?.length ? 'FAILED' : 'LIMITED', issues: qualityIssues,
       missingComplexes, candidateCoverage: candidates?.coverage ?? [], fullInventoryVerified: false,
+      groupDetails: { totalGroups: Math.max(groupStats.groupCount, groupedRows.length),
+        expandedSuccess: groupStats.expandedCount, expandedFailure: groupStats.failedCount,
+        individualAdsCollected: groupStats.articleCount,
+        successRatePercent: safeRate(groupStats.expandedCount, Math.max(groupStats.groupCount, groupedRows.length)),
+        missingDescriptionListings: missingDescriptions, tenantUnverifiedListings: unverifiedTenants,
+        depositObtainedListings: depositCount, leaseExpiryObtainedListings: expiryCount,
+        conflictingListings: conflictingCount },
       externalData: { molit: '미연동', kb: '미연동' } },
   };
 }
