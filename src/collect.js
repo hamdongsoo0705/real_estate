@@ -3,13 +3,13 @@ import path from 'node:path';
 import process from 'node:process';
 import { chromium } from 'playwright';
 import { parseRenderedCard, selectRenderedListings } from './dom-parser.js';
+import { CARD_SELECTOR, snapshotCards, expandVisibleGroup } from './group-cards.js';
 import { toCsv } from './csv.js';
 import { parseSnapshot } from './molit/verify-snapshots.js';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const outDir = path.join(ROOT, 'output');
 const PYEONG_PER_SQM = 0.3025;
-const CARD_SELECTOR = 'li:has([data-testid="article-card-name"])';
 async function openComplex(page, complex) {
   if (!complex.pageUrl) throw new Error('complexes.json에 pageUrl이 없습니다');
   if (page.url() !== complex.pageUrl) {
@@ -26,11 +26,34 @@ async function openComplex(page, complex) {
 }
 
 async function renderedCards(page) {
-  return page.locator(CARD_SELECTOR)
-    .evaluateAll((items) => items.map((item) => ({
-      href: item.querySelector('a[href*="/articles/"]')?.getAttribute('href') ?? '',
-      text: item.innerText?.trim() ?? '',
-    })));
+  return page.locator(CARD_SELECTOR).evaluateAll(snapshotCards);
+}
+
+async function collectVisibleCards(page, collected, detailStats) {
+  const visible = await renderedCards(page);
+  for (const card of visible) {
+    const key = card.groupId || card.href || card.text;
+    if (!key || collected.has(key)) continue;
+    const row = parseRenderedCard(card, { complexNumber: 0, complexName: '' });
+    let enriched = card;
+    if (card.groupId && row.supplySpace * PYEONG_PER_SQM >= 30
+      && row.supplySpace * PYEONG_PER_SQM < 40) {
+      if (detailStats.cache.has(card.groupId)) enriched = detailStats.cache.get(card.groupId);
+      else {
+        detailStats.groupCount += 1;
+        const result = await expandVisibleGroup(page, card.groupId, row.realtorCount);
+        enriched = { ...card, realtorArticles: result.realtorArticles,
+          groupDetailStatus: result.groupDetailStatus, groupDetailError: result.groupDetailError };
+        if (result.groupDetailStatus === 'complete') detailStats.expandedCount += 1;
+        else detailStats.failedCount += 1;
+        detailStats.articleCount += result.realtorArticles.length;
+        detailStats.cache.set(card.groupId, enriched);
+        console.log(`[GROUP] ${card.groupId}: ${result.groupDetailStatus} ${result.realtorArticles.length}/${row.realtorCount}${result.groupDetailError ? ` (${result.groupDetailError})` : ''}`);
+      }
+    }
+    collected.set(key, enriched);
+  }
+  return visible;
 }
 
 async function openCheckboxFilter(page, buttonId, labelPrefix) {
@@ -222,7 +245,7 @@ async function selectLowestPriceSort(page) {
   return { beforeFirst, afterFirst: after[0]?.href || after[0]?.text || '' };
 }
 
-async function scrollArticleList(page) {
+async function scrollArticleList(page, detailStats) {
   const cardSelector = CARD_SELECTOR;
   const collected = new Map();
   let previousCount = -1;
@@ -246,11 +269,7 @@ async function scrollArticleList(page) {
   await page.waitForTimeout(500);
 
   for (let round = 0; round < 60; round += 1) {
-    const cards = await renderedCards(page);
-    for (const card of cards) {
-      const key = card.href || card.text;
-      if (key) collected.set(key, card);
-    }
+    await collectVisibleCards(page, collected, detailStats);
 
     stagnantRounds = collected.size === previousCount ? stagnantRounds + 1 : 0;
     previousCount = collected.size;
@@ -305,10 +324,16 @@ async function collectComplex(page, complex) {
     return { rows: [], candidates: [], coverage: { complexNumber: Number(complex.complexNumber), observedCards: 0, capped: false, naverAddress } };
   }
   const cardMap = new Map();
+  const detailStats = { groupCount: 0, expandedCount: 0, failedCount: 0, articleCount: 0, cache: new Map() };
+  const capturePage = async () => {
+    const map = new Map();
+    await collectVisibleCards(page, map, detailStats);
+    return [...map.values()];
+  };
   let sortChanged = false;
   const addCards = (cards) => {
     for (const card of cards) {
-      const key = card.href || card.text;
+      const key = card.groupId || card.href || card.text;
       if (key) cardMap.set(key, card);
     }
   };
@@ -328,8 +353,8 @@ async function collectComplex(page, complex) {
   sortChanged ||= combinedSort.beforeFirst !== combinedSort.afterFirst;
   const combinedFirstPageCards = await renderedCards(page);
   const combinedCards = combinedFirstPageCards.length >= 30
-    ? await scrollArticleList(page)
-    : combinedFirstPageCards;
+    ? await scrollArticleList(page, detailStats)
+    : await capturePage();
   addCards(combinedCards);
   const combinedRows = selectRenderedListings(combinedCards, complex);
   const combinedCounts = new Map();
@@ -360,8 +385,8 @@ async function collectComplex(page, complex) {
       const firstPageSelected = selectRenderedListings(firstPageCards, complex)
         .filter((row) => Math.floor(row.supplySpace) === numericArea).length;
       const areaCards = firstPageCards.length >= 30 && firstPageSelected < 3
-        ? await scrollArticleList(page)
-        : firstPageCards;
+        ? await scrollArticleList(page, detailStats)
+        : await capturePage();
       addCards(areaCards);
       console.log(`[INFO] ${complex.complexNumber} ${numericArea}㎡: supplemental ${firstPageCards.length}, candidates ${firstPageSelected}`);
     }
@@ -369,15 +394,14 @@ async function collectComplex(page, complex) {
   const cards = [...cardMap.values()];
   if (!cards.length) throw new Error('화면에서 매물 카드를 찾지 못했습니다');
   const rows = selectRenderedListings(cards, complex);
-  const cardByRepresentative = new Map();
+  const cardByArticle = new Map();
   for (const card of cards) {
     const row = parseRenderedCard(card, complex);
-    const key = [row.supplySpaceName, row.dealPrice, row.dongName, row.floorInfo].join('|');
-    if (!cardByRepresentative.has(key)) cardByRepresentative.set(key, card);
+    if (row.articleNumber) cardByArticle.set(row.articleNumber, card);
   }
   const collectedAt = new Date().toISOString();
   const candidates = selectRenderedListings(cards, complex, { limit: Infinity }).map((row) => {
-    const card = cardByRepresentative.get([row.supplySpaceName, row.dealPrice, row.dongName, row.floorInfo].join('|'));
+    const card = cardByArticle.get(row.articleNumber);
     const exclusiveArea = Number(card?.text?.match(/전용\s*([0-9]+(?:\.[0-9]+)?)/)?.[1]);
     return {
       ...row,
@@ -389,7 +413,10 @@ async function collectComplex(page, complex) {
     };
   });
   console.log(`[OK] ${complex.complexNumber}: areas ${areaGroups.length}, accumulated ${cards.length}, price-sort ${sortChanged ? 'changed' : 'stable'}, selected ${rows.length} listings`);
-  return { rows, candidates, coverage: { complexNumber: Number(complex.complexNumber), observedCards: cards.length, candidateCount: candidates.length, capped: mayBeCapped, naverAddress } };
+  return { rows, candidates, coverage: { complexNumber: Number(complex.complexNumber), observedCards: cards.length,
+    candidateCount: candidates.length, capped: mayBeCapped, naverAddress,
+    groupDetails: { groupCount: detailStats.groupCount, expandedCount: detailStats.expandedCount,
+      failedCount: detailStats.failedCount, articleCount: detailStats.articleCount } } };
 }
 
 async function main() {
@@ -493,9 +520,12 @@ async function main() {
   }
 
   const generatedAt = new Date().toISOString();
-  await fs.writeFile(path.join(outDir, 'latest.json'), `${JSON.stringify({ generatedAt, rows: outputRows, failures: outputFailures }, null, 2)}\n`);
+  await fs.writeFile(path.join(outDir, 'latest.json'), `${JSON.stringify({ collectionSchemaVersion: 2,
+    generatedAt, rows: outputRows, failures: outputFailures }, null, 2)}\n`);
   await fs.writeFile(path.join(outDir, 'latest.csv'), toCsv(outputRows));
-  await fs.writeFile(path.join(outDir, 'candidates.json'), `${JSON.stringify({ generatedAt, scope: onlyComplexName ? 'partial_merge' : 'full_run', coverage: outputCoverage, rows: outputCandidates }, null, 2)}\n`);
+  await fs.writeFile(path.join(outDir, 'candidates.json'), `${JSON.stringify({ collectionSchemaVersion: 2,
+    generatedAt, scope: onlyComplexName ? 'partial_merge' : 'full_run', coverage: outputCoverage,
+    rows: outputCandidates }, null, 2)}\n`);
 
   // This is a dedicated collector Chrome. Closing the CDP browser after the
   // files are written lets the scheduled PowerShell job continue to publish.

@@ -1,5 +1,6 @@
 import { compareAskToTrades } from './molit/stats.js';
-import { areaKey, classifyTenant, kstDate } from './analysis.js';
+import { areaKey, kstDate } from './analysis.js';
+import { classifyListingTenant } from './tenant.js';
 
 const key = (row) => `${row.complexNumber}|${row.supplySpaceName}`;
 const percent = (numerator, denominator) => denominator > 0
@@ -48,7 +49,7 @@ export function enrichAnalysis(base, { current, candidates, transactions, settin
   const bargains = [];
   for (const area of result.areaMinimums) {
     const lead = areaGroups.get(areaKey(area))?.sort((a, b) => a.dealPrice - b.dealPrice)[0];
-    if (!lead || classifyTenant(lead.articleFeatureDescription || lead.sourceText)) continue;
+    if (!lead || classifyListingTenant(lead)) continue;
     const row = enrich({ ...lead, region: area.region });
     const secondPriceDiscountPercent = area.secondLowestDealPrice == null ? null
       : percent(area.secondLowestDealPrice - row.dealPrice, area.secondLowestDealPrice);

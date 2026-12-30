@@ -1,6 +1,6 @@
 # 서울 아파트 매물 수집과 분석
 
-이 PC의 Windows 예약 작업이 한국시간 04:50에 수집을 시작합니다. 네이버페이 부동산 화면의 매매 매물 중 공급면적 30평 이상 40평 미만을 읽습니다. 기존 `latest.json`과 `latest.csv`는 공급타입별 최저가 최대 3건을 유지합니다. 별도의 분석 결과와 Excel을 추가합니다.
+예약 작업을 다시 등록하면 한국시간 03:00에 수집을 시작하고 최대 3시간 실행합니다. 실제 전체 수집이 117분 걸려 기존 04:50 시작·1시간 제한으로는 완료할 수 없기 때문입니다. 등록된 작업을 바꾸려면 관리자 PowerShell에서 `npm.cmd run schedule`을 다시 실행해야 합니다. 네이버페이 부동산 화면의 매매 매물 중 공급면적 30평 이상 40평 미만을 읽습니다. 기존 `latest.json`과 `latest.csv`는 공급타입별 최저가 최대 3건을 유지합니다. 별도의 분석 결과와 Excel을 추가합니다.
 
 [현재 구조와 단계별 개발 계획](docs/PLATFORM_PLAN.md)을 먼저 참고하세요.
 
@@ -49,13 +49,19 @@ npm.cmd run publish
 | `data/kb_prices.json` | 이전 파일을 읽는 시스템과의 호환용. 현재 `NOT_USED`이며 분석에 사용하지 않음 |
 | `data/daily_analysis.json` | 요약, 공급타입별 관측 최저가, 변화, 세안고 후보, 잠정 급매, 품질 |
 | `data/daily_changes.json` | 직전 정상 수집본 대비 새로 관측·이번 수집에서 미관측·동일 매물 가격 변화 |
-| `data/tenant_candidates.json` | 세안고 관련 문구, 분류, 보증금·만기, 필요 자기자금 |
+| `data/tenant_candidates.json` | 세안고 관련 매물 `rows`와 상세 미수집·상충·판단 불명확 매물 `reviewRows` |
 | `data/bargain_candidates.json` | 일반·세안고 잠정 후보를 분리한 `generalRows`, `tenantRows`와 근거·주의사항 |
-| `data/data_quality.json` | 수집 범위와 누락·불확실성 표시 |
-| `data/daily_report.xlsx` | 요약, 가격 변화, 급매·세안고, 5개 지역, 실거래, 데이터 품질 등 13개 시트 |
+| `data/data_quality.json` | 수집 범위·누락·불확실성 및 `groupDetails`의 그룹 펼침 성공/실패, 개별 광고 수, 설명·보증금·만기 확보 건수 |
+| `data/daily_report.xlsx` | 요약, 가격 변화, 급매·세안고, 확인 필요 매물, 5개 지역, 실거래, 데이터 품질 등 14개 시트 |
 | `data/report_manifest.json` | 실행 ID, 수집시각, 파일별 SHA-256, 보고서 상태. 게시 완료 기준 |
 
 기존 행의 `dealPrice`는 만원, `supplySpace`는 공급면적 ㎡입니다. 후보군에만 `region`, `exclusiveArea`(전용면적 ㎡), `articleUrl`, `collectedAt`, `sourceText`가 추가됩니다. 확보하지 못한 값은 `null` 또는 빈 값입니다. 세안고 `deposit`과 `requiredCapital`도 만원이며, 부대비용을 포함하지 않습니다.
+
+중개사 여러 곳이 올린 그룹 매물은 화면에서 그룹을 한 번 펼쳐 개별 광고를 `realtorArticles` 배열에 저장합니다. 대표 매물번호와 기존 `articleFeatureDescription` 필드는 유지하며, 배열에는 광고별 매물번호·호가·설명·중개사·확인일·집주인 확인 여부·링크를 기록합니다. `groupDetailStatus`가 `complete`가 아니면 상세 수집이 불완전하므로 일반 매물로 단정하지 않습니다. 세안고 판정은 광고별 문구를 종합하며, 긍정·부정 또는 보증금이 상충하면 `상충 정보`로 표시합니다. `전세 7.7억` 같은 금액만으로 임차인 존재를 확정하지 않으며, 현재 보증금으로 판별된 경우에만 매매가와의 차액을 계산합니다. `leaseExpiry`는 광고에 명시된 연월 또는 연월일만 저장합니다.
+
+`ONLY_COMPLEX_NAME`으로 한 단지만 다시 수집하면 기존 단지의 매물은 이전 수집본에서 유지됩니다. 이 경우 `data_quality.json`의 전체 그룹 상세 수집률에는 이전 단지의 미수집 그룹도 분모에 포함됩니다. 새 로직의 전체 수집률과 소요시간은 모든 단지를 다시 수집한 뒤 확인하세요.
+
+수집 방식 변경으로 후보군 범위가 넓어졌습니다. `collectionSchemaVersion`이 다른 수집본끼리는 새로 관측·이번 수집에서 미관측 건수를 계산하지 않으며, 같은 매물번호의 가격 변화만 비교합니다. 다음 정상 전체 수집부터 동일 방식의 전일 비교가 가능합니다.
 
 `daily_analysis.json.areaMinimums`는 **관측된** 공급타입별 최저호가입니다. `changes.appeared`와 `changes.missing`은 새 등록과 실제 삭제를 확정하지 않습니다. 화면의 전체 매물 수와 수집 후보군이 일치한다고 검증되지 않았기 때문입니다. 매물번호가 없으면 단지·타입·동·층·가격을 보조키로 쓰므로 가격 변경이 새로 관측/미관측으로 분류될 수 있습니다. 세안고 분류는 광고 문구 기반이며 계약 상태 확정이 아닙니다. 미매핑 실거래 값은 `null`이며, 잠정 급매를 확정 급매로 부르지 않습니다.
 

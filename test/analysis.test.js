@@ -28,7 +28,7 @@ test('tenant wording distinguishes negation and extracts stated deposit only', (
   const yes = classifyTenant('전세안고 매매. 보증금 10억 5,000 만기 2027.10.31');
   assert.equal(yes.classification, '확정 표현');
   assert.equal(yes.deposit, 105000);
-  assert.equal(yes.leaseExpiry, '2027.10.31');
+  assert.equal(yes.leaseExpiry, '2027-10-31');
   assert.equal(classifyTenant('전세안고 불가').classification, '부정 표현');
   assert.equal(classifyTenant('다른 매물 전세끼고 가능').classification, '다른 매물 광고 가능성');
   assert.equal(classifyTenant('일반 매매'), null);
@@ -68,6 +68,18 @@ test('a wider current candidate scope does not label prior top-three omissions a
   assert.equal(result.changes.appeared.length, 0);
   assert.equal(result.changes.comparisonScopeMatches, false);
   assert.equal(result.changes.priceDown.length, 1);
+});
+
+test('a new collection schema suppresses misleading appeared and missing counts', () => {
+  const previous = { generatedAt: '2026-12-01T20:00:00Z', rows: [row('10', 310000)] };
+  const current = { collectionSchemaVersion: 2, generatedAt: '2026-12-02T20:00:00Z',
+    rows: [row('10', 300000), row('20', 320000)] };
+  const oldCandidates = { generatedAt: previous.generatedAt, scope: 'full_run', rows: previous.rows };
+  const candidates = { generatedAt: current.generatedAt, scope: 'full_run', rows: current.rows };
+  const result = analyze({ current, previous, candidates, previousCandidates: oldCandidates });
+  assert.equal(result.summary.appearedCount, null);
+  assert.equal(result.summary.priceDownCount, 1);
+  assert.ok(result.quality.issues.some((issue) => issue.code === 'INCOMPARABLE_LISTING_SCOPE'));
 });
 
 test('complete partial merge retains wider candidates and labels its scope', () => {

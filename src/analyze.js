@@ -7,7 +7,7 @@ import { toCsv } from './csv.js';
 import { enrichAnalysis } from './enrich.js';
 
 const root = path.resolve(import.meta.dirname, '..');
-const out = path.join(root, 'output');
+const out = process.env.COLLECTOR_OUTPUT_DIR ? path.resolve(process.env.COLLECTOR_OUTPUT_DIR) : path.join(root, 'output');
 const readJson = async (filename) => JSON.parse(await fs.readFile(filename, 'utf8'));
 const optionalJson = async (filename) => readJson(filename).catch((error) => {
   if (error.code === 'ENOENT') return null;
@@ -68,7 +68,8 @@ async function main() {
       message: 'KB 시세 비교는 사용자의 요청에 따라 비활성화했습니다. 실거래가 비교를 사용합니다.' },
     'daily_analysis.json': result,
     'daily_changes.json': { generatedAt: result.generatedAt, previousAt: result.previousAt, scope: result.scope, disclaimer: result.disclaimer, ...result.changes },
-    'tenant_candidates.json': { generatedAt: result.generatedAt, scope: result.scope, rows: result.tenantCandidates },
+    'tenant_candidates.json': { generatedAt: result.generatedAt, scope: result.scope,
+      rows: result.tenantCandidates, reviewRows: result.tenantReviewCandidates },
     'bargain_candidates.json': { generatedAt: result.generatedAt, scope: result.scope,
       generalRows: result.bargainCandidates, tenantRows: result.tenantBargainCandidates },
     'data_quality.json': result.quality,
