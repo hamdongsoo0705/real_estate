@@ -520,9 +520,12 @@ async function main() {
   }
 
   const generatedAt = new Date().toISOString();
-  await fs.writeFile(path.join(outDir, 'latest.json'), `${JSON.stringify({ generatedAt, rows: outputRows, failures: outputFailures }, null, 2)}\n`);
+  await fs.writeFile(path.join(outDir, 'latest.json'), `${JSON.stringify({ collectionSchemaVersion: 2,
+    generatedAt, rows: outputRows, failures: outputFailures }, null, 2)}\n`);
   await fs.writeFile(path.join(outDir, 'latest.csv'), toCsv(outputRows));
-  await fs.writeFile(path.join(outDir, 'candidates.json'), `${JSON.stringify({ generatedAt, scope: onlyComplexName ? 'partial_merge' : 'full_run', coverage: outputCoverage, rows: outputCandidates }, null, 2)}\n`);
+  await fs.writeFile(path.join(outDir, 'candidates.json'), `${JSON.stringify({ collectionSchemaVersion: 2,
+    generatedAt, scope: onlyComplexName ? 'partial_merge' : 'full_run', coverage: outputCoverage,
+    rows: outputCandidates }, null, 2)}\n`);
 
   // This is a dedicated collector Chrome. Closing the CDP browser after the
   // files are written lets the scheduled PowerShell job continue to publish.

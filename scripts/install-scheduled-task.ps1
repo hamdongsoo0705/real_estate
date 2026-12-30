@@ -17,13 +17,13 @@ $powerShellPath = (Get-Command powershell.exe).Source
 $argument = '-NoProfile -ExecutionPolicy Bypass -File "{0}"' -f $dailyScript
 
 $action = New-ScheduledTaskAction -Execute $powerShellPath -Argument $argument -WorkingDirectory $projectDir
-$trigger = New-ScheduledTaskTrigger -Daily -At '04:50'
+$trigger = New-ScheduledTaskTrigger -Daily -At '03:00'
 $settings = New-ScheduledTaskSettingsSet `
   -WakeToRun `
   -StartWhenAvailable `
   -AllowStartIfOnBatteries `
   -DontStopIfGoingOnBatteries `
-  -ExecutionTimeLimit (New-TimeSpan -Hours 1)
+  -ExecutionTimeLimit (New-TimeSpan -Hours 3)
 $principal = New-ScheduledTaskPrincipal `
   -UserId ([System.Security.Principal.WindowsIdentity]::GetCurrent().Name) `
   -LogonType Interactive `

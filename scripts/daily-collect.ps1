@@ -124,7 +124,8 @@ try {
   Write-DailyLog "WARNING: Local database backup failed: $($_.Exception.Message)"
 }
 
-$scheduledWindow = ($runStartedAt.Hour -eq 4) -or
+$scheduledWindow = ($runStartedAt.Hour -eq 3) -or
+  ($runStartedAt.Hour -eq 4) -or
   ($runStartedAt.Hour -eq 5 -and $runStartedAt.Minute -le 30)
 if ($scheduledWindow) {
   # The helper waits for this scheduled task to exit before requesting sleep.

@@ -73,7 +73,8 @@ export function analyze({ current, previous = null, candidates = null, previousC
   const previousRows = previous ? (previousMatches ? previousCandidates.rows : previous.rows) : [];
   const previousAt = previous?.generatedAt ?? null;
   const comparison = previous ? compareListings(currentRows, previousRows) : { appeared: [], missing: [], priceDown: [], priceUp: [] };
-  const comparisonScopeMatches = !previous || candidateMatches === previousMatches;
+  const comparisonScopeMatches = !previous || (candidateMatches === previousMatches
+    && Number(current.collectionSchemaVersion ?? 1) === Number(previous.collectionSchemaVersion ?? 1));
   if (!comparisonScopeMatches) {
     comparison.appeared = [];
     comparison.missing = [];
@@ -163,7 +164,7 @@ export function analyze({ current, previous = null, candidates = null, previousC
   if (!previous) qualityIssues.push({ code: 'NO_BASELINE', message: '비교할 직전 정상 수집본이 없음' });
   if (previous && !previousMatches) qualityIssues.push({ code: 'PREVIOUS_TOP3_ONLY', message: '직전 후보군이 없어 과거 비교 범위가 상위 3개임' });
   if (!comparisonScopeMatches) qualityIssues.push({ code: 'INCOMPARABLE_LISTING_SCOPE',
-    message: '현재·직전 수집 범위가 달라 신규·미관측 매물 수를 계산하지 않음' });
+    message: '현재·직전 수집 범위 또는 수집 방식이 달라 신규·미관측 매물 수를 계산하지 않음' });
   if (currentRows.some((row) => !String(row.articleNumber ?? '').trim())) qualityIssues.push({ code: 'MISSING_ARTICLE_NUMBER' });
   if (candidates?.scope === 'partial_merge') qualityIssues.push({ code: 'PARTIAL_MERGE' });
   const cappedComplexes = candidates?.coverage?.filter((item) => item.capped).map((item) => item.complexNumber) ?? [];
