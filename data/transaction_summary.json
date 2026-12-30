@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T20:04:06.978Z",
+  "generatedAt": "2026-12-30T03:47:12.656Z",
   "reportDate": "2026-12-30",
   "timezone": "Asia/Seoul",
   "transactionPeriodStart": "2020-01-01",
   "transactionPeriodEnd": "2026-12-29",
   "transactionLastSyncedAt": "2026-12-29T20:03:58.290Z",
   "successfulPartitionCount": 420,
-  "listingCollectedAt": "2026-12-29T20:03:52.117Z",
-  "observedSupplyTypeCount": 204,
-  "approvedSupplyTypeCount": 175,
+  "listingCollectedAt": "2026-12-30T01:43:54.941Z",
+  "observedSupplyTypeCount": 220,
+  "approvedSupplyTypeCount": 181,
   "analysisStatus": "PARTIAL_MAPPING",
   "warnings": [
-    "관측된 204개 공급타입 중 175개만 실거래 단지·면적 매핑이 검증됐습니다."
+    "관측된 220개 공급타입 중 181개만 실거래 단지·면적 매핑이 검증됐습니다."
   ],
   "rows": [
     {
@@ -207,7 +207,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 165000,
-        "articleNumber": "",
+        "articleNumber": "2670899189",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -389,7 +389,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 170000,
-        "articleNumber": "",
+        "articleNumber": "2670300694",
         "articleConfirmDate": "2026.12.25"
       },
       "transactions": {
@@ -662,7 +662,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 179000,
-        "articleNumber": "",
+        "articleNumber": "2670660008",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -753,7 +753,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 180000,
-        "articleNumber": "",
+        "articleNumber": "2670886003",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -1026,7 +1026,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 220000,
-        "articleNumber": "",
+        "articleNumber": "2670925785",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -1117,7 +1117,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 170000,
-        "articleNumber": "",
+        "articleNumber": "2670632821",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -1208,7 +1208,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 170000,
-        "articleNumber": "",
+        "articleNumber": "2670647829",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -1390,7 +1390,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 170000,
-        "articleNumber": "",
+        "articleNumber": "2670511842",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -1481,7 +1481,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 190000,
-        "articleNumber": "",
+        "articleNumber": "2670906932",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -1572,7 +1572,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 163000,
-        "articleNumber": "",
+        "articleNumber": "2666741607",
         "articleConfirmDate": "2026.12.08"
       },
       "transactions": {
@@ -1754,7 +1754,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 179000,
-        "articleNumber": "",
+        "articleNumber": "2670834572",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -1845,7 +1845,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 172000,
-        "articleNumber": "",
+        "articleNumber": "2670832009",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -2027,7 +2027,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 165000,
-        "articleNumber": "",
+        "articleNumber": "2670672380",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -2664,7 +2664,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 370000,
-        "articleNumber": "2670928334",
+        "articleNumber": "2670930297",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -3028,7 +3028,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 280000,
-        "articleNumber": "",
+        "articleNumber": "2670931495",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -3210,7 +3210,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 366000,
-        "articleNumber": "",
+        "articleNumber": "2670455584",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -3483,7 +3483,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 365000,
-        "articleNumber": "",
+        "articleNumber": "2670729355",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -3754,7 +3754,11 @@
       "exclusiveArea": 84.98,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
-      "currentAskMinimum": null,
+      "currentAskMinimum": {
+        "dealPrice": 480000,
+        "articleNumber": "2670779399",
+        "articleConfirmDate": "2026.12.29"
+      },
       "transactions": {
         "cutoff": "2026-12-29",
         "excludeDirect": false,
@@ -3825,7 +3829,13 @@
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
-      "comparison": null
+      "comparison": {
+        "actualLowVsAskPercent": -36.46,
+        "actualHighVsAskPercent": 50,
+        "currentAskDiscountToRecentPercent": -28.25,
+        "currentAskDiscountToRecent90MedianPercent": -13.12,
+        "historicalPricePositionPercent": 42.17
+      }
     },
     {
       "complexNumber": 142155,
@@ -4109,9 +4119,9 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 427500,
-        "articleNumber": "2670184722",
-        "articleConfirmDate": "2026.12.24"
+        "dealPrice": 420000,
+        "articleNumber": "2670973538",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -4184,11 +4194,11 @@
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -37.31,
-        "actualHighVsAskPercent": 47.37,
-        "currentAskDiscountToRecentPercent": -21.13,
-        "currentAskDiscountToRecent90MedianPercent": -21.13,
-        "historicalPricePositionPercent": 44.06
+        "actualLowVsAskPercent": -36.19,
+        "actualHighVsAskPercent": 50,
+        "currentAskDiscountToRecentPercent": -22.51,
+        "currentAskDiscountToRecent90MedianPercent": -22.51,
+        "historicalPricePositionPercent": 41.99
       }
     },
     {
@@ -4201,7 +4211,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 428000,
-        "articleNumber": "",
+        "articleNumber": "2670186227",
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
@@ -4292,7 +4302,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 428000,
-        "articleNumber": "",
+        "articleNumber": "2670827461",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -5384,8 +5394,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 250000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.29"
+        "articleNumber": "2670962157",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -5475,8 +5485,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 279000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleNumber": "2671005978",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -5566,7 +5576,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 280000,
-        "articleNumber": "",
+        "articleNumber": "2670542919",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -5748,7 +5758,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 305000,
-        "articleNumber": "",
+        "articleNumber": "2670790965",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -6203,8 +6213,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 320000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.28"
+        "articleNumber": "2671001803",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -6294,7 +6304,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 165000,
-        "articleNumber": "",
+        "articleNumber": "2670561960",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -6385,7 +6395,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 185000,
-        "articleNumber": "",
+        "articleNumber": "2670758840",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -6476,7 +6486,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 185000,
-        "articleNumber": "",
+        "articleNumber": "2668748628",
         "articleConfirmDate": "2026.12.17"
       },
       "transactions": {
@@ -6567,7 +6577,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 280000,
-        "articleNumber": "",
+        "articleNumber": "2670816322",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -6749,7 +6759,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 285000,
-        "articleNumber": "",
+        "articleNumber": "2670756610",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -6840,7 +6850,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 280000,
-        "articleNumber": "",
+        "articleNumber": "2670507457",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -6931,7 +6941,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 290000,
-        "articleNumber": "",
+        "articleNumber": "2670935580",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -7022,7 +7032,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 290000,
-        "articleNumber": "",
+        "articleNumber": "2670566569",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -7204,7 +7214,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 277000,
-        "articleNumber": "",
+        "articleNumber": "2669951390",
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
@@ -7295,7 +7305,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 270000,
-        "articleNumber": "",
+        "articleNumber": "2670934111",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -7386,7 +7396,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 280000,
-        "articleNumber": "",
+        "articleNumber": "2670846583",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -7477,7 +7487,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 280000,
-        "articleNumber": "",
+        "articleNumber": "2670236391",
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
@@ -7568,7 +7578,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 279000,
-        "articleNumber": "",
+        "articleNumber": "2669946811",
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
@@ -7659,7 +7669,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 270000,
-        "articleNumber": "",
+        "articleNumber": "2669858311",
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
@@ -7750,7 +7760,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 280000,
-        "articleNumber": "",
+        "articleNumber": "2668878467",
         "articleConfirmDate": "2026.12.18"
       },
       "transactions": {
@@ -7841,7 +7851,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 259000,
-        "articleNumber": "",
+        "articleNumber": "2670245255",
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
@@ -7932,7 +7942,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 265000,
-        "articleNumber": "",
+        "articleNumber": "2669761275",
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
@@ -8023,7 +8033,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 295000,
-        "articleNumber": "",
+        "articleNumber": "2668614992",
         "articleConfirmDate": "2026.12.17"
       },
       "transactions": {
@@ -8296,7 +8306,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 297000,
-        "articleNumber": "",
+        "articleNumber": "2670835190",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -8387,7 +8397,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 300000,
-        "articleNumber": "",
+        "articleNumber": "2669665978",
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
@@ -8478,7 +8488,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 303000,
-        "articleNumber": "",
+        "articleNumber": "2669068536",
         "articleConfirmDate": "2026.12.19"
       },
       "transactions": {
@@ -8660,7 +8670,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 330000,
-        "articleNumber": "",
+        "articleNumber": "2670858773",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -8933,7 +8943,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 275000,
-        "articleNumber": "",
+        "articleNumber": "2670033680",
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
@@ -9024,7 +9034,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 260000,
-        "articleNumber": "",
+        "articleNumber": "2670084772",
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
@@ -9115,7 +9125,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 250000,
-        "articleNumber": "",
+        "articleNumber": "2670744082",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -9206,7 +9216,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 220000,
-        "articleNumber": "",
+        "articleNumber": "2669963927",
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
@@ -9297,7 +9307,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 245000,
-        "articleNumber": "",
+        "articleNumber": "2670139433",
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
@@ -9388,7 +9398,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 250000,
-        "articleNumber": "",
+        "articleNumber": "2670619525",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -9479,7 +9489,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 263000,
-        "articleNumber": "",
+        "articleNumber": "2670786335",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -9570,7 +9580,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 265000,
-        "articleNumber": "",
+        "articleNumber": "2670606966",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -9661,7 +9671,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 191000,
-        "articleNumber": "",
+        "articleNumber": "2670840228",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -9843,7 +9853,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 168000,
-        "articleNumber": "",
+        "articleNumber": "2670600017",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -9934,7 +9944,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 170000,
-        "articleNumber": "",
+        "articleNumber": "2670675191",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -10025,7 +10035,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 182000,
-        "articleNumber": "",
+        "articleNumber": "2670836421",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -10288,7 +10298,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 178000,
-        "articleNumber": "",
+        "articleNumber": "2667326234",
         "articleConfirmDate": "2026.12.11"
       },
       "transactions": {
@@ -10379,7 +10389,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 178000,
-        "articleNumber": "",
+        "articleNumber": "2668386161",
         "articleConfirmDate": "2026.12.16"
       },
       "transactions": {
@@ -10470,7 +10480,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 190000,
-        "articleNumber": "",
+        "articleNumber": "2670645180",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -10561,7 +10571,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 166000,
-        "articleNumber": "",
+        "articleNumber": "2670562278",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -10652,7 +10662,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 185000,
-        "articleNumber": "",
+        "articleNumber": "2669761358",
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
@@ -10834,7 +10844,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 182000,
-        "articleNumber": "",
+        "articleNumber": "2670494437",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -10925,7 +10935,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 295000,
-        "articleNumber": "",
+        "articleNumber": "2669787444",
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
@@ -11016,7 +11026,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 320000,
-        "articleNumber": "",
+        "articleNumber": "2668882844",
         "articleConfirmDate": "2026.12.18"
       },
       "transactions": {
@@ -11107,7 +11117,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 300000,
-        "articleNumber": "",
+        "articleNumber": "2670072196",
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
@@ -11198,7 +11208,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 298000,
-        "articleNumber": "",
+        "articleNumber": "2669091635",
         "articleConfirmDate": "2026.12.19"
       },
       "transactions": {
@@ -11289,7 +11299,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 340000,
-        "articleNumber": "",
+        "articleNumber": "2669963645",
         "articleConfirmDate": "2026.12.24"
       },
       "transactions": {
@@ -11643,7 +11653,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 360000,
-        "articleNumber": "",
+        "articleNumber": "2670724999",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
@@ -12007,7 +12017,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 425000,
-        "articleNumber": "2668242441",
+        "articleNumber": "",
         "articleConfirmDate": "2026.12.15"
       },
       "transactions": {
@@ -12098,7 +12108,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 440000,
-        "articleNumber": "",
+        "articleNumber": "2670416213",
         "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
@@ -12370,9 +12380,9 @@
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
-        "dealPrice": 450000,
-        "articleNumber": "2670588274",
-        "articleConfirmDate": "2026.12.28"
+        "dealPrice": 500000,
+        "articleNumber": "2670245534",
+        "articleConfirmDate": "2026.12.26"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -12445,11 +12455,11 @@
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
       "comparison": {
-        "actualLowVsAskPercent": -32.22,
-        "actualHighVsAskPercent": 17.78,
-        "currentAskDiscountToRecentPercent": -3.64,
-        "currentAskDiscountToRecent90MedianPercent": -3.69,
-        "historicalPricePositionPercent": 64.44
+        "actualLowVsAskPercent": -39,
+        "actualHighVsAskPercent": 6,
+        "currentAskDiscountToRecentPercent": 7.07,
+        "currentAskDiscountToRecent90MedianPercent": 7.01,
+        "historicalPricePositionPercent": 86.67
       }
     },
     {
@@ -12915,7 +12925,11 @@
       "exclusiveArea": 84.98,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
-      "currentAskMinimum": null,
+      "currentAskMinimum": {
+        "dealPrice": 480000,
+        "articleNumber": "2669506489",
+        "articleConfirmDate": "2026.12.21"
+      },
       "transactions": {
         "cutoff": "2026-12-29",
         "excludeDirect": false,
@@ -12986,7 +13000,13 @@
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
-      "comparison": null
+      "comparison": {
+        "actualLowVsAskPercent": -36.46,
+        "actualHighVsAskPercent": 50,
+        "currentAskDiscountToRecentPercent": -28.25,
+        "currentAskDiscountToRecent90MedianPercent": -13.12,
+        "historicalPricePositionPercent": 42.17
+      }
     },
     {
       "complexNumber": 142155,
@@ -13271,7 +13291,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 430000,
-        "articleNumber": "",
+        "articleNumber": "2669694613",
         "articleConfirmDate": "2026.12.22"
       },
       "transactions": {
@@ -13360,7 +13380,11 @@
       "exclusiveArea": 84.94,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
-      "currentAskMinimum": null,
+      "currentAskMinimum": {
+        "dealPrice": 485000,
+        "articleNumber": "2670976389",
+        "articleConfirmDate": "2026.12.30"
+      },
       "transactions": {
         "cutoff": "2026-12-29",
         "excludeDirect": false,
@@ -13431,7 +13455,13 @@
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
-      "comparison": null
+      "comparison": {
+        "actualLowVsAskPercent": -44.74,
+        "actualHighVsAskPercent": 29.9,
+        "currentAskDiscountToRecentPercent": -10.52,
+        "currentAskDiscountToRecent90MedianPercent": -10.52,
+        "historicalPricePositionPercent": 59.94
+      }
     },
     {
       "complexNumber": 23759,
@@ -13989,7 +14019,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 255000,
-        "articleNumber": "",
+        "articleNumber": "2669896821",
         "articleConfirmDate": "2026.12.23"
       },
       "transactions": {
@@ -14169,7 +14199,11 @@
       "exclusiveArea": 84.97,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
-      "currentAskMinimum": null,
+      "currentAskMinimum": {
+        "dealPrice": 268000,
+        "articleNumber": "2670002853",
+        "articleConfirmDate": "2026.12.24"
+      },
       "transactions": {
         "cutoff": "2026-12-29",
         "excludeDirect": false,
@@ -14240,7 +14274,13 @@
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
-      "comparison": null
+      "comparison": {
+        "actualLowVsAskPercent": -48.51,
+        "actualHighVsAskPercent": 17.54,
+        "currentAskDiscountToRecentPercent": -6.62,
+        "currentAskDiscountToRecent90MedianPercent": -6.29,
+        "historicalPricePositionPercent": 73.45
+      }
     },
     {
       "complexNumber": 111515,
@@ -14343,8 +14383,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 250000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.29"
+        "articleNumber": "2670993529",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -14525,8 +14565,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 300000,
-        "articleNumber": "2670939291",
-        "articleConfirmDate": "2026.12.29"
+        "articleNumber": "2671003129",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -14616,8 +14656,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 300000,
-        "articleNumber": "2670815751",
-        "articleConfirmDate": "2026.12.29"
+        "articleNumber": "2671002223",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -14788,8 +14828,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 300000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.29"
+        "articleNumber": "2671002176",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -14879,8 +14919,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 370000,
-        "articleNumber": "2667489715",
-        "articleConfirmDate": "2026.12.11"
+        "articleNumber": "2671013408",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -15061,8 +15101,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 290000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.09"
+        "articleNumber": "2670998219",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -15334,7 +15374,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 178000,
-        "articleNumber": "",
+        "articleNumber": "2668197371",
         "articleConfirmDate": "2026.12.15"
       },
       "transactions": {
@@ -15514,7 +15554,11 @@
       "exclusiveArea": 84.98,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
-      "currentAskMinimum": null,
+      "currentAskMinimum": {
+        "dealPrice": 480000,
+        "articleNumber": "2670543934",
+        "articleConfirmDate": "2026.12.28"
+      },
       "transactions": {
         "cutoff": "2026-12-29",
         "excludeDirect": false,
@@ -15585,7 +15629,13 @@
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
-      "comparison": null
+      "comparison": {
+        "actualLowVsAskPercent": -36.46,
+        "actualHighVsAskPercent": 50,
+        "currentAskDiscountToRecentPercent": -28.25,
+        "currentAskDiscountToRecent90MedianPercent": -13.12,
+        "historicalPricePositionPercent": 42.17
+      }
     },
     {
       "complexNumber": 111515,
@@ -15597,7 +15647,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 260000,
-        "articleNumber": "",
+        "articleNumber": "2670819741",
         "articleConfirmDate": "2026.12.29"
       },
       "transactions": {
@@ -15688,7 +15738,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 260000,
-        "articleNumber": "",
+        "articleNumber": "2670978015",
         "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
@@ -15777,7 +15827,11 @@
       "exclusiveArea": 84.97,
       "status": "APPROVED",
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
-      "currentAskMinimum": null,
+      "currentAskMinimum": {
+        "dealPrice": 480000,
+        "articleNumber": "2670828366",
+        "articleConfirmDate": "2026.12.29"
+      },
       "transactions": {
         "cutoff": "2026-12-29",
         "excludeDirect": false,
@@ -15848,7 +15902,13 @@
         "mappingStatus": "APPROVED",
         "mappingEvidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조"
       },
-      "comparison": null
+      "comparison": {
+        "actualLowVsAskPercent": -36.46,
+        "actualHighVsAskPercent": 50,
+        "currentAskDiscountToRecentPercent": -28.25,
+        "currentAskDiscountToRecent90MedianPercent": -13.12,
+        "historicalPricePositionPercent": 42.17
+      }
     },
     {
       "complexNumber": 142155,
@@ -15951,8 +16011,8 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 300000,
-        "articleNumber": "",
-        "articleConfirmDate": "2026.12.29"
+        "articleNumber": "2671002170",
+        "articleConfirmDate": "2026.12.30"
       },
       "transactions": {
         "cutoff": "2026-12-29",
@@ -16315,7 +16375,7 @@
       "evidence": "네이버 화면 기록의 단지명·법정동 코드·지번·공급타입별 전용면적과 국토부 응답의 단지 ID·법정동 코드·지번·전용면적을 유일하게 대조",
       "currentAskMinimum": {
         "dealPrice": 473000,
-        "articleNumber": "",
+        "articleNumber": "2670698875",
         "articleConfirmDate": "2026.12.28"
       },
       "transactions": {
