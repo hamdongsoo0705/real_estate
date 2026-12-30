@@ -62,8 +62,12 @@ export function classifyListingTenant(row) {
     return found ? { realtorName: ad.realtorName || '', articleNumber: ad.articleNumber || null,
       description: ad.description, ...found } : null;
   }).filter(Boolean);
-  if (!evidence.length) return row.realtorCount > 1 && row.groupDetailStatus !== 'complete'
-    ? { classification: '상세정보 미수집', evidence: [] } : null;
+  if (row.realtorCount > 1 && row.groupDetailStatus !== 'complete') {
+    return { classification: '상세정보 미수집', evidence,
+      originalDescription: evidence.map((item) => item.description).join(' | '),
+      conflictReasons: [], deposit: null, leaseExpiry: null };
+  }
+  if (!evidence.length) return null;
   const statuses = new Set(evidence.map((item) => item.classification));
   const confirmed = statuses.has('확정 표현');
   const affirmative = confirmed || statuses.has('선택 가능 또는 협의');

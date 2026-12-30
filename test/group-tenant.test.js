@@ -88,6 +88,9 @@ test('TC05–TC06: negative, conflicting status and conflicting deposit stay unc
 test('TC07–TC08: failed group is marked for review while single listings retain normal behavior', () => {
   const failed = { ...grouped, groupDetailStatus: 'failed', realtorArticles: [] };
   assert.equal(classifyListingTenant(failed).classification, '상세정보 미수집');
+  assert.equal(classifyListingTenant({ ...grouped, groupDetailStatus: 'partial', realtorArticles: [
+    { realtorName: 'A', description: '전세안고' },
+  ] }).classification, '상세정보 미수집');
   assert.equal(classifyListingTenant({ ...base, realtorCount: 1, articleFeatureDescription: '일반 매매' }), null);
   const result = analyze({ current: { generatedAt: at, rows: [failed], failures: [] },
     candidates: { generatedAt: at, scope: 'full_run', rows: [failed], coverage: [
