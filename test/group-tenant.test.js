@@ -73,6 +73,10 @@ test('TC05–TC06: negative, conflicting status and conflicting deposit stay unc
   ] });
   assert.equal(opposed.classification, '상충 정보');
   assert.equal(opposed.deposit, null);
+  assert.equal(classifyListingTenant({ ...grouped, realtorArticles: [
+    { realtorName: 'A', description: '전세안고 가능' },
+    { realtorName: 'B', description: '전세안고 불가' },
+  ] }).classification, '상충 정보');
   const amounts = classifyListingTenant({ ...grouped, realtorArticles: [
     { realtorName: 'A', description: '전세안고 보증금 7.7억' },
     { realtorName: 'B', description: '전세안고 보증금 8억' },

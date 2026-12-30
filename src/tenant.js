@@ -65,19 +65,20 @@ export function classifyListingTenant(row) {
   if (!evidence.length) return row.realtorCount > 1 && row.groupDetailStatus !== 'complete'
     ? { classification: '상세정보 미수집', evidence: [] } : null;
   const statuses = new Set(evidence.map((item) => item.classification));
-  const positive = statuses.has('확정 표현');
+  const confirmed = statuses.has('확정 표현');
+  const affirmative = confirmed || statuses.has('선택 가능 또는 협의');
   const negative = statuses.has('부정 표현');
   const conflictReasons = [];
-  if (positive && negative) conflictReasons.push('중개사별 세안고 가능 여부 상충');
+  if (affirmative && negative) conflictReasons.push('중개사별 세안고 가능 여부 상충');
   const currentDeposits = [...new Set(evidence.filter((item) => item.deposit != null && item.depositType !== '예상 전세가')
     .map((item) => item.deposit))];
   if (currentDeposits.length > 1) conflictReasons.push('중개사별 전세보증금 상충');
   const classification = conflictReasons.length ? '상충 정보'
-    : negative && !positive ? '부정 표현'
-      : statuses.has('다른 매물 광고 가능성') && !positive ? '다른 매물 광고 가능성'
-        : positive ? '확정 표현'
+    : negative && !affirmative ? '부정 표현'
+      : statuses.has('다른 매물 광고 가능성') && !affirmative ? '다른 매물 광고 가능성'
+        : confirmed ? '확정 표현'
           : statuses.has('선택 가능 또는 협의') ? '선택 가능 또는 협의' : '여부 불명확';
-  const deposit = currentDeposits.length === 1 && (positive || statuses.has('선택 가능 또는 협의'))
+  const deposit = currentDeposits.length === 1 && affirmative
     && !conflictReasons.length ? currentDeposits[0] : null;
   const expiries = [...new Set(evidence.map((item) => item.leaseExpiry).filter(Boolean))];
   if (expiries.length > 1) conflictReasons.push('중개사별 임대차 만기 상충');
