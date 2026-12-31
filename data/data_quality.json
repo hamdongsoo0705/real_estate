@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:22:54.462Z",
+  "generatedAt": "2026-12-31T06:55:49.689Z",
   "status": "LIMITED",
   "issues": [
     {
@@ -17,6 +17,9 @@
     },
     {
       "code": "MISSING_ARTICLE_NUMBER"
+    },
+    {
+      "code": "PARTIAL_MERGE"
     },
     {
       "code": "POSSIBLE_CARD_CAP",
@@ -41,7 +44,7 @@
     },
     {
       "code": "MOLIT_PARTIAL_MAPPING",
-      "message": "219개 공급타입 중 188개 매핑 검증"
+      "message": "223개 공급타입 중 192개 매핑 검증"
     }
   ],
   "missingComplexes": [
@@ -941,24 +944,41 @@
         "failedCount": 0,
         "articleCount": 37
       }
+    },
+    {
+      "complexNumber": 610,
+      "observedCards": 82,
+      "candidateCount": 82,
+      "capped": false,
+      "naverAddress": {
+        "name": "올림픽훼밀리타운",
+        "legalDongCode": "1171010800",
+        "jibun": "150"
+      },
+      "groupDetails": {
+        "groupCount": 71,
+        "expandedCount": 71,
+        "failedCount": 0,
+        "articleCount": 742
+      }
     }
   ],
   "fullInventoryVerified": false,
   "groupDetails": {
-    "totalGroups": 1176,
-    "expandedSuccess": 1176,
+    "totalGroups": 1247,
+    "expandedSuccess": 1247,
     "expandedFailure": 0,
-    "individualAdsCollected": 6654,
+    "individualAdsCollected": 7396,
     "successRatePercent": 100,
-    "missingDescriptionListings": 176,
-    "tenantUnverifiedListings": 7,
+    "missingDescriptionListings": 177,
+    "tenantUnverifiedListings": 8,
     "depositObtainedListings": 20,
-    "leaseExpiryObtainedListings": 27,
-    "conflictingListings": 3
+    "leaseExpiryObtainedListings": 31,
+    "conflictingListings": 4
   },
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
-    "transactionLastSyncedAt": "2026-12-31T05:23:00.426Z",
-    "approvedTransactionTypeCount": 188
+    "transactionLastSyncedAt": "2026-12-31T06:55:55.314Z",
+    "approvedTransactionTypeCount": 192
   }
 }
