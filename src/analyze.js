@@ -5,6 +5,7 @@ import { analyze, kstDate } from './analysis.js';
 import { buildWorkbook } from './xlsx.js';
 import { toCsv } from './csv.js';
 import { enrichAnalysis } from './enrich.js';
+import { isTargetSupplyArea } from './dom-parser.js';
 
 const root = path.resolve(import.meta.dirname, '..');
 const out = process.env.COLLECTOR_OUTPUT_DIR ? path.resolve(process.env.COLLECTOR_OUTPUT_DIR) : path.join(root, 'output');
@@ -18,9 +19,11 @@ async function main() {
   const current = await readJson(path.join(out, 'latest.json'));
   if (current.failures?.length) throw new Error(`Collection has ${current.failures.length} failure(s)`);
   if (!current.rows.length) throw new Error('Collection has no listing rows');
+  const complexes = await readJson(path.join(root, 'complexes.json'));
+  const complexByNumber = new Map(complexes.map((item) => [Number(item.complexNumber), item]));
   const invalid = current.rows.filter((row) => !Number.isFinite(Number(row.dealPrice))
-    || Number(row.dealPrice) <= 0 || !(Number(row.supplySpace) * 0.3025 >= 30
-    && Number(row.supplySpace) * 0.3025 < 40));
+    || Number(row.dealPrice) <= 0
+    || !isTargetSupplyArea(row.supplySpace, complexByNumber.get(Number(row.complexNumber))));
   if (invalid.length) throw new Error(`Collection contains ${invalid.length} invalid price or supply-area rows`);
   const csv = await fs.readFile(path.join(out, 'latest.csv'), 'utf8');
   if (csv !== toCsv(current.rows)) throw new Error('latest.csv does not match latest.json rows');
@@ -44,7 +47,6 @@ async function main() {
       break;
     }
   }
-  const complexes = await readJson(path.join(root, 'complexes.json'));
   const settings = await readJson(path.join(root, 'analysis-config.json'));
   const baseline = analyze({ current, previous, candidates, previousCandidates, complexes, settings });
   const transactionInput = await optionalJson(path.join(out, 'transaction_summary.json'));

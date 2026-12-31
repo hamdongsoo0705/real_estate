@@ -2,13 +2,14 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import process from 'node:process';
 import { chromium } from 'playwright';
-import { parseRenderedCard, selectRenderedListings } from './dom-parser.js';
+import { areaRange, isTargetSupplyArea, parseRenderedCard, selectRenderedListings } from './dom-parser.js';
 import { CARD_SELECTOR, snapshotCards, expandVisibleGroup } from './group-cards.js';
 import { toCsv } from './csv.js';
 import { parseSnapshot } from './molit/verify-snapshots.js';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
-const outDir = path.join(ROOT, 'output');
+const outDir = process.env.COLLECTOR_OUTPUT_DIR
+  ? path.resolve(process.env.COLLECTOR_OUTPUT_DIR) : path.join(ROOT, 'output');
 const PYEONG_PER_SQM = 0.3025;
 async function openComplex(page, complex) {
   if (!complex.pageUrl) throw new Error('complexes.json에 pageUrl이 없습니다');
@@ -29,15 +30,14 @@ async function renderedCards(page) {
   return page.locator(CARD_SELECTOR).evaluateAll(snapshotCards);
 }
 
-async function collectVisibleCards(page, collected, detailStats) {
+async function collectVisibleCards(page, collected, detailStats, complex) {
   const visible = await renderedCards(page);
   for (const card of visible) {
     const key = card.groupId || card.href || card.text;
     if (!key || collected.has(key)) continue;
     const row = parseRenderedCard(card, { complexNumber: 0, complexName: '' });
     let enriched = card;
-    if (card.groupId && row.supplySpace * PYEONG_PER_SQM >= 30
-      && row.supplySpace * PYEONG_PER_SQM < 40) {
+    if (card.groupId && isTargetSupplyArea(row.supplySpace, complex)) {
       if (detailStats.cache.has(card.groupId)) enriched = detailStats.cache.get(card.groupId);
       else {
         detailStats.groupCount += 1;
@@ -245,7 +245,7 @@ async function selectLowestPriceSort(page) {
   return { beforeFirst, afterFirst: after[0]?.href || after[0]?.text || '' };
 }
 
-async function scrollArticleList(page, detailStats) {
+async function scrollArticleList(page, detailStats, complex) {
   const cardSelector = CARD_SELECTOR;
   const collected = new Map();
   let previousCount = -1;
@@ -269,7 +269,7 @@ async function scrollArticleList(page, detailStats) {
   await page.waitForTimeout(500);
 
   for (let round = 0; round < 60; round += 1) {
-    await collectVisibleCards(page, collected, detailStats);
+    await collectVisibleCards(page, collected, detailStats, complex);
 
     stagnantRounds = collected.size === previousCount ? stagnantRounds + 1 : 0;
     previousCount = collected.size;
@@ -318,16 +318,17 @@ async function collectComplex(page, complex) {
   const snapshot = parseSnapshot(await page.content().catch(() => ''));
   const naverAddress = snapshot ? { name: snapshot.name, legalDongCode: snapshot.legalDongCode,
     jibun: snapshot.jibun } : null;
-  const areaGroups = await targetAreaGroups(page);
+  const range = areaRange(complex);
+  const areaGroups = await targetAreaGroups(page, range);
   if (!areaGroups.length) {
-    console.log(`[OK] ${complex.complexNumber}: no 30-39 pyeong supply area, selected 0 listings`);
+    console.log(`[OK] ${complex.complexNumber}: no ${range.minPyeong}-${range.maxPyeong} pyeong supply area, selected 0 listings`);
     return { rows: [], candidates: [], coverage: { complexNumber: Number(complex.complexNumber), observedCards: 0, capped: false, naverAddress } };
   }
   const cardMap = new Map();
   const detailStats = { groupCount: 0, expandedCount: 0, failedCount: 0, articleCount: 0, cache: new Map() };
   const capturePage = async () => {
     const map = new Map();
-    await collectVisibleCards(page, map, detailStats);
+    await collectVisibleCards(page, map, detailStats, complex);
     return [...map.values()];
   };
   let sortChanged = false;
@@ -353,7 +354,7 @@ async function collectComplex(page, complex) {
   sortChanged ||= combinedSort.beforeFirst !== combinedSort.afterFirst;
   const combinedFirstPageCards = await renderedCards(page);
   const combinedCards = combinedFirstPageCards.length >= 30
-    ? await scrollArticleList(page, detailStats)
+    ? await scrollArticleList(page, detailStats, complex)
     : await capturePage();
   addCards(combinedCards);
   const combinedRows = selectRenderedListings(combinedCards, complex);
@@ -385,7 +386,7 @@ async function collectComplex(page, complex) {
       const firstPageSelected = selectRenderedListings(firstPageCards, complex)
         .filter((row) => Math.floor(row.supplySpace) === numericArea).length;
       const areaCards = firstPageCards.length >= 30 && firstPageSelected < 3
-        ? await scrollArticleList(page, detailStats)
+        ? await scrollArticleList(page, detailStats, complex)
         : await capturePage();
       addCards(areaCards);
       console.log(`[INFO] ${complex.complexNumber} ${numericArea}㎡: supplemental ${firstPageCards.length}, candidates ${firstPageSelected}`);

@@ -1,5 +1,15 @@
 const PYEONG_PER_SQM = 0.3025;
 
+export function areaRange(complex = {}) {
+  return { minPyeong: Number(complex?.minPyeong ?? 30), maxPyeong: Number(complex?.maxPyeong ?? 39) };
+}
+
+export function isTargetSupplyArea(supplySpace, complex = {}) {
+  const { minPyeong, maxPyeong } = areaRange(complex);
+  const pyeong = Number(supplySpace) * PYEONG_PER_SQM;
+  return Number.isFinite(pyeong) && pyeong >= minPyeong && pyeong < maxPyeong + 1;
+}
+
 export function koreanPriceToManwon(value) {
   const text = String(value ?? '').replaceAll(',', '').trim();
   const eok = Number(text.match(/([0-9.]+)억/)?.[1] ?? 0);
@@ -38,13 +48,12 @@ export function parseRenderedCard(card, complex) {
   };
 }
 
-export function selectRenderedListings(cards, complex, { minPyeong = 30, maxPyeong = 39, limit = 3 } = {}) {
+export function selectRenderedListings(cards, complex, { limit = 3 } = {}) {
   const unique = new Map();
   for (const [index, card] of cards.entries()) {
     const row = parseRenderedCard(card, complex);
     if (row.supplySpace == null || row.dealPrice == null) continue;
-    const pyeong = row.supplySpace * PYEONG_PER_SQM;
-    if (pyeong < minPyeong || pyeong >= maxPyeong + 1) continue;
+    if (!isTargetSupplyArea(row.supplySpace, complex)) continue;
     // Only Naver's explicit representative ID proves that ads belong to the
     // same group. Price, building and floor range are not a home identity.
     const key = row.articleNumber ? `article:${row.articleNumber}` : `unidentified:${index}`;

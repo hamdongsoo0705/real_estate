@@ -426,5 +426,15 @@
     "collectionReady": true,
     "complexNumber": 105,
     "pageUrl": "https://fin.land.naver.com/map?center=3zlvoP-2AIOPU&zoom=15.757060940340766&tradeTypes=A1&layer=NobwRAlgJmBcYGMD2BbADgGwKYA8D6UWALgIYQZgA0YaJATiSgM5zjLrY4CSMsAjAAYArAF9qTLPQQALAAr1GLWOAhMAauQwk4AMxIYJ1UgCM4YekQgJsYMWDrEArnQB2JYzdhE6jrCIC6QA"
+  },
+  {
+    "region": "송파",
+    "complexName": "올림픽훼밀리타운",
+    "searchQuery": "올림픽훼밀리타운",
+    "enabled": true,
+    "collectionReady": true,
+    "maxPyeong": 49,
+    "complexNumber": 610,
+    "pageUrl": "https://fin.land.naver.com/map?center=3zliEv-2AIZbQ&zoom=15.757060940340766&tradeTypes=A1&realEstateTypes=A01-A04-B01&showArticles=false&layer=NobwRAlgJmBcYGMD2BbADgGwKYA8D6UWALgIYQZgA0YaJATiSgM5zjLrY4CSMsAbAEYADAF9qTLPQQALAAr1GLWOAhMAauQwk4AMxIYJ1UgCM4YekQgJsYMWDrEArnQB2JYzdhE6jrCIC6QA"
   }
 ]

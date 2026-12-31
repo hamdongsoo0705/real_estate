@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { koreanPriceToManwon, selectRenderedListings } from '../src/dom-parser.js';
+import { isTargetSupplyArea, koreanPriceToManwon, selectRenderedListings } from '../src/dom-parser.js';
 
 test('converts Korean asking prices to 만원', () => {
   assert.equal(koreanPriceToManwon('17억 5,000'), 175000);
@@ -53,4 +53,19 @@ test('keeps up to three listings for each distinct supply type', () => {
   assert.equal(rows.length, 6);
   assert.deepEqual(rows.map((item) => item.supplySpaceName),
     ['119A㎡', '119A㎡', '119A㎡', '119C㎡', '119C㎡', '119C㎡']);
+});
+
+test('includes 40s only for a complex configured through 49 pyeong', () => {
+  const cards = [
+    { href: '/articles/101', text: '올림픽훼밀리타운 101동 매매 20억 아파트 112㎡ (전용84) 10/20층' },
+    { href: '/articles/102', text: '올림픽훼밀리타운 101동 매매 25억 아파트 138㎡ (전용110) 10/20층' },
+    { href: '/articles/103', text: '올림픽훼밀리타운 101동 매매 30억 아파트 164㎡ (전용135) 10/20층' },
+    { href: '/articles/104', text: '올림픽훼밀리타운 101동 매매 35억 아파트 166㎡ (전용140) 10/20층' },
+  ];
+  const family = { complexNumber: 999, complexName: '올림픽훼밀리타운', maxPyeong: 49 };
+  assert.deepEqual(selectRenderedListings(cards, family).map((row) => row.articleNumber), ['101', '102', '103']);
+  assert.deepEqual(selectRenderedListings(cards, { ...family, maxPyeong: undefined })
+    .map((row) => row.articleNumber), ['101']);
+  assert.equal(isTargetSupplyArea(138, family), true);
+  assert.equal(isTargetSupplyArea(166, family), false);
 });
