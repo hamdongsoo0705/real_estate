@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:51:50.638Z",
+  "generatedAt": "2027-01-01T19:48:48.404Z",
   "status": "LIMITED",
   "issues": [
     {
@@ -23,7 +23,6 @@
       "complexes": [
         236,
         180280,
-        134062,
         128527,
         22853,
         142155,
@@ -41,7 +40,7 @@
     },
     {
       "code": "MOLIT_PARTIAL_MAPPING",
-      "message": "222개 공급타입 중 191개 매핑 검증"
+      "message": "220개 공급타입 중 190개 매핑 검증"
     }
   ],
   "missingComplexes": [
@@ -57,8 +56,8 @@
   "candidateCoverage": [
     {
       "complexNumber": 107482,
-      "observedCards": 6,
-      "candidateCount": 6,
+      "observedCards": 5,
+      "candidateCount": 5,
       "capped": false,
       "naverAddress": {
         "name": "마곡엠밸리1단지",
@@ -69,7 +68,7 @@
         "groupCount": 3,
         "expandedCount": 3,
         "failedCount": 0,
-        "articleCount": 16
+        "articleCount": 15
       }
     },
     {
@@ -120,7 +119,7 @@
         "groupCount": 3,
         "expandedCount": 3,
         "failedCount": 0,
-        "articleCount": 21
+        "articleCount": 20
       }
     },
     {
@@ -176,8 +175,8 @@
     },
     {
       "complexNumber": 112211,
-      "observedCards": 11,
-      "candidateCount": 11,
+      "observedCards": 10,
+      "candidateCount": 10,
       "capped": false,
       "naverAddress": {
         "name": "마곡엠밸리8단지",
@@ -290,7 +289,7 @@
         "groupCount": 8,
         "expandedCount": 8,
         "failedCount": 0,
-        "articleCount": 42
+        "articleCount": 41
       }
     },
     {
@@ -312,8 +311,8 @@
     },
     {
       "complexNumber": 108359,
-      "observedCards": 37,
-      "candidateCount": 37,
+      "observedCards": 36,
+      "candidateCount": 36,
       "capped": false,
       "naverAddress": {
         "name": "마곡힐스테이트",
@@ -321,10 +320,10 @@
         "jibun": "1589"
       },
       "groupDetails": {
-        "groupCount": 20,
-        "expandedCount": 20,
+        "groupCount": 19,
+        "expandedCount": 19,
         "failedCount": 0,
-        "articleCount": 122
+        "articleCount": 119
       }
     },
     {
@@ -341,7 +340,7 @@
         "groupCount": 12,
         "expandedCount": 12,
         "failedCount": 0,
-        "articleCount": 82
+        "articleCount": 81
       }
     },
     {
@@ -358,13 +357,13 @@
         "groupCount": 11,
         "expandedCount": 11,
         "failedCount": 0,
-        "articleCount": 113
+        "articleCount": 107
       }
     },
     {
       "complexNumber": 654,
-      "observedCards": 20,
-      "candidateCount": 20,
+      "observedCards": 19,
+      "candidateCount": 19,
       "capped": false,
       "naverAddress": {
         "name": "목동신시가지3단지",
@@ -375,7 +374,7 @@
         "groupCount": 15,
         "expandedCount": 15,
         "failedCount": 0,
-        "articleCount": 147
+        "articleCount": 146
       }
     },
     {
@@ -406,10 +405,10 @@
         "jibun": "912"
       },
       "groupDetails": {
-        "groupCount": 17,
-        "expandedCount": 17,
+        "groupCount": 16,
+        "expandedCount": 16,
         "failedCount": 0,
-        "articleCount": 71
+        "articleCount": 68
       }
     },
     {
@@ -443,7 +442,7 @@
         "groupCount": 12,
         "expandedCount": 12,
         "failedCount": 0,
-        "articleCount": 60
+        "articleCount": 59
       }
     },
     {
@@ -477,7 +476,7 @@
         "groupCount": 12,
         "expandedCount": 12,
         "failedCount": 0,
-        "articleCount": 64
+        "articleCount": 63
       }
     },
     {
@@ -531,7 +530,7 @@
         "groupCount": 8,
         "expandedCount": 8,
         "failedCount": 0,
-        "articleCount": 49
+        "articleCount": 46
       }
     },
     {
@@ -548,13 +547,13 @@
         "groupCount": 25,
         "expandedCount": 25,
         "failedCount": 0,
-        "articleCount": 151
+        "articleCount": 147
       }
     },
     {
       "complexNumber": 236,
-      "observedCards": 360,
-      "candidateCount": 360,
+      "observedCards": 330,
+      "candidateCount": 330,
       "capped": true,
       "naverAddress": {
         "name": "은마",
@@ -562,10 +561,10 @@
         "jibun": "316"
       },
       "groupDetails": {
-        "groupCount": 43,
-        "expandedCount": 43,
+        "groupCount": 41,
+        "expandedCount": 41,
         "failedCount": 0,
-        "articleCount": 109
+        "articleCount": 105
       }
     },
     {
@@ -587,8 +586,8 @@
     },
     {
       "complexNumber": 180280,
-      "observedCards": 189,
-      "candidateCount": 189,
+      "observedCards": 187,
+      "candidateCount": 187,
       "capped": true,
       "naverAddress": {
         "name": "래미안대치팰리스",
@@ -596,33 +595,33 @@
         "jibun": "1027"
       },
       "groupDetails": {
-        "groupCount": 52,
-        "expandedCount": 52,
+        "groupCount": 51,
+        "expandedCount": 51,
         "failedCount": 0,
-        "articleCount": 311
+        "articleCount": 308
       }
     },
     {
       "complexNumber": 134062,
-      "observedCards": 195,
-      "candidateCount": 195,
-      "capped": true,
+      "observedCards": 120,
+      "candidateCount": 120,
+      "capped": false,
       "naverAddress": {
         "name": "디에이치퍼스티어아이파크",
         "legalDongCode": "1168010300",
         "jibun": "660-1"
       },
       "groupDetails": {
-        "groupCount": 28,
-        "expandedCount": 28,
+        "groupCount": 11,
+        "expandedCount": 11,
         "failedCount": 0,
-        "articleCount": 128
+        "articleCount": 25
       }
     },
     {
       "complexNumber": 128527,
-      "observedCards": 166,
-      "candidateCount": 166,
+      "observedCards": 165,
+      "candidateCount": 165,
       "capped": true,
       "naverAddress": {
         "name": "개포자이프레지던스",
@@ -633,13 +632,13 @@
         "groupCount": 50,
         "expandedCount": 50,
         "failedCount": 0,
-        "articleCount": 251
+        "articleCount": 249
       }
     },
     {
       "complexNumber": 112228,
-      "observedCards": 102,
-      "candidateCount": 102,
+      "observedCards": 99,
+      "candidateCount": 99,
       "capped": false,
       "naverAddress": {
         "name": "래미안블레스티지",
@@ -650,13 +649,13 @@
         "groupCount": 20,
         "expandedCount": 20,
         "failedCount": 0,
-        "articleCount": 125
+        "articleCount": 123
       }
     },
     {
       "complexNumber": 119219,
-      "observedCards": 116,
-      "candidateCount": 116,
+      "observedCards": 113,
+      "candidateCount": 113,
       "capped": false,
       "naverAddress": {
         "name": "개포래미안포레스트",
@@ -664,10 +663,10 @@
         "jibun": "1282"
       },
       "groupDetails": {
-        "groupCount": 33,
-        "expandedCount": 33,
+        "groupCount": 32,
+        "expandedCount": 32,
         "failedCount": 0,
-        "articleCount": 246
+        "articleCount": 240
       }
     },
     {
@@ -681,16 +680,16 @@
         "jibun": "888"
       },
       "groupDetails": {
-        "groupCount": 9,
-        "expandedCount": 9,
+        "groupCount": 8,
+        "expandedCount": 8,
         "failedCount": 0,
-        "articleCount": 58
+        "articleCount": 55
       }
     },
     {
       "complexNumber": 22853,
-      "observedCards": 284,
-      "candidateCount": 284,
+      "observedCards": 282,
+      "candidateCount": 282,
       "capped": true,
       "naverAddress": {
         "name": "반포자이",
@@ -701,13 +700,13 @@
         "groupCount": 46,
         "expandedCount": 46,
         "failedCount": 0,
-        "articleCount": 199
+        "articleCount": 196
       }
     },
     {
       "complexNumber": 142155,
-      "observedCards": 450,
-      "candidateCount": 441,
+      "observedCards": 420,
+      "candidateCount": 411,
       "capped": true,
       "naverAddress": {
         "name": "래미안원베일리",
@@ -715,16 +714,16 @@
         "jibun": "1"
       },
       "groupDetails": {
-        "groupCount": 143,
-        "expandedCount": 143,
+        "groupCount": 133,
+        "expandedCount": 133,
         "failedCount": 0,
-        "articleCount": 901
+        "articleCount": 756
       }
     },
     {
       "complexNumber": 107613,
-      "observedCards": 211,
-      "candidateCount": 211,
+      "observedCards": 210,
+      "candidateCount": 210,
       "capped": true,
       "naverAddress": {
         "name": "아크로리버파크",
@@ -732,16 +731,16 @@
         "jibun": "2-12"
       },
       "groupDetails": {
-        "groupCount": 70,
-        "expandedCount": 70,
+        "groupCount": 68,
+        "expandedCount": 68,
         "failedCount": 0,
-        "articleCount": 534
+        "articleCount": 527
       }
     },
     {
       "complexNumber": 23759,
-      "observedCards": 182,
-      "candidateCount": 182,
+      "observedCards": 181,
+      "candidateCount": 181,
       "capped": true,
       "naverAddress": {
         "name": "래미안퍼스티지",
@@ -752,13 +751,13 @@
         "groupCount": 39,
         "expandedCount": 39,
         "failedCount": 0,
-        "articleCount": 160
+        "articleCount": 158
       }
     },
     {
       "complexNumber": 126726,
-      "observedCards": 59,
-      "candidateCount": 59,
+      "observedCards": 58,
+      "candidateCount": 58,
       "capped": false,
       "naverAddress": {
         "name": "서초그랑자이",
@@ -769,7 +768,7 @@
         "groupCount": 26,
         "expandedCount": 26,
         "failedCount": 0,
-        "articleCount": 195
+        "articleCount": 193
       }
     },
     {
@@ -786,7 +785,7 @@
         "groupCount": 35,
         "expandedCount": 35,
         "failedCount": 0,
-        "articleCount": 258
+        "articleCount": 254
       }
     },
     {
@@ -803,13 +802,13 @@
         "groupCount": 41,
         "expandedCount": 41,
         "failedCount": 0,
-        "articleCount": 174
+        "articleCount": 173
       }
     },
     {
       "complexNumber": 22627,
-      "observedCards": 290,
-      "candidateCount": 290,
+      "observedCards": 284,
+      "candidateCount": 284,
       "capped": true,
       "naverAddress": {
         "name": "잠실엘스",
@@ -817,16 +816,16 @@
         "jibun": "19"
       },
       "groupDetails": {
-        "groupCount": 85,
-        "expandedCount": 85,
+        "groupCount": 83,
+        "expandedCount": 83,
         "failedCount": 0,
-        "articleCount": 330
+        "articleCount": 320
       }
     },
     {
       "complexNumber": 22746,
-      "observedCards": 179,
-      "candidateCount": 179,
+      "observedCards": 178,
+      "candidateCount": 178,
       "capped": true,
       "naverAddress": {
         "name": "리센츠",
@@ -837,13 +836,13 @@
         "groupCount": 60,
         "expandedCount": 60,
         "failedCount": 0,
-        "articleCount": 450
+        "articleCount": 446
       }
     },
     {
       "complexNumber": 19127,
-      "observedCards": 216,
-      "candidateCount": 216,
+      "observedCards": 215,
+      "candidateCount": 215,
       "capped": true,
       "naverAddress": {
         "name": "트리지움",
@@ -851,16 +850,16 @@
         "jibun": "35"
       },
       "groupDetails": {
-        "groupCount": 38,
-        "expandedCount": 38,
+        "groupCount": 36,
+        "expandedCount": 36,
         "failedCount": 0,
-        "articleCount": 167
+        "articleCount": 162
       }
     },
     {
       "complexNumber": 15011,
-      "observedCards": 74,
-      "candidateCount": 74,
+      "observedCards": 73,
+      "candidateCount": 73,
       "capped": false,
       "naverAddress": {
         "name": "레이크팰리스",
@@ -876,8 +875,8 @@
     },
     {
       "complexNumber": 634,
-      "observedCards": 80,
-      "candidateCount": 80,
+      "observedCards": 79,
+      "candidateCount": 79,
       "capped": false,
       "naverAddress": {
         "name": "올림픽선수기자촌",
@@ -888,7 +887,7 @@
         "groupCount": 41,
         "expandedCount": 41,
         "failedCount": 0,
-        "articleCount": 297
+        "articleCount": 293
       }
     },
     {
@@ -910,8 +909,8 @@
     },
     {
       "complexNumber": 1307,
-      "observedCards": 50,
-      "candidateCount": 50,
+      "observedCards": 49,
+      "candidateCount": 49,
       "capped": false,
       "naverAddress": {
         "name": "개포주공7단지",
@@ -927,8 +926,8 @@
     },
     {
       "complexNumber": 105,
-      "observedCards": 45,
-      "candidateCount": 45,
+      "observedCards": 44,
+      "candidateCount": 44,
       "capped": false,
       "naverAddress": {
         "name": "한보미도맨션1,2차",
@@ -939,7 +938,7 @@
         "groupCount": 12,
         "expandedCount": 12,
         "failedCount": 0,
-        "articleCount": 34
+        "articleCount": 33
       }
     },
     {
@@ -956,26 +955,26 @@
         "groupCount": 71,
         "expandedCount": 71,
         "failedCount": 0,
-        "articleCount": 732
+        "articleCount": 727
       }
     }
   ],
   "fullInventoryVerified": false,
   "groupDetails": {
-    "totalGroups": 1218,
-    "expandedSuccess": 1218,
+    "totalGroups": 1178,
+    "expandedSuccess": 1178,
     "expandedFailure": 0,
-    "individualAdsCollected": 7323,
+    "individualAdsCollected": 6981,
     "successRatePercent": 100,
-    "missingDescriptionListings": 170,
-    "tenantUnverifiedListings": 9,
+    "missingDescriptionListings": 155,
+    "tenantUnverifiedListings": 8,
     "depositObtainedListings": 18,
-    "leaseExpiryObtainedListings": 31,
+    "leaseExpiryObtainedListings": 30,
     "conflictingListings": 4
   },
   "externalData": {
     "transactions": "PARTIAL_MAPPING",
-    "transactionLastSyncedAt": "2026-12-31T19:54:33.203Z",
-    "approvedTransactionTypeCount": 191
+    "transactionLastSyncedAt": "2027-01-01T19:48:54.288Z",
+    "approvedTransactionTypeCount": 190
   }
 }
